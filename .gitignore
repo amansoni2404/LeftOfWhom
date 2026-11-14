@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data: raw and processed data are not committed (download/rebuild instead).
+# Splits ARE committed so everyone uses the same dev/test items.
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Large model artifacts
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+activations/
+hf_cache/
+wandb/
+
+# Cluster job logs
+logs/
+slurm-*.out
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

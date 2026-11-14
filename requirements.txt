@@ -1,0 +1,13 @@
+# Pin exact versions once the cluster environment is fixed (reproducibility rule 7).
+torch
+transformers
+accelerate
+datasets
+numpy
+pandas
+scikit-learn
+matplotlib
+pyyaml
+tqdm
+pillow   # M2 (VLM images)
+pytest

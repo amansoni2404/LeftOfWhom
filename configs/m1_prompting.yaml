@@ -1,0 +1,8 @@
+# M1: text LLM behavior and prompting on FoREST. Inherits configs/shared.yaml.
+experiment: zero_shot
+split: dev
+subset_size: null         # e.g. 50 for quick end-to-end checks
+prompt_variants: [standard, chain_of_thought, viewpoint_first]
+generation:
+  max_new_tokens: 64
+  do_sample: false        # greedy; if sampling, report several seeds

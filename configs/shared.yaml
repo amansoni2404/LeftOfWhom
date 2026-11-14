@@ -1,0 +1,22 @@
+# Shared contract (PROJECT_CONTEXT.md section 5). Replace TBD values once the team agrees.
+# Do not change without team agreement.
+
+seed: TBD                # one global seed for splits
+
+models:
+  llms: []               # TBD: 2-4 open 7-8B models (exact HF ids + revisions)
+  vlms: []               # TBD: 2 models
+
+dtype: float16
+
+splits:
+  dir: data/splits       # committed; fixed once
+  names: [train, dev, test]
+
+labels:
+  frames: [relative, intrinsic, absolute]
+  # Confirm against the actual FoREST / COMFORT label scheme before relying on these.
+  object_types: [with_intrinsic_front, without_intrinsic_front]
+
+prompt:
+  base_template: TBD     # one shared base template; member variants layer on top
