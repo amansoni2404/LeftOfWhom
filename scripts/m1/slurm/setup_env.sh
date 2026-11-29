@@ -11,14 +11,14 @@ if [[ "$ACCOUNT" == CHANGE_ME || "$SCRATCH_DIR" == *CHANGE_ME* ]]; then
   echo "Edit ACCOUNT and SCRATCH_DIR in scripts/m1/slurm/env.sh first." >&2; exit 1
 fi
 
-mkdir -p "$SCRATCH_DIR" "$HF_HOME" logs
+mkdir -p "$SCRATCH_DIR" "$HF_HOME" "$(dirname "$VENV")" logs
 if [ ! -d "$VENV" ]; then
   python -m venv "$VENV"
 fi
 source "$VENV/bin/activate"
-pip install --upgrade pip
-pip install -r requirements.txt
-pip install -e .
+pip install --no-cache-dir --upgrade pip
+pip install --no-cache-dir -r requirements.txt   # no pip cache: saves a few GB
+pip install --no-cache-dir -e .
 
 python -c "from leftofwhom.m1_prompting.forest import download; download(); print('FoREST downloaded')"
 
@@ -33,7 +33,8 @@ if [[ ${#MODELS[@]} -eq 0 ]]; then  # default: models in configs/m1_prompting.ya
 fi
 for model in "${MODELS[@]}"; do
   echo "Downloading $model"
-  hf download "$model" --exclude "*.pth" "original/*"
+  # Skip duplicate weight copies (Llama original/*.pth, Mistral consolidated.safetensors, ~14 GB each).
+  python -c "import sys; from huggingface_hub import snapshot_download; print(snapshot_download(sys.argv[1], ignore_patterns=['*.pth', 'original/*', 'consolidated*']))" "$model"
 done
 
 python - <<'PY'
