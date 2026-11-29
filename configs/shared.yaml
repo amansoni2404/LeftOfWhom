@@ -1,7 +1,7 @@
 # Shared contract (PROJECT_CONTEXT.md section 5). Replace TBD values once the team agrees.
 # Do not change without team agreement.
 
-seed: TBD                # one global seed for splits
+seed: 595                # one global seed for splits (set Nov 29; FoREST splits in data/splits/)
 
 models:
   llms: []               # TBD: 2-4 open 7-8B models (exact HF ids + revisions)
