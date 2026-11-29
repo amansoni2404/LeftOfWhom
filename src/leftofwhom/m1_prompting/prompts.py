@@ -16,7 +16,10 @@ from __future__ import annotations
 
 import re
 
-PROMPT_VERSION = "v1"
+# v1 -> v2 (Nov 30, after the 50-item dev check on Qwen): viewpoint_first no longer asks for the
+# words "relative"/"intrinsic" (models used them loosely, e.g. "the car's own frame, which is a
+# relative frame") and instead asks for a fixed "Perspective: ..." first line. Other variants unchanged.
+PROMPT_VERSION = "v2"
 OPTIONS = ("left", "right", "front", "back")
 ANSWER_PREFIX = "Answer:"
 FINAL_PREFIX = "\nFinal answer:"
@@ -28,9 +31,11 @@ USER_TEMPLATES = {
     "standard": _BASE + _CHOICES + " Reply with that one word only.",
     "chain_of_thought": _BASE + _CHOICES + " Think step by step, then give the final answer.",
     "viewpoint_first": (
-        _BASE + _CHOICES + " Before answering, first state from whose perspective the spatial "
-        "relation in the context is described (the camera/observer's, or the {obj2}'s own), and "
-        "whether that is a relative or an intrinsic frame of reference. Then answer the question."
+        _BASE + _CHOICES + " Before answering, decide from whose viewpoint the spatial relation "
+        "in the context is described: the camera's (the observer looking at the scene) or the "
+        "{obj2}'s own (based on the direction the {obj2} is facing). Start your reply with exactly "
+        "one line, either \"Perspective: camera\" or \"Perspective: {obj2}\". Then reason about the "
+        "question and answer it."
     ),
 }
 
@@ -43,7 +48,18 @@ def user_message(variant: str, context: str, question: str, obj2: str) -> str:
     return USER_TEMPLATES[variant].format(context=context, question=question, obj2=obj2)
 
 
-def stated_frame(text: str) -> str:
-    """First frame word the model states in its reasoning ('relative', 'intrinsic' or 'none')."""
-    m = re.search(r"\b(relative|intrinsic)\b", text.lower())
-    return m.group(1) if m else "none"
+def stated_frame(text: str, obj2: str) -> str:
+    """Frame the model commits to in its "Perspective: ..." line.
+
+    camera/observer -> 'relative'; the relatum (obj2) -> 'intrinsic'; otherwise 'none'.
+    Only the declared line is parsed, never free-text uses of the words "relative"/"intrinsic".
+    """
+    m = re.search(r"perspective\s*:\s*\**\s*(?:the\s+)?([a-z][a-z ]*)", text.lower())
+    if not m:
+        return "none"
+    who = m.group(1).strip()
+    if who.startswith(("camera", "observer")):
+        return "relative"
+    if who.startswith(obj2.lower()):
+        return "intrinsic"
+    return "none"

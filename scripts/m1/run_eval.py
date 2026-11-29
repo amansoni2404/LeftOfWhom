@@ -97,7 +97,7 @@ def main() -> None:
                 split=split, prompt_variant=args.variant, seed=seed, raw_output=raw,
                 correct=int(pred in it.gold_answers),
                 implied_frame=it.implied_frame(pred),
-                stated_frame=P.stated_frame(raw) if args.variant == "viewpoint_first" else "",
+                stated_frame=P.stated_frame(raw, it.obj2) if args.variant == "viewpoint_first" else "",
                 cue=it.cue, perspective=it.perspective, obj2_dir=it.obj2_dir,
                 forest_labels="|".join(it.forest_labels),
                 answer_if_relative=it.frame_answers.get("relative") or "",
