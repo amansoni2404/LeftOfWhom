@@ -33,3 +33,6 @@ slurm-*.out
 Thumbs.db
 .vscode/
 .idea/
+
+# M1 in-progress run checkpoints
+results/*.partial.jsonl

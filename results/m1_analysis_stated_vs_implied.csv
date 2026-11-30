@@ -1,0 +1,7 @@
+model,cue,n,declared_rate,stated_relative,stated_matches_question,n_decisive,answer_follows_stated,stated_matches_intended,acc_when_stated_right,acc_when_stated_wrong
+Qwen/Qwen2.5-7B-Instruct,ambiguous,1656,1.0000,0.4988,0.8043,1080,0.6843,,,
+Qwen/Qwen2.5-7B-Instruct,clear,3526,1.0000,0.4161,0.7898,2231,0.6459,0.5942,0.6874,0.4032
+meta-llama/Llama-3.1-8B-Instruct,ambiguous,1656,1.0000,0.6196,0.9106,1067,0.6476,,,
+meta-llama/Llama-3.1-8B-Instruct,clear,3526,1.0000,0.5661,0.9144,2164,0.5513,0.5610,0.5399,0.4031
+mistralai/Mistral-7B-Instruct-v0.3,ambiguous,1656,1.0000,0.6190,0.8786,780,0.6808,,,
+mistralai/Mistral-7B-Instruct-v0.3,clear,3526,1.0000,0.4688,0.7791,1652,0.6314,0.6883,0.4491,0.3076

@@ -1,7 +1,8 @@
 # Pin exact versions once the cluster environment is fixed (reproducibility rule 7).
 torch
-transformers
+transformers>=4.56   # uses the `dtype=` kwarg
 accelerate
+huggingface_hub>=0.34   # `hf` CLI
 datasets
 numpy
 pandas

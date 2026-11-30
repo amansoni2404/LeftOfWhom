@@ -1,8 +1,19 @@
-# M1: text LLM behavior and prompting on FoREST. Inherits configs/shared.yaml.
-experiment: zero_shot
-split: dev
+# M1: text LLM behavior and prompting on FoREST. Layered on configs/shared.yaml.
+experiment: forest
+split: dev                # develop on dev; final numbers on test (never tune on test)
 subset_size: null         # e.g. 50 for quick end-to-end checks
 prompt_variants: [standard, chain_of_thought, viewpoint_first]
-generation:
-  max_new_tokens: 64
-  do_sample: false        # greedy; if sampling, report several seeds
+
+# M1 models (decided Nov 29). Llama and Mistral are gated on Hugging Face: request access first.
+# Exact resolved commits are recorded in each run's .meta.json.
+models:
+  - Qwen/Qwen2.5-7B-Instruct
+  - meta-llama/Llama-3.1-8B-Instruct
+  - mistralai/Mistral-7B-Instruct-v0.3
+
+generation:               # used by reasoning variants only; greedy, so one seed suffices
+  max_new_tokens: 256
+
+batch_size:               # fits a 7-8B model in fp16 on one A40 (48 GB); lower on smaller GPUs
+  generate: 32
+  score: 16               # items per forward pass (x4 answer options)
