@@ -1,0 +1,22 @@
+{
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "requested_revision": null,
+  "resolved_commit": null,
+  "dtype": "float16",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "has_chat_template": true,
+  "variant": "viewpoint_first",
+  "prompt_version": "v2",
+  "split": "test",
+  "n_items": 5182,
+  "subset": null,
+  "seed": 595,
+  "generation": {
+    "max_new_tokens": 256
+  },
+  "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
+  "repo_commit": "e7ef91cb8af89bd06db0a718db70b84eae771099",
+  "seconds_last_job": 1383.0,
+  "accuracy": 0.4685
+}
