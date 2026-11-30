@@ -1,0 +1,11 @@
+model,prompt_variant,left,right,front,back
+Qwen/Qwen2.5-7B-Instruct,standard,0.1990,0.3613,0.1683,0.2715
+Qwen/Qwen2.5-7B-Instruct,chain_of_thought,0.3227,0.3149,0.2067,0.1557
+Qwen/Qwen2.5-7B-Instruct,viewpoint_first,0.3022,0.2958,0.2005,0.2015
+meta-llama/Llama-3.1-8B-Instruct,standard,0.4184,0.4135,0.0496,0.1185
+meta-llama/Llama-3.1-8B-Instruct,chain_of_thought,0.3200,0.2804,0.2026,0.1970
+meta-llama/Llama-3.1-8B-Instruct,viewpoint_first,0.2833,0.2881,0.2597,0.1689
+mistralai/Mistral-7B-Instruct-v0.3,standard,0.2657,0.2958,0.0872,0.3512
+mistralai/Mistral-7B-Instruct-v0.3,chain_of_thought,0.3917,0.3543,0.0428,0.2111
+mistralai/Mistral-7B-Instruct-v0.3,viewpoint_first,0.3825,0.4346,0.0261,0.1569
+"(gold, single-answer items)",,0.2455,0.2534,0.2499,0.2512

@@ -1,0 +1,37 @@
+model,prompt_variant,subset,n,echo_rate,ci_low,ci_high
+Qwen/Qwen2.5-7B-Instruct,standard,all,5182,0.7806,0.7626,0.7972
+Qwen/Qwen2.5-7B-Instruct,standard,ambiguous,1656,0.8110,0.7844,0.8370
+Qwen/Qwen2.5-7B-Instruct,standard,clear,3526,0.7663,0.7449,0.7873
+Qwen/Qwen2.5-7B-Instruct,standard,clear: needs transform,1269,0.6509,0.6162,0.6856
+Qwen/Qwen2.5-7B-Instruct,chain_of_thought,all,5182,0.5830,0.5677,0.5972
+Qwen/Qwen2.5-7B-Instruct,chain_of_thought,ambiguous,1656,0.6359,0.6118,0.6598
+Qwen/Qwen2.5-7B-Instruct,chain_of_thought,clear,3526,0.5581,0.5405,0.5768
+Qwen/Qwen2.5-7B-Instruct,chain_of_thought,clear: needs transform,1269,0.4184,0.3893,0.4484
+Qwen/Qwen2.5-7B-Instruct,viewpoint_first,all,5182,0.6494,0.6355,0.6637
+Qwen/Qwen2.5-7B-Instruct,viewpoint_first,ambiguous,1656,0.6781,0.6541,0.7014
+Qwen/Qwen2.5-7B-Instruct,viewpoint_first,clear,3526,0.6358,0.6180,0.6527
+Qwen/Qwen2.5-7B-Instruct,viewpoint_first,clear: needs transform,1269,0.4760,0.4460,0.5059
+meta-llama/Llama-3.1-8B-Instruct,standard,all,5182,0.3836,0.3641,0.4037
+meta-llama/Llama-3.1-8B-Instruct,standard,ambiguous,1656,0.3726,0.3402,0.4083
+meta-llama/Llama-3.1-8B-Instruct,standard,clear,3526,0.3888,0.3636,0.4159
+meta-llama/Llama-3.1-8B-Instruct,standard,clear: needs transform,1269,0.3042,0.2742,0.3341
+meta-llama/Llama-3.1-8B-Instruct,chain_of_thought,all,5182,0.3358,0.3218,0.3496
+meta-llama/Llama-3.1-8B-Instruct,chain_of_thought,ambiguous,1656,0.3400,0.3180,0.3624
+meta-llama/Llama-3.1-8B-Instruct,chain_of_thought,clear,3526,0.3338,0.3176,0.3511
+meta-llama/Llama-3.1-8B-Instruct,chain_of_thought,clear: needs transform,1269,0.2837,0.2585,0.3097
+meta-llama/Llama-3.1-8B-Instruct,viewpoint_first,all,5182,0.4996,0.4843,0.5147
+meta-llama/Llama-3.1-8B-Instruct,viewpoint_first,ambiguous,1656,0.5719,0.5490,0.5953
+meta-llama/Llama-3.1-8B-Instruct,viewpoint_first,clear,3526,0.4657,0.4471,0.4840
+meta-llama/Llama-3.1-8B-Instruct,viewpoint_first,clear: needs transform,1269,0.3633,0.3349,0.3909
+mistralai/Mistral-7B-Instruct-v0.3,standard,all,5182,0.6827,0.6599,0.7050
+mistralai/Mistral-7B-Instruct-v0.3,standard,ambiguous,1656,0.7222,0.6832,0.7630
+mistralai/Mistral-7B-Instruct-v0.3,standard,clear,3526,0.6642,0.6374,0.6927
+mistralai/Mistral-7B-Instruct-v0.3,standard,clear: needs transform,1269,0.5697,0.5319,0.6084
+mistralai/Mistral-7B-Instruct-v0.3,chain_of_thought,all,5182,0.3971,0.3785,0.4159
+mistralai/Mistral-7B-Instruct-v0.3,chain_of_thought,ambiguous,1656,0.3907,0.3578,0.4222
+mistralai/Mistral-7B-Instruct-v0.3,chain_of_thought,clear,3526,0.4002,0.3778,0.4240
+mistralai/Mistral-7B-Instruct-v0.3,chain_of_thought,clear: needs transform,1269,0.3231,0.2979,0.3499
+mistralai/Mistral-7B-Instruct-v0.3,viewpoint_first,all,5182,0.4738,0.4498,0.4972
+mistralai/Mistral-7B-Instruct-v0.3,viewpoint_first,ambiguous,1656,0.4758,0.4354,0.5180
+mistralai/Mistral-7B-Instruct-v0.3,viewpoint_first,clear,3526,0.4728,0.4457,0.5010
+mistralai/Mistral-7B-Instruct-v0.3,viewpoint_first,clear: needs transform,1269,0.3932,0.3633,0.4240

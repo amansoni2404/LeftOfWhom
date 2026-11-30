@@ -34,3 +34,19 @@
    squeue -u $USER ; tail -f logs/m1-*.out
    ```
 5. `python scripts/m1/analyze.py --split test` and commit `results/m1_*`.
+
+## Analysis and figures (any machine with the results pulled)
+
+```bash
+python scripts/m1/deep_analysis.py   # results/m1_analysis*.{csv,md}, results/m1_error_examples.md
+python scripts/m1/figures.py         # figures/m1_fig_*.{pdf,png}
+```
+
+- CIs resample whole FoREST scenarios (items from one scene are correlated).
+- Prompt comparisons are paired on the same items: cluster-bootstrap CI of the difference plus an
+  exact McNemar test, Holm-corrected over the 9 model x comparison tests.
+- *Echo* = the answer repeats the context's relation word. On ambiguous items the echo answer is always
+  accepted, so ambiguous-item accuracy and "default frame" partly measure echoing; the clear-item
+  split by whether a viewpoint conversion is needed separates the two.
+- Viewpoint-first: `stated_matches_question` checks whether the declared perspective just restates the
+  question's perspective rather than identifying the context's frame.
