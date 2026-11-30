@@ -1,0 +1,148 @@
+model,item_id,frame,object_type,prediction,gold,split,prompt_variant,seed,raw_output,correct,implied_frame,stated_frame,cue,perspective,obj2_dir,forest_labels,answer_if_relative,answer_if_intrinsic,option_logprobs
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001956_back,intrinsic,with_intrinsic_front,back,front,dev,viewpoint_first,595,"Perspective: camera
+
+Based on the information provided, the cow is located at the back of the car, as it is stated that the cow is outside and behind the car. Since the car is facing away from the camera, the back of the car is the side that is visible to the camera. Therefore, the cow is located at the back of the car from the camera's perspective.",0,relative,relative,clear,camera,back,external intrinsic,back,front,"{""left"": -11.5674, ""right"": -13.6612, ""front"": -13.3916, ""back"": -1.8877}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001855_right,intrinsic,with_intrinsic_front,left,right,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's viewpoint, the suitcase is located on the left side of the bicycle. This is because when looking at the scene, the suitcase is to the left of the bicycle, even though the bicycle is facing right.",0,neither,relative,clear,camera,right,external intrinsic,front,right,"{""left"": -0.1492, ""right"": -11.4929, ""front"": -14.6335, ""back"": -16.0554}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT001284_left,relative,with_intrinsic_front,right,left,dev,viewpoint_first,595,"Perspective: cat
+
+From the cat's point of view, the cow is on the right side. This is because the cat is facing left relative to the observer, so the cow, which is in front of the cat, would be on the right side when viewed from the cat's perspective.",0,neither,intrinsic,clear,relatum,left,external relative,left,front,"{""left"": -8.8572, ""right"": -0.2244, ""front"": -13.0096, ""back"": -14.8768}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000008_right,relative,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: camera
+
+From the bus's view, the bicycle would be on the left side of the bus.",0,neither,relative,clear,relatum,right,external relative,front,right,"{""left"": -0.3664, ""right"": -11.0383, ""front"": -14.3977, ""back"": -14.5383}"
+mistralai/Mistral-7B-Instruct-v0.3,A-camera-FRTEXT000119_left,ambiguous,with_intrinsic_front,left,back|right,dev,viewpoint_first,595,"Perspective: camera
+
+The chair is on the right of the cow, so from the camera's viewpoint, the chair is on the cow's left side.",0,neither,relative,ambiguous,camera,left,external intrinsic|external relative,right,back,"{""left"": -1.0564, ""right"": -8.3768, ""front"": -12.5721, ""back"": -12.2361}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT000378_back,relative,with_intrinsic_front,right,front,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's viewpoint, the deer would be on the right side of the bus, as the bus is facing away from the observer.",0,neither,relative,clear,camera,back,external relative,front,back,"{""left"": -7.3393, ""right"": -0.2378, ""front"": -9.0424, ""back"": -14.4292}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT001246_back,intrinsic,with_intrinsic_front,left,left,dev,viewpoint_first,595,"Perspective: bus
+From the bus's perspective, the cow is on the left side of it.",1,indistinguishable,intrinsic,clear,relatum,back,external intrinsic,left,left,"{""left"": -0.1276, ""right"": -12.1745, ""front"": -16.0143, ""back"": -17.0495}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000954_right,relative,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: chicken
+
+From the chicken's perspective, the suitcase would be on its left side. This is because the chicken is facing right relative to the observer, so anything to its right from the observer's view would be on its left side.",0,neither,intrinsic,clear,relatum,right,external relative,front,right,"{""left"": -0.691, ""right"": -11.6402, ""front"": -13.2027, ""back"": -11.8356}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT002726_left,intrinsic,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's perspective, the car is on the right side of the deer.",1,intrinsic,relative,clear,camera,left,external intrinsic,back,right,"{""left"": -12.7141, ""right"": -0.1203, ""front"": -16.9406, ""back"": -15.6438}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001673_right,relative,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: camera
+
+From the observer's perspective, the bag appears to be on the left side of the bicycle. This is because the bicycle is facing right, so anything to its left would be on the observer's left as well.",0,neither,relative,clear,camera,right,external relative,front,right,"{""left"": -0.0986, ""right"": -10.8486, ""front"": -13.4619, ""back"": -15.1182}"
+mistralai/Mistral-7B-Instruct-v0.3,A-relatum-FRTEXT000467_right,ambiguous,with_intrinsic_front,left,right|front,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's viewpoint, the chair is on the left side of the bench. This is because the bench is facing right relative to the camera, so anything on its left side would appear on our right side (the observer's left).",0,neither,relative,ambiguous,relatum,right,external intrinsic|external relative,right,front,"{""left"": -0.7467, ""right"": -6.8795, ""front"": -13.4733, ""back"": -15.3737}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT002766_front,intrinsic,with_intrinsic_front,right,front,dev,viewpoint_first,595,"Perspective: bicycle
+The bus is on the right side of the bicycle.",0,neither,intrinsic,clear,camera,front,external intrinsic,front,front,"{""left"": -10.4489, ""right"": -0.1598, ""front"": -14.0426, ""back"": -14.4216}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT002286_front,intrinsic,with_intrinsic_front,right,front,dev,viewpoint_first,595,"Perspective: cat
+
+The container is on the cat's right side. This is because the cat is facing toward the camera, so whatever is on the cat's left side would be hidden from the camera's view, and the container is visible in the scene.",0,neither,intrinsic,clear,relatum,front,external intrinsic,front,front,"{""left"": -6.194, ""right"": -1.069, ""front"": -8.7409, ""back"": -12.7721}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT001759_back,intrinsic,with_intrinsic_front,back,back,dev,viewpoint_first,595,"Perspective: car
+
+From the car's perspective, the container would appear to be at the back of the car.",1,intrinsic,intrinsic,clear,relatum,back,external intrinsic,front,back,"{""left"": -15.4846, ""right"": -16.3948, ""front"": -14.3166, ""back"": -0.0198}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000030_front,relative,with_intrinsic_front,right,front,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's viewpoint, the cow is on the right side of the sheep.",0,neither,relative,clear,relatum,front,external relative,front,front,"{""left"": -8.4221, ""right"": -0.9612, ""front"": -14.5276, ""back"": -15.5882}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000096_front,relative,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: camera
+
+In this case, since the tree is to the left of the bench from the observer's viewpoint and the bench is facing the observer, the tree would be on the right side of the bench when viewed from the bench's perspective.",1,relative,relative,clear,relatum,front,external relative,right,left,"{""left"": -7.7554, ""right"": -0.5054, ""front"": -13.5366, ""back"": -14.5679}"
+mistralai/Mistral-7B-Instruct-v0.3,A-relatum-FRTEXT000753_left,ambiguous,with_intrinsic_front,right,left|front,dev,viewpoint_first,595,"Perspective: camera
+
+The umbrella is on the right side of the deer, as viewed from the camera.",0,neither,relative,ambiguous,relatum,left,external intrinsic|external relative,left,front,"{""left"": -7.3264, ""right"": -0.1467, ""front"": -16.5373, ""back"": -17.7326}"
+mistralai/Mistral-7B-Instruct-v0.3,A-camera-FRTEXT001190_front,ambiguous,with_intrinsic_front,back,back|back,dev,viewpoint_first,595,"Perspective: camera
+
+The deer appears to be on the back side of the chair.",1,indistinguishable,relative,ambiguous,camera,front,external intrinsic|external relative,back,back,"{""left"": -13.2421, ""right"": -14.6484, ""front"": -16.0312, ""back"": -0.0078}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001859_right,intrinsic,with_intrinsic_front,left,back,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's perspective, the container is on the left of the sheep.",0,relative,relative,clear,camera,right,external intrinsic,left,back,"{""left"": -0.2034, ""right"": -13.5667, ""front"": -16.7816, ""back"": -16.6566}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000872_right,relative,with_intrinsic_front,left,right,dev,viewpoint_first,595,"Perspective: chair
+
+From the chair's perspective, the bench would be on its left side. This is because the chair is facing right relative to the camera, so when looking at the scene from the chair's point of view, the bench would be on the left side.",0,neither,intrinsic,clear,relatum,right,external relative,right,front,"{""left"": -0.2527, ""right"": -11.7996, ""front"": -13.1082, ""back"": -12.4871}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000933_right,intrinsic,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: chair
+
+From the chair's perspective, the sheep would appear to be on the left side. This is because the sheep is in front of the chair and the chair is facing right relative to the camera. So, when looking from the chair's point of view, the direction the chair is not facing (left) is where the sheep would be.",0,neither,intrinsic,clear,relatum,right,external intrinsic,right,front,"{""left"": -0.0835, ""right"": -10.0991, ""front"": -12.8413, ""back"": -14.2944}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT001846_right,relative,with_intrinsic_front,back,back,dev,viewpoint_first,595,"Perspective: camera
+
+From the car's viewpoint, the cat would be positioned at the back of the car. This is because the cat is on the left side of the car as seen by the observer, and since the car is facing right, the left side would be behind it when viewed from the car's perspective.",1,relative,relative,clear,relatum,right,internal relative,back,left,"{""left"": -7.4711, ""right"": -10.9008, ""front"": -11.018, ""back"": -0.4477}"
+mistralai/Mistral-7B-Instruct-v0.3,A-relatum-FRTEXT001409_back,ambiguous,with_intrinsic_front,left,back|front,dev,viewpoint_first,595,"Perspective: bus
+
+From the bus's perspective, the tree would appear to be on the left side.",0,neither,intrinsic,ambiguous,relatum,back,external intrinsic|external relative,back,front,"{""left"": -0.1003, ""right"": -9.8893, ""front"": -14.1003, ""back"": -15.6159}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT002352_left,intrinsic,with_intrinsic_front,front,left,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's viewpoint, the dog is located at the front of the bus.",0,relative,relative,clear,camera,left,internal intrinsic,front,left,"{""left"": -11.5136, ""right"": -13.5605, ""front"": -0.1542, ""back"": -16.2363}"
+mistralai/Mistral-7B-Instruct-v0.3,A-relatum-FRTEXT000203_right,ambiguous,with_intrinsic_front,left,back|left,dev,viewpoint_first,595,"Perspective: cat
+In the cat's view, the tree is on the left side.",1,intrinsic,intrinsic,ambiguous,relatum,right,external intrinsic|external relative,back,left,"{""left"": -0.1612, ""right"": -12.3175, ""front"": -16.9503, ""back"": -17.4972}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT000230_left,relative,with_intrinsic_front,left,right,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's viewpoint, the fire hydrant appears to be on the left side of the horse. This is because the horse is facing left relative to the camera, so the right side of the horse (as seen from the camera) would be the side where the fire hydrant is located.",0,neither,relative,clear,camera,left,external relative,right,back,"{""left"": -0.0677, ""right"": -10.3567, ""front"": -15.3606, ""back"": -17.6536}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT000595_right,intrinsic,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: chicken
+
+From the chicken's point of view, the bench is on the left side.",0,neither,intrinsic,clear,camera,right,external intrinsic,right,front,"{""left"": -0.263, ""right"": -11.1927, ""front"": -14.6185, ""back"": -13.4075}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001510,relative,without_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's viewpoint, the bag is in front of the container, as it is positioned outside the container and closer to the camera.",1,relative,relative,clear,camera,nan,external relative,front,,"{""left"": -11.4034, ""right"": -13.587, ""front"": -0.3566, ""back"": -13.3253}"
+mistralai/Mistral-7B-Instruct-v0.3,A-relatum-FRTEXT001313_front,ambiguous,with_intrinsic_front,right,front|front,dev,viewpoint_first,595,"Perspective: horse
+
+From the horse's point of view, the water tank is on its right side.",0,neither,intrinsic,ambiguous,relatum,front,external intrinsic|external relative,front,front,"{""left"": -6.2458, ""right"": -0.4255, ""front"": -13.1012, ""back"": -13.3161}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT002412_front,relative,with_intrinsic_front,left,right,dev,viewpoint_first,595,"Perspective: bicycle
+
+From the bicycle's viewpoint, the water tank is on the left side of the bicycle.",0,intrinsic,intrinsic,clear,relatum,front,external relative,right,left,"{""left"": -0.0179, ""right"": -11.4397, ""front"": -17.2952, ""back"": -18.1272}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT000043,relative,without_intrinsic_front,left,left,dev,viewpoint_first,595,"Perspective: camera
+
+The chair is on the left of the water tank, as observed from the camera's viewpoint.",1,relative,relative,clear,camera,nan,external relative,left,,"{""left"": -0.0716, ""right"": -10.1262, ""front"": -17.2903, ""back"": -18.5755}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001044_back,intrinsic,with_intrinsic_front,right,front,dev,viewpoint_first,595,"Perspective: camera
+
+The bench appears to be on the cow's right side, as seen from the camera perspective, because the bench is behind the cow and the cow is facing away from the camera.",0,neither,relative,clear,camera,back,external intrinsic,back,front,"{""left"": -8.5418, ""right"": -0.2371, ""front"": -13.323, ""back"": -11.5418}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT001117_left,relative,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: camera
+
+The car is located on the right side of the dog, as viewed from the camera's perspective, because the car is behind the dog and the dog is facing left relative to the camera.",1,relative,relative,clear,relatum,left,external relative,right,back,"{""left"": -10.2743, ""right"": -0.1415, ""front"": -16.1532, ""back"": -11.6493}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000510_right,intrinsic,with_intrinsic_front,left,left,dev,viewpoint_first,595,"Perspective: bus
+
+The umbrella is located on the left of the bus.",1,intrinsic,intrinsic,clear,relatum,right,external intrinsic,back,left,"{""left"": -0.0459, ""right"": -10.9834, ""front"": -15.4795, ""back"": -17.7256}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT001972_front,intrinsic,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: bus
+
+From the bus's perspective, the box is at the front of the bus.",1,indistinguishable,intrinsic,clear,relatum,front,internal intrinsic,front,front,"{""left"": -14.838, ""right"": -15.9279, ""front"": -0.0138, ""back"": -15.7404}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT000974_back,relative,with_intrinsic_front,right,front,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's viewpoint, the bicycle is located on the right side of the car. This is because the car is facing away from the camera, so the side of the car that is visible to the camera is its right side, and the bicycle is in front of that side.",0,neither,relative,clear,camera,back,external relative,front,back,"{""left"": -7.259, ""right"": -0.5794, ""front"": -9.6106, ""back"": -15.1301}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT000258_left,relative,with_intrinsic_front,right,back,dev,viewpoint_first,595,"Perspective: camera
+
+From the camera's perspective, the fire hydrant is on the right side of the dog. This is because the dog is facing left relative to the camera, so the hydrant, which is behind the dog, is on the right side of the dog when viewed from the camera's position.",0,intrinsic,relative,clear,camera,left,external relative,back,right,"{""left"": -9.9404, ""right"": -0.3388, ""front"": -13.8075, ""back"": -14.9794}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT001953_left,relative,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: chair
+
+From the chair's perspective, the fire hydrant is located on the right side.",1,relative,intrinsic,clear,relatum,left,external relative,right,back,"{""left"": -10.0428, ""right"": -0.2069, ""front"": -14.9257, ""back"": -15.3124}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT002143_left,relative,with_intrinsic_front,right,left,dev,viewpoint_first,595,"Perspective: camera
+
+The cow appears to be on the right side of the bus from the camera's perspective. This is because the bus is facing left relative to the camera, so anything on the left side of the bus from the camera's view would be on the right side of the bus in terms of its own orientation.",0,neither,relative,clear,camera,left,internal relative,left,front,"{""left"": -7.0299, ""right"": -0.0924, ""front"": -12.7838, ""back"": -15.2955}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000444_front,relative,with_intrinsic_front,left,right,dev,viewpoint_first,595,"Perspective: bus
+
+The fire hydrant is on the left of the bus from its own viewpoint, as it is inside and on the left when looking forward from the bus.",0,intrinsic,intrinsic,clear,relatum,front,internal relative,right,left,"{""left"": -0.051, ""right"": -12.3713, ""front"": -15.6486, ""back"": -18.0822}"
+mistralai/Mistral-7B-Instruct-v0.3,A-relatum-FRTEXT001182_front,ambiguous,with_intrinsic_front,right,left|right,dev,viewpoint_first,595,"Perspective: car
+
+The water tank is positioned to the right of the car, as the car is facing toward the camera.",1,intrinsic,intrinsic,ambiguous,relatum,front,external intrinsic|external relative|internal intrinsic|internal relative,left,right,"{""left"": -10.7443, ""right"": -0.0178, ""front"": -17.1388, ""back"": -17.6896}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001555_left,intrinsic,with_intrinsic_front,left,back,dev,viewpoint_first,595,"Perspective: camera
+
+The fire hydrant appears to be on the right of the chair, which means it is on the left side when looking through the camera perspective.",0,neither,relative,clear,camera,left,external intrinsic,right,back,"{""left"": -0.0416, ""right"": -9.5259, ""front"": -14.2759, ""back"": -14.0416}"
+mistralai/Mistral-7B-Instruct-v0.3,A-relatum-FRTEXT000361_left,ambiguous,with_intrinsic_front,right,front|left,dev,viewpoint_first,595,"Perspective: horse
+
+From the horse's perspective, the box would appear on its right side. This is because the horse is facing left relative to the camera, so when looking at the scene from the horse's viewpoint, the box, which is on the left of the horse as seen by the camera, would be on the horse's right.",0,neither,intrinsic,ambiguous,relatum,left,external intrinsic|external relative,front,left,"{""left"": -9.5481, ""right"": -0.0716, ""front"": -11.1497, ""back"": -10.8528}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000581_front,relative,with_intrinsic_front,right,front,dev,viewpoint_first,595,"Perspective: dog
+
+From the dog's perspective, the fire hydrant would appear to be on the right side. This is because the dog is facing toward the camera, so anything on the left side as seen by the camera would be on the right side for the dog.",0,neither,intrinsic,clear,relatum,front,external relative,front,front,"{""left"": -10.3667, ""right"": -0.0542, ""front"": -11.6089, ""back"": -17.0268}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001247_left,intrinsic,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: car
+
+From the car's perspective, the chicken is at the back of the car. Since the car is facing left relative to the camera, the chicken, being at the back, would be on the right side of the car when viewed from the camera's perspective. So, the chicken is on the right side of the car from the camera's viewpoint.",1,intrinsic,intrinsic,clear,camera,left,internal intrinsic,back,right,"{""left"": -10.4675, ""right"": -0.2409, ""front"": -14.2761, ""back"": -14.0104}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001265_right,intrinsic,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: deer
+
+The bench appears to be on the left side of the deer.",0,neither,intrinsic,clear,camera,right,external intrinsic,right,front,"{""left"": -0.0322, ""right"": -11.2197, ""front"": -16.7978, ""back"": -16.0166}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000751_left,relative,with_intrinsic_front,right,back,dev,viewpoint_first,595,"Perspective: car
+
+In the car's view, the bag is positioned on the right side of the car.",0,intrinsic,intrinsic,clear,relatum,left,internal relative,back,right,"{""left"": -12.8142, ""right"": -0.0173, ""front"": -16.2712, ""back"": -13.9158}"
+mistralai/Mistral-7B-Instruct-v0.3,C-relatum-FRCLTEXT000581_right,relative,with_intrinsic_front,left,right,dev,viewpoint_first,595,"Perspective: dog
+
+From the dog's view, the fire hydrant is on the left side.",0,neither,intrinsic,clear,relatum,right,external relative,right,front,"{""left"": -0.1888, ""right"": -12.4935, ""front"": -15.2865, ""back"": -17.1282}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001076_left,intrinsic,with_intrinsic_front,right,left,dev,viewpoint_first,595,"Perspective: deer
+
+From the deer's perspective, the container would appear on the right side. This is because the deer is facing left, so anything on its left side would be behind it, and anything on its right side would be in front of it.",0,neither,intrinsic,clear,camera,left,external intrinsic,front,left,"{""left"": -11.3097, ""right"": -0.0284, ""front"": -12.0128, ""back"": -15.9933}"
+mistralai/Mistral-7B-Instruct-v0.3,C-camera-FRCLTEXT001701_right,intrinsic,with_intrinsic_front,left,right,dev,viewpoint_first,595,"Perspective: horse
+
+From the horse's perspective, the suitcase would be on its left side.",0,neither,intrinsic,clear,camera,right,external intrinsic,front,right,"{""left"": -0.094, ""right"": -10.7893, ""front"": -14.719, ""back"": -14.3323}"

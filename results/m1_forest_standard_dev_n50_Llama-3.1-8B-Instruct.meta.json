@@ -1,0 +1,22 @@
+{
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "requested_revision": null,
+  "resolved_commit": null,
+  "dtype": "float16",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "has_chat_template": true,
+  "variant": "standard",
+  "prompt_version": "v2",
+  "split": "dev",
+  "n_items": 50,
+  "subset": 50,
+  "seed": 595,
+  "generation": {
+    "max_new_tokens": 256
+  },
+  "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
+  "repo_commit": "d4b65543e23a5e4a3d7af908730415c9456c717c",
+  "seconds_last_job": 4.2,
+  "accuracy": 0.28
+}

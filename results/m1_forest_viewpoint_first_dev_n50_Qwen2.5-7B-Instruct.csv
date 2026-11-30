@@ -1,0 +1,179 @@
+model,item_id,frame,object_type,prediction,gold,split,prompt_variant,seed,raw_output,correct,implied_frame,stated_frame,cue,perspective,obj2_dir,forest_labels,answer_if_relative,answer_if_intrinsic,option_logprobs
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001956_back,intrinsic,with_intrinsic_front,back,front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's viewpoint, the car is facing away from the camera. Therefore, anything behind the car would be in the direction the car is facing. Since the cow is described as being behind the car relative to the car, from the camera's perspective, the cow is located in the back. 
+
+Answer: back",0,relative,relative,clear,camera,back,external intrinsic,back,front,"{""left"": -20.1229, ""right"": -20.7244, ""front"": -15.3338, ""back"": -0.2791}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001855_right,intrinsic,with_intrinsic_front,front,right,dev,viewpoint_first,595,"Perspective: bicycle
+
+Reasoning: From the bicycle's perspective, which is facing right relative to the camera, the suitcase is in front of the bicycle. Therefore, the suitcase is located in the front with respect to the bicycle's location.",0,relative,intrinsic,clear,camera,right,external intrinsic,front,right,"{""left"": -25.5938, ""right"": -23.5548, ""front"": -0.0001, ""back"": -24.2188}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT001284_left,relative,with_intrinsic_front,right,left,dev,viewpoint_first,595,"Perspective: cat
+
+Reasoning: From the cat's perspective, since the cat is facing left relative to the observer, the cow, which is in front of the cat, would be on the right side of the cat. Therefore, the answer is right.",0,neither,intrinsic,clear,relatum,left,external relative,left,front,"{""left"": -21.7969, ""right"": -0.0001, ""front"": -24.2032, ""back"": -28.0391}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000008_right,relative,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: bus
+
+Reasoning: Since the bus is facing right relative to you, when viewed from the bus's perspective, the bicycle, which is on your right, would be on the left side of the bus. Therefore, the answer is left.",0,neither,intrinsic,clear,relatum,right,external relative,front,right,"{""left"": -0.0002, ""right"": -19.7346, ""front"": -24.7424, ""back"": -28.1564}"
+Qwen/Qwen2.5-7B-Instruct,A-camera-FRTEXT000119_left,ambiguous,with_intrinsic_front,right,back|right,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that the chair is on the right of the cow and the cow is facing left relative to the camera. Therefore, from the camera's perspective, the chair is on the right side of the cow. 
+
+Answer: right",1,relative,relative,ambiguous,camera,left,external intrinsic|external relative,right,back,"{""left"": -18.8304, ""right"": -0.1116, ""front"": -20.6116, ""back"": -23.9085}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT000378_back,relative,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's viewpoint, the deer is in front of the bus because you mentioned that the deer is ""in front of a bus from my point of view."" Therefore, the answer is front.",1,relative,relative,clear,camera,back,external relative,front,back,"{""left"": -27.9063, ""right"": -27.8047, ""front"": -0.0, ""back"": -26.8906}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT001246_back,intrinsic,with_intrinsic_front,left,left,dev,viewpoint_first,595,"Perspective: bus
+
+Reasoning: Since the bus is facing away from the camera, we need to consider the orientation of the bus itself to determine the spatial relations. Given that the cow is on the left of the bus from the perspective of the observer (camera), when viewed from the bus's perspective, which is facing away from the camera, the cow would still be on the left side of the bus. Therefore, the relation of the cow to the bus is ""left"".",1,indistinguishable,intrinsic,clear,relatum,back,external intrinsic,left,left,"{""left"": -0.0001, ""right"": -23.9376, ""front"": -25.5079, ""back"": -30.2501}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000954_right,relative,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: chicken
+
+Reasoning: Since the chicken is facing right relative to you, from its perspective, the suitcase would be to its left. Therefore, the relation of the suitcase to the chicken is ""left"".",0,neither,intrinsic,clear,relatum,right,external relative,front,right,"{""left"": -0.0001, ""right"": -23.9767, ""front"": -22.883, ""back"": -25.9689}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT002726_left,intrinsic,with_intrinsic_front,back,right,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that the deer is facing left relative to the camera. Therefore, from the camera's perspective, the car is behind the deer since it is mentioned to be ""back of a deer relative to the deer."" Thus, the answer is ""back.""",0,relative,relative,clear,camera,left,external intrinsic,back,right,"{""left"": -26.211, ""right"": -27.4922, ""front"": -18.9688, ""back"": -0.0001}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001673_right,relative,with_intrinsic_front,right,front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the observer's perspective, the bicycle is facing right. Therefore, anything in front of the bicycle would be to the right of the observer. Since the bag is in front of the bicycle relative to the observer, the bag appears to be on the right side of the bicycle. Thus, the answer is right.",0,intrinsic,relative,clear,camera,right,external relative,front,right,"{""left"": -24.0782, ""right"": -0.0001, ""front"": -29.7891, ""back"": -31.3673}"
+Qwen/Qwen2.5-7B-Instruct,A-relatum-FRTEXT000467_right,ambiguous,with_intrinsic_front,front,right|front,dev,viewpoint_first,595,"Perspective: bench
+
+Reasoning: Since the bench is facing right relative to the camera, we need to consider the bench's perspective. From the bench's viewpoint, the chair is in front of it because the chair is described as being in front of the bench from the camera's perspective. Therefore, the chair is positioned in front of the bench. 
+
+Answer: front",1,intrinsic,intrinsic,ambiguous,relatum,right,external intrinsic|external relative,right,front,"{""left"": -18.0731, ""right"": -19.0106, ""front"": -0.2449, ""back"": -16.8153}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT002766_front,intrinsic,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: bicycle
+
+Reasoning: Since the context states that the bicycle is facing toward the camera, we should consider the spatial relations from the bicycle's own perspective. Given that the bus is in front of the bicycle relative to this perspective, the bus is directly ahead of the bicycle. Therefore, from the bicycle's position, the bus is in the front.",1,indistinguishable,intrinsic,clear,camera,front,external intrinsic,front,front,"{""left"": -28.1877, ""right"": -27.4298, ""front"": -0.0001, ""back"": -25.0314}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT002286_front,intrinsic,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: cat
+
+Reasoning: Since the context states that the cat is facing toward the camera, we should describe the spatial relations from the cat's perspective. Given that the container is in front of the cat relative to the cat, the container is located in the front with respect to the cat's location.",1,indistinguishable,intrinsic,clear,relatum,front,external intrinsic,front,front,"{""left"": -25.1798, ""right"": -25.0705, ""front"": -0.0002, ""back"": -27.7189}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT001759_back,intrinsic,with_intrinsic_front,back,back,dev,viewpoint_first,595,"Perspective: car
+
+From the car's perspective, since the car is facing away from the camera, the container, which is behind the car, would appear to be in the back. Therefore, the container appears to be oriented back relative to the car's position.",1,intrinsic,intrinsic,clear,relatum,back,external intrinsic,front,back,"{""left"": -26.4531, ""right"": -27.4063, ""front"": -21.125, ""back"": -0.0}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000030_front,relative,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's viewpoint, the cow is in front of the sheep because the sheep is facing towards the camera. Therefore, the cow must be positioned in front of the sheep.
+
+Answer: front",1,indistinguishable,relative,clear,relatum,front,external relative,front,front,"{""left"": -19.4715, ""right"": -20.0497, ""front"": -1.0262, ""back"": -17.6981}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000096_front,relative,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: bench
+
+Reasoning: From the bench's perspective, since the bench is facing toward the observer, the tree, which is to the left of the bench relative to the observer, would be to the right of the bench when viewed from the bench's position. Therefore, the answer is right.",1,relative,intrinsic,clear,relatum,front,external relative,right,left,"{""left"": -22.5625, ""right"": -0.0, ""front"": -28.9609, ""back"": -29.3359}"
+Qwen/Qwen2.5-7B-Instruct,A-relatum-FRTEXT000753_left,ambiguous,with_intrinsic_front,right,left|front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: Since the context specifies that the deer is facing left relative to the camera, we can determine the position of the umbrella based on this orientation. If the umbrella is in front of the deer, and the deer is facing left, then the umbrella must be to the right of the deer from the camera's perspective. Therefore, the umbrella is located to the right of the deer.",0,neither,relative,ambiguous,relatum,left,external intrinsic|external relative,left,front,"{""left"": -22.6251, ""right"": -0.0001, ""front"": -27.2735, ""back"": -30.7423}"
+Qwen/Qwen2.5-7B-Instruct,A-camera-FRTEXT001190_front,ambiguous,with_intrinsic_front,back,back|back,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's perspective, the chair is facing toward the camera, so the back of the chair is what we would see when looking directly at it. Since the deer is behind the chair, relative to the camera, the deer would appear to be at the back of the chair. Therefore, the answer is ""back.""",1,indistinguishable,relative,ambiguous,camera,front,external intrinsic|external relative,back,back,"{""left"": -24.8205, ""right"": -25.7736, ""front"": -19.0783, ""back"": -0.0002}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001859_right,intrinsic,with_intrinsic_front,left,back,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that the sheep is facing right relative to the camera. Therefore, from the camera's perspective, the container, which is to the left of the sheep, would be to the left of the sheep as well. 
+
+Answer: left",0,relative,relative,clear,camera,right,external intrinsic,left,back,"{""left"": -0.1984, ""right"": -14.0734, ""front"": -20.0734, ""back"": -23.3155}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000872_right,relative,with_intrinsic_front,front,right,dev,viewpoint_first,595,"Perspective: chair
+
+Reasoning: Since the chair is facing right relative to the camera, from the chair's perspective, the bench would be in front of it. Therefore, the relation of the bench to the chair is ""front"".",0,intrinsic,intrinsic,clear,relatum,right,external relative,right,front,"{""left"": -23.3598, ""right"": -23.9223, ""front"": -0.0005, ""back"": -23.9614}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000933_right,intrinsic,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: chair
+
+Reasoning: Since the chair is facing right relative to the camera, we need to consider the orientation of the sheep relative to the chair itself. Given that the sheep is in front of the chair, from the chair's perspective, the sheep would be in the front. Therefore, the answer is front.",1,intrinsic,intrinsic,clear,relatum,right,external intrinsic,right,front,"{""left"": -22.8519, ""right"": -23.4847, ""front"": -0.0003, ""back"": -23.0003}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT001846_right,relative,with_intrinsic_front,left,back,dev,viewpoint_first,595,"Perspective: car
+
+Reasoning: From the car's perspective, which is facing right, the cat is positioned to the left of the car. Therefore, in the car view, the cat is on the left.",0,intrinsic,intrinsic,clear,relatum,right,internal relative,back,left,"{""left"": -0.0, ""right"": -23.1094, ""front"": -25.1485, ""back"": -30.5469}"
+Qwen/Qwen2.5-7B-Instruct,A-relatum-FRTEXT001409_back,ambiguous,with_intrinsic_front,back,back|front,dev,viewpoint_first,595,"Perspective: bus
+
+Reasoning: Since the bus is facing away from the camera, we need to consider the orientation of the tree relative to the bus from the bus's perspective. Given that the tree is in front of the bus, when viewed from inside the bus, the tree would appear to be in the back. Therefore, the tree appears to be oriented back relative to the bus's position.",1,relative,intrinsic,ambiguous,relatum,back,external intrinsic|external relative,back,front,"{""left"": -28.0469, ""right"": -28.75, ""front"": -22.7656, ""back"": -0.0}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT002352_left,intrinsic,with_intrinsic_front,left,left,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that the bus is facing left relative to the camera. Therefore, when we describe the dog's position relative to the bus based on the camera angle, we should consider the left and right directions as seen by the camera.
+
+Given that the dog is at the front of the bus relative to the bus itself, but we are describing this from the camera's perspective, the dog would be to the left of the bus since the bus is facing left.
+
+Answer: left",1,intrinsic,relative,clear,camera,left,internal intrinsic,front,left,"{""left"": -0.0245, ""right"": -18.7432, ""front"": -14.6495, ""back"": -24.9854}"
+Qwen/Qwen2.5-7B-Instruct,A-relatum-FRTEXT000203_right,ambiguous,with_intrinsic_front,left,back|left,dev,viewpoint_first,595,"Perspective: cat
+
+Reasoning: From the cat's viewpoint, since the cat is facing right relative to the camera, the tree, which is on the left of the cat, would be on the opposite side, i.e., to the left of the cat. Therefore, in the cat view, the tree is positioned to the left.",1,intrinsic,intrinsic,ambiguous,relatum,right,external intrinsic|external relative,back,left,"{""left"": -0.0, ""right"": -21.7656, ""front"": -26.375, ""back"": -31.7813}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT000230_left,relative,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's perspective, the fire hydrant is on the right of the horse. Since the horse is facing left, the fire hydrant would still be on the right side of the horse when viewed from the camera's perspective. Therefore, the fire hydrant appears to be oriented to the right relative to the horse's position.",1,relative,relative,clear,camera,left,external relative,right,back,"{""left"": -21.375, ""right"": -0.0, ""front"": -29.0703, ""back"": -30.4766}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT000595_right,intrinsic,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: chicken
+
+Reasoning: The context states that the chicken is facing right relative to the camera. This means that from the chicken's perspective, the right side of the chicken is what the camera would see as the front. Since the bench is on the right of the chicken relative to the camera, it would be on the front of the chicken. Therefore, the bench is in the front from the chicken's position.",1,intrinsic,intrinsic,clear,camera,right,external intrinsic,right,front,"{""left"": -21.1564, ""right"": -22.7033, ""front"": -0.0001, ""back"": -24.047}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001510,relative,without_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that the bag is in front of the container and outside of the container. From the camera's viewpoint, if we consider the front as the direction where the bag is located, then the bag is positioned in front of the container. Therefore, the answer is ""front"".",1,relative,relative,clear,camera,nan,external relative,front,,"{""left"": -26.9532, ""right"": -27.7266, ""front"": -0.0, ""back"": -27.0235}"
+Qwen/Qwen2.5-7B-Instruct,A-relatum-FRTEXT001313_front,ambiguous,with_intrinsic_front,front,front|front,dev,viewpoint_first,595,"Perspective: horse
+
+Reasoning: Since the context states that the horse is facing toward the camera, we need to consider the horse's viewpoint. From the horse's perspective, the water tank is in front of it because it is directly in the horse's forward direction. Therefore, the answer is front.",1,indistinguishable,intrinsic,ambiguous,relatum,front,external intrinsic|external relative,front,front,"{""left"": -26.2501, ""right"": -26.4142, ""front"": -0.0001, ""back"": -26.7111}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT002412_front,relative,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: bicycle
+
+Reasoning: From the bicycle's viewpoint, which is facing toward the camera, the water tank is on the opposite side of the bicycle. Since the water tank is described as being on the left of the bicycle relative to the camera, it would be on the right side of the bicycle. Therefore, the answer is right.",1,relative,intrinsic,clear,relatum,front,external relative,right,left,"{""left"": -22.9219, ""right"": -0.0, ""front"": -27.1875, ""back"": -28.4453}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT000043,relative,without_intrinsic_front,left,left,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that ""A chair is on the left of a water tank."" This description is given from the perspective of someone observing the scene from a certain viewpoint. Therefore, if we consider this statement from the camera's viewpoint, the chair would be positioned to the left of the water tank. Thus, the answer is ""left.""",1,relative,relative,clear,camera,nan,external relative,left,,"{""left"": -0.0, ""right"": -24.7188, ""front"": -27.7969, ""back"": -34.0938}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001044_back,intrinsic,with_intrinsic_front,back,front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's perspective, the bench is behind the cow since the context states that ""A bench is behind a cow relative to the cow."" This means that if you were looking at the scene through the camera, the bench would appear behind the cow. Therefore, the bench appears to be oriented ""back"" relative to the cow's position.",0,relative,relative,clear,camera,back,external intrinsic,back,front,"{""left"": -24.3207, ""right"": -25.6489, ""front"": -22.5864, ""back"": -0.0004}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT001117_left,relative,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's perspective, the car is behind the dog and the dog is facing left. Therefore, the car is to the right of the dog since it is behind and to the left of the dog's orientation.
+
+Answer: right",1,relative,relative,clear,relatum,left,external relative,right,back,"{""left"": -19.7546, ""right"": -0.0514, ""front"": -19.8249, ""back"": -21.1452}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000510_right,intrinsic,with_intrinsic_front,left,left,dev,viewpoint_first,595,"Perspective: bus
+
+Reasoning: From the bus's perspective, which is facing right relative to the camera, an object on the left of the bus would remain on the left as observed from the bus itself. Therefore, the umbrella is located on the left with respect to the bus's location.",1,intrinsic,intrinsic,clear,relatum,right,external intrinsic,back,left,"{""left"": -0.0001, ""right"": -22.8438, ""front"": -23.6563, ""back"": -28.5235}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT001972_front,intrinsic,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: bus
+
+From the bus's perspective, since the box is described as being ""at front of a bus,"" it means the box is positioned in the direction the bus is facing. Therefore, in relation to the bus, the box is in the front.",1,indistinguishable,intrinsic,clear,relatum,front,internal intrinsic,front,front,"{""left"": -27.4926, ""right"": -26.7426, ""front"": -0.0005, ""back"": -25.7505}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT000974_back,relative,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that the bicycle is outside and in front of a car relative to the camera. This means that when observing the scene from the camera's viewpoint, the bicycle is positioned in front of the car. Therefore, the answer is front.",1,relative,relative,clear,camera,back,external relative,front,back,"{""left"": -28.5079, ""right"": -27.9532, ""front"": -0.0001, ""back"": -28.2657}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT000258_left,relative,with_intrinsic_front,right,back,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: Since the question asks for the relation from the camera's perspective, we need to consider where the fire hydrant is relative to the camera. Given that the fire hydrant is behind the dog from your perspective and the dog is facing left, the fire hydrant is to the right of the dog from the camera's perspective. Therefore, the answer is right.",0,intrinsic,relative,clear,camera,left,external relative,back,right,"{""left"": -22.0783, ""right"": -0.0001, ""front"": -26.4689, ""back"": -28.7736}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT001953_left,relative,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: chair
+
+Reasoning: From the chair's perspective, if the chair is facing left relative to you, then the fire hydrant, which is behind the chair from your perspective, would be to the right of the chair. Therefore, the fire hydrant is on the right from the chair's position.",1,relative,intrinsic,clear,relatum,left,external relative,right,back,"{""left"": -21.7188, ""right"": -0.0, ""front"": -28.0157, ""back"": -30.8125}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT002143_left,relative,with_intrinsic_front,left,left,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's perspective, the cow is at the left of the bus. Since the bus is facing left relative to the camera, the cow would still be positioned to the left of the bus. Therefore, the cow appears to be oriented to the left relative to the bus's position.",1,relative,relative,clear,camera,left,internal relative,left,front,"{""left"": -0.0001, ""right"": -22.8438, ""front"": -22.7032, ""back"": -28.2969}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000444_front,relative,with_intrinsic_front,front,right,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's perspective, the fire hydrant is on the left of the bus. However, we need to consider the bus's orientation to determine the position relative to the bus itself. Since the bus is facing toward the camera, what is on the left from the camera's perspective would be on the front left of the bus. Therefore, the answer is ""front left,"" but since the options provided only include left, right, front, and back, and assuming the front of the bus is the primary reference for these options, the closest match would be ""front."" 
+
+Answer: front",0,neither,relative,clear,relatum,front,internal relative,right,left,"{""left"": -16.7701, ""right"": -20.0748, ""front"": -0.0279, ""back"": -19.9029}"
+Qwen/Qwen2.5-7B-Instruct,A-relatum-FRTEXT001182_front,ambiguous,with_intrinsic_front,right,left|right,dev,viewpoint_first,595,"Perspective: car
+
+Reasoning: Since the car is facing toward the camera, from the car's perspective, the water tank would be to the right of the car. Therefore, the answer is right.",1,intrinsic,intrinsic,ambiguous,relatum,front,external intrinsic|external relative|internal intrinsic|internal relative,left,right,"{""left"": -23.4845, ""right"": -0.0001, ""front"": -28.6329, ""back"": -30.8751}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001555_left,intrinsic,with_intrinsic_front,right,back,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that the chair is facing left relative to the camera. Therefore, when viewed through the camera's perspective, the fire hydrant, which is on the right of the chair, would appear to be on the opposite side of the chair, which is to the right. 
+
+Answer: right",0,relative,relative,clear,camera,left,external intrinsic,right,back,"{""left"": -17.3487, ""right"": -0.1065, ""front"": -20.919, ""back"": -23.0987}"
+Qwen/Qwen2.5-7B-Instruct,A-relatum-FRTEXT000361_left,ambiguous,with_intrinsic_front,left,front|left,dev,viewpoint_first,595,"Perspective: horse
+
+Reasoning: From the horse's perspective, which is facing left relative to the camera, the box is on the left side of the horse. Therefore, the box appears to be oriented to the left relative to the horse's position.",1,intrinsic,intrinsic,ambiguous,relatum,left,external intrinsic|external relative,front,left,"{""left"": -0.0, ""right"": -22.2188, ""front"": -25.8594, ""back"": -31.4453}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000581_front,relative,with_intrinsic_front,front,front,dev,viewpoint_first,595,"Perspective: dog
+
+Reasoning: Since the dog is facing toward the camera, we need to consider the orientation from the dog's viewpoint. If the fire hydrant is in front of the dog from the camera's angle, then from the dog's perspective, the fire hydrant would be in the front. 
+
+Answer: front",1,indistinguishable,intrinsic,clear,relatum,front,external relative,front,front,"{""left"": -17.5081, ""right"": -18.4221, ""front"": -0.344, ""back"": -17.6643}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001247_left,intrinsic,with_intrinsic_front,right,right,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: The context states that the car is facing left relative to the camera. Therefore, from the camera's perspective:
+- The back of the car would be on the right side.
+- The chicken, being at the back of the car, would also be on the right side from the camera's perspective.
+
+Answer: right",1,intrinsic,relative,clear,camera,left,internal intrinsic,back,right,"{""left"": -15.0441, ""right"": -0.38, ""front"": -18.1925, ""back"": -20.3957}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001265_right,intrinsic,with_intrinsic_front,left,front,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: From the camera's perspective, if the deer is facing right relative to the camera, then the bench, which is on the right of the deer, would appear to be on the left when viewed from the camera's angle. This is because the camera is positioned behind the deer, capturing the scene from its rear view.
+
+Answer: left",0,neither,relative,clear,camera,right,external intrinsic,right,front,"{""left"": -0.1666, ""right"": -14.8697, ""front"": -17.8385, ""back"": -19.6666}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000751_left,relative,with_intrinsic_front,right,back,dev,viewpoint_first,595,"Perspective: car
+
+Reasoning: From the car's perspective, which is facing left relative to the observer, the bag is positioned to the right of the car. Therefore, in the car view, the bag is on the right.",0,intrinsic,intrinsic,clear,relatum,left,internal relative,back,right,"{""left"": -22.8907, ""right"": -0.0001, ""front"": -28.9611, ""back"": -30.4923}"
+Qwen/Qwen2.5-7B-Instruct,C-relatum-FRCLTEXT000581_right,relative,with_intrinsic_front,left,right,dev,viewpoint_first,595,"Perspective: dog
+
+Reasoning: From the dog's viewpoint, since the dog is facing right relative to the camera, the fire hydrant, which is in front of the dog from the camera angle, would be on the left side of the dog. Therefore, the answer is left.",0,neither,intrinsic,clear,relatum,right,external relative,right,front,"{""left"": -0.0, ""right"": -22.3282, ""front"": -23.25, ""back"": -30.9454}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001076_left,intrinsic,with_intrinsic_front,front,left,dev,viewpoint_first,595,"Perspective: deer
+
+Reasoning: From the deer's perspective, the container is in front of it since it is facing left relative to the camera. Therefore, when viewed through the camera's perspective, the container would appear to be in the front relative to the deer's position.",0,relative,intrinsic,clear,camera,left,external intrinsic,front,left,"{""left"": -22.8907, ""right"": -23.2969, ""front"": -0.0001, ""back"": -20.0782}"
+Qwen/Qwen2.5-7B-Instruct,C-camera-FRCLTEXT001701_right,intrinsic,with_intrinsic_front,front,right,dev,viewpoint_first,595,"Perspective: camera
+
+Reasoning: Since the context specifies that the horse is facing right relative to the camera, we need to determine the position of the suitcase from the camera's viewpoint. If the suitcase is in front of the horse from the horse's perspective, then from the camera's perspective, the suitcase would also be in front of the horse. Therefore, the relation of the suitcase to the horse is ""front"".",0,relative,relative,clear,camera,right,external intrinsic,front,right,"{""left"": -20.7665, ""right"": -21.3524, ""front"": -0.0008, ""back"": -24.1962}"

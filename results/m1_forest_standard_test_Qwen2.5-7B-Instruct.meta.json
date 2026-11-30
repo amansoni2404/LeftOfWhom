@@ -1,0 +1,22 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "requested_revision": null,
+  "resolved_commit": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dtype": "float16",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "has_chat_template": true,
+  "variant": "standard",
+  "prompt_version": "v2",
+  "split": "test",
+  "n_items": 5182,
+  "subset": null,
+  "seed": 595,
+  "generation": {
+    "max_new_tokens": 256
+  },
+  "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
+  "repo_commit": "d4b65543e23a5e4a3d7af908730415c9456c717c",
+  "seconds_last_job": 358.5,
+  "accuracy": 0.6878
+}
