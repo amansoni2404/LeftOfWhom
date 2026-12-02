@@ -25,6 +25,7 @@ VARIANTS = ["standard", "chain_of_thought", "viewpoint_first"]
 LABEL = {"standard": "Standard", "chain_of_thought": "Chain-of-thought", "viewpoint_first": "Viewpoint-first"}
 COLOR = {"standard": "#257de0", "chain_of_thought": "#f47230", "viewpoint_first": "#00b894"}
 HATCH = {"standard": "", "chain_of_thought": "////", "viewpoint_first": "\\\\\\\\"}
+LOW_MASS = 0.05  # median probability on the four options below which a run is flagged
 MARKER = {"standard": "o", "chain_of_thought": "s", "viewpoint_first": "D"}
 TEXT, TEXT2, GRID, REF = "#191919", "#666666", "#e6e6e6", "#9c9c9c"
 
@@ -48,7 +49,10 @@ def short_names(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def pretty(m: str) -> str:
-    return m.replace("-Instruct", "").replace("-v0.3", "")
+    """Short name; a dagger marks models with a run whose forced-choice answers are doubtful."""
+    t = short_names(pd.read_csv(RESULTS / "m1_analysis_option_mass.csv"))
+    low = (t[t.model == m].median_mass < LOW_MASS).any()
+    return m.replace("-Instruct", "").replace("-v0.3", "") + ("†" if low else "")
 
 
 def style_axis(ax, ylabel=None, ylim=(0, 1)):
@@ -155,13 +159,48 @@ def fig_stated(svi: pd.DataFrame):
             ax.text(xi, val + 0.02, f"{val:.2f}", ha="center", va="bottom", fontsize=6.5, color=TEXT2)
     ax.axhline(0.5, color=REF, linewidth=0.8, linestyle=(0, (3, 2)), zorder=1)
     ax.text(len(t) - 0.5, 0.5, " chance", color=TEXT2, fontsize=7, va="center", ha="left")
-    ax.set_xticks(x, [pretty(m) for m in t.index])
+    ax.set_xticks(x, [pretty(m).rstrip("†") for m in t.index])  # viewpoint-first runs only
     style_axis(ax, "Share of declared\nperspectives", (0, 1.08))
     ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.3), ncol=1, handlelength=1.4)
     save(fig, "m1_fig_stated_perspective")
 
 
+def fig_confusion(conf: pd.DataFrame, mass: pd.DataFrame):
+    """Intended vs implied frame on clear items whose two readings differ (row-normalised)."""
+    cmap = matplotlib.colors.LinearSegmentedColormap.from_list("blue", ["#ffffff", "#cce3fd", "#338ced", "#0e3d7e"])
+    ms, rows, cols = models(), ["relative", "intrinsic"], ["relative", "intrinsic", "neither"]
+    fig, axes = plt.subplots(len(ms), 3, figsize=(6.3, 4.6), layout="constrained")
+    for i, m in enumerate(ms):
+        for j, v in enumerate(VARIANTS):
+            ax = axes[i, j]
+            g = conf[(conf.model == m) & (conf.prompt_variant == v)]
+            z = g.pivot(index="intended", columns="implied", values="share").loc[rows, cols].to_numpy()
+            im = ax.imshow(z, cmap=cmap, vmin=0, vmax=1, aspect="auto")
+            for y in range(2):
+                for x in range(3):
+                    ax.text(x, y, f"{z[y, x]:.2f}", ha="center", va="center", fontsize=8,
+                            color="white" if z[y, x] > 0.6 else TEXT)
+            ax.set_xticks(range(3), [c.capitalize() for c in cols] if i == len(ms) - 1 else [""] * 3)
+            ax.set_yticks(range(2), [r.capitalize() for r in rows] if j == 0 else [""] * 2)
+            ax.tick_params(length=0)
+            ax.spines[:].set_visible(False)
+            ax.set_xticks([0.5, 1.5], minor=True)
+            ax.set_yticks([0.5], minor=True)
+            ax.grid(which="minor", color="white", linewidth=2)
+            ax.tick_params(which="minor", length=0)
+            low = float(mass[(mass.model == m) & (mass.prompt_variant == v)].median_mass.iloc[0]) < LOW_MASS
+            name = m.replace("-Instruct", "").replace("-v0.3", "")
+            ax.set_title(f"{name}, {LABEL[v].lower()}{'†' if low else ''}", fontsize=7.5)
+    fig.supxlabel("Frame implied by the answer", fontsize=8, color=TEXT2)
+    fig.supylabel("Intended frame", fontsize=8, color=TEXT2)
+    cb = fig.colorbar(im, ax=axes, shrink=0.6, label="Share of items in row")
+    cb.outline.set_visible(False)
+    save(fig, "m1_fig_confusion")
+
+
 def main() -> None:
+    fig_confusion(short_names(pd.read_csv(RESULTS / "m1_analysis_confusion.csv")),
+                  short_names(pd.read_csv(RESULTS / "m1_analysis_option_mass.csv")))
     acc = short_names(pd.read_csv(RESULTS / "m1_analysis_accuracy.csv"))
     fig_transform(acc)
     fig_echo(short_names(pd.read_csv(RESULTS / "m1_analysis_echo.csv")))

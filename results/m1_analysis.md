@@ -213,3 +213,82 @@ For camera questions the relative reading equals the relation word; for relatum 
 | Mistral-7B-Instruct-v0.3 | chain_of_thought | 0.392 | 0.354 | 0.043 | 0.211 |
 | Mistral-7B-Instruct-v0.3 | viewpoint_first | 0.382 | 0.435 | 0.026 | 0.157 |
 | (gold, single-answer items) |  | 0.245 | 0.253 | 0.250 | 0.251 |
+
+## Clear items where the readings differ: intended vs implied frame
+
+| model | prompt_variant | intended | implied | count | n | share |
+|---|---|---|---|---|---|---|
+| Qwen2.5-7B-Instruct | standard | intrinsic | relative | 512 | 1314 | 0.390 |
+| Qwen2.5-7B-Instruct | standard | intrinsic | intrinsic | 660 | 1314 | 0.502 |
+| Qwen2.5-7B-Instruct | standard | intrinsic | neither | 142 | 1314 | 0.108 |
+| Qwen2.5-7B-Instruct | standard | relative | relative | 600 | 1224 | 0.490 |
+| Qwen2.5-7B-Instruct | standard | relative | intrinsic | 429 | 1224 | 0.350 |
+| Qwen2.5-7B-Instruct | standard | relative | neither | 195 | 1224 | 0.159 |
+| Qwen2.5-7B-Instruct | chain_of_thought | intrinsic | relative | 465 | 1314 | 0.354 |
+| Qwen2.5-7B-Instruct | chain_of_thought | intrinsic | intrinsic | 678 | 1314 | 0.516 |
+| Qwen2.5-7B-Instruct | chain_of_thought | intrinsic | neither | 171 | 1314 | 0.130 |
+| Qwen2.5-7B-Instruct | chain_of_thought | relative | relative | 540 | 1224 | 0.441 |
+| Qwen2.5-7B-Instruct | chain_of_thought | relative | intrinsic | 362 | 1224 | 0.296 |
+| Qwen2.5-7B-Instruct | chain_of_thought | relative | neither | 322 | 1224 | 0.263 |
+| Qwen2.5-7B-Instruct | viewpoint_first | intrinsic | relative | 426 | 1314 | 0.324 |
+| Qwen2.5-7B-Instruct | viewpoint_first | intrinsic | intrinsic | 659 | 1314 | 0.502 |
+| Qwen2.5-7B-Instruct | viewpoint_first | intrinsic | neither | 229 | 1314 | 0.174 |
+| Qwen2.5-7B-Instruct | viewpoint_first | relative | relative | 630 | 1224 | 0.515 |
+| Qwen2.5-7B-Instruct | viewpoint_first | relative | intrinsic | 375 | 1224 | 0.306 |
+| Qwen2.5-7B-Instruct | viewpoint_first | relative | neither | 219 | 1224 | 0.179 |
+| Llama-3.1-8B-Instruct | standard | intrinsic | relative | 365 | 1314 | 0.278 |
+| Llama-3.1-8B-Instruct | standard | intrinsic | intrinsic | 428 | 1314 | 0.326 |
+| Llama-3.1-8B-Instruct | standard | intrinsic | neither | 521 | 1314 | 0.396 |
+| Llama-3.1-8B-Instruct | standard | relative | relative | 392 | 1224 | 0.320 |
+| Llama-3.1-8B-Instruct | standard | relative | intrinsic | 275 | 1224 | 0.225 |
+| Llama-3.1-8B-Instruct | standard | relative | neither | 557 | 1224 | 0.455 |
+| Llama-3.1-8B-Instruct | chain_of_thought | intrinsic | relative | 505 | 1314 | 0.384 |
+| Llama-3.1-8B-Instruct | chain_of_thought | intrinsic | intrinsic | 482 | 1314 | 0.367 |
+| Llama-3.1-8B-Instruct | chain_of_thought | intrinsic | neither | 327 | 1314 | 0.249 |
+| Llama-3.1-8B-Instruct | chain_of_thought | relative | relative | 408 | 1224 | 0.333 |
+| Llama-3.1-8B-Instruct | chain_of_thought | relative | intrinsic | 427 | 1224 | 0.349 |
+| Llama-3.1-8B-Instruct | chain_of_thought | relative | neither | 389 | 1224 | 0.318 |
+| Llama-3.1-8B-Instruct | viewpoint_first | intrinsic | relative | 507 | 1314 | 0.386 |
+| Llama-3.1-8B-Instruct | viewpoint_first | intrinsic | intrinsic | 565 | 1314 | 0.430 |
+| Llama-3.1-8B-Instruct | viewpoint_first | intrinsic | neither | 242 | 1314 | 0.184 |
+| Llama-3.1-8B-Instruct | viewpoint_first | relative | relative | 572 | 1224 | 0.467 |
+| Llama-3.1-8B-Instruct | viewpoint_first | relative | intrinsic | 400 | 1224 | 0.327 |
+| Llama-3.1-8B-Instruct | viewpoint_first | relative | neither | 252 | 1224 | 0.206 |
+| Mistral-7B-Instruct-v0.3 | standard | intrinsic | relative | 528 | 1314 | 0.402 |
+| Mistral-7B-Instruct-v0.3 | standard | intrinsic | intrinsic | 515 | 1314 | 0.392 |
+| Mistral-7B-Instruct-v0.3 | standard | intrinsic | neither | 271 | 1314 | 0.206 |
+| Mistral-7B-Instruct-v0.3 | standard | relative | relative | 494 | 1224 | 0.404 |
+| Mistral-7B-Instruct-v0.3 | standard | relative | intrinsic | 328 | 1224 | 0.268 |
+| Mistral-7B-Instruct-v0.3 | standard | relative | neither | 402 | 1224 | 0.328 |
+| Mistral-7B-Instruct-v0.3 | chain_of_thought | intrinsic | relative | 362 | 1314 | 0.275 |
+| Mistral-7B-Instruct-v0.3 | chain_of_thought | intrinsic | intrinsic | 494 | 1314 | 0.376 |
+| Mistral-7B-Instruct-v0.3 | chain_of_thought | intrinsic | neither | 458 | 1314 | 0.349 |
+| Mistral-7B-Instruct-v0.3 | chain_of_thought | relative | relative | 422 | 1224 | 0.345 |
+| Mistral-7B-Instruct-v0.3 | chain_of_thought | relative | intrinsic | 306 | 1224 | 0.250 |
+| Mistral-7B-Instruct-v0.3 | chain_of_thought | relative | neither | 496 | 1224 | 0.405 |
+| Mistral-7B-Instruct-v0.3 | viewpoint_first | intrinsic | relative | 364 | 1314 | 0.277 |
+| Mistral-7B-Instruct-v0.3 | viewpoint_first | intrinsic | intrinsic | 467 | 1314 | 0.355 |
+| Mistral-7B-Instruct-v0.3 | viewpoint_first | intrinsic | neither | 483 | 1314 | 0.368 |
+| Mistral-7B-Instruct-v0.3 | viewpoint_first | relative | relative | 389 | 1224 | 0.318 |
+| Mistral-7B-Instruct-v0.3 | viewpoint_first | relative | intrinsic | 323 | 1224 | 0.264 |
+| Mistral-7B-Instruct-v0.3 | viewpoint_first | relative | neither | 512 | 1224 | 0.418 |
+
+## Forced-choice validity: probability on the four options
+
+A low value means the model wanted to say something else, so forced choice may not reflect its answer.
+
+| model | prompt_variant | median_mass | p10_mass |
+|---|---|---|---|
+| Qwen2.5-7B-Instruct | standard | 0.950 | 0.251 |
+| Qwen2.5-7B-Instruct | chain_of_thought | 0.896 | 0.167 |
+| Qwen2.5-7B-Instruct | viewpoint_first | 1.000 | 0.882 |
+| Llama-3.1-8B-Instruct | standard | 0.730 | 0.528 |
+| Llama-3.1-8B-Instruct | chain_of_thought | 0.711 | 0.256 |
+| Llama-3.1-8B-Instruct | viewpoint_first | 0.840 | 0.694 |
+| Mistral-7B-Instruct-v0.3 | standard | 0.007 | 0.002 |
+| Mistral-7B-Instruct-v0.3 | chain_of_thought | 0.860 | 0.475 |
+| Mistral-7B-Instruct-v0.3 | viewpoint_first | 0.849 | 0.452 |
+
+## Standard prompt: free text vs forced choice
+
+Not run yet (scripts/m1/run_freetext.py).
