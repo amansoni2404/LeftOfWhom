@@ -16,6 +16,7 @@ each row back to its FoREST item for the relation word and scenario. Writes to r
   m1_analysis_confusion.csv       clear items where the readings differ: intended vs implied frame
   m1_analysis_option_mass.csv     probability the model puts on the four options (forced-choice validity)
   m1_analysis_freetext.csv        standard prompt, free text vs forced choice (only if m1_freetext_* exist)
+  m1_analysis_freetext_subsets.csv  the same comparison against every prompt, by item subset
   m1_error_examples.md            seeded sample of wrong answers per error type, with model reasoning
   m1_analysis.md                  all key tables in one file
 
@@ -275,6 +276,30 @@ def freetext_table(df: pd.DataFrame, split: str, n_boot: int) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
+def freetext_subset_table(df: pd.DataFrame, split: str, n_boot: int) -> pd.DataFrame:
+    """Reasoning prompts (forced choice) minus standard (free text), by item subset; unparsed = wrong."""
+    out = []
+    for f in sorted(RESULTS.glob(f"m1_freetext_standard_{split}_*.csv")):
+        if re.search(r"_n\d+_", f.name):
+            continue
+        ft = pd.read_csv(f, dtype=str, keep_default_na=False).set_index("item_id")
+        base = df[df.model == ft.model.iloc[0]]
+        std = base[base.prompt_variant == "standard"].set_index("item_id")
+        ok = ft.loc[std.index].correct.astype(int)
+        subsets = {"ambiguous": std.cue == "ambiguous", "clear": std.cue == "clear",
+                   "clear_no_transform": std.needs_transform == "no_transform",
+                   "clear_transform": std.needs_transform == "transform"}
+        for name, k in subsets.items():
+            for v in VARIANTS:
+                other = base[base.prompt_variant == v].set_index("item_id").loc[std.index]
+                d, l, h = cluster_boot_diff(other.correct[k].to_numpy(), ok[k].to_numpy(),
+                                            std.scenario[k].to_numpy(), n_boot)
+                out.append(dict(model=ft.model.iloc[0], subset=name, forced_choice_variant=v, n=int(k.sum()),
+                                acc_freetext_standard=ok[k].mean(), acc_variant=other.correct[k].mean(),
+                                diff=d, ci_low=l, ci_high=h))
+    return pd.DataFrame(out)
+
+
 def error_examples(df: pd.DataFrame, k: int = 3, seed: int = 595) -> str:
     vf = df[(df.prompt_variant == "viewpoint_first") & df.stated_frame.isin(["relative", "intrinsic"])]
     std = df[df.prompt_variant == "standard"]
@@ -334,10 +359,12 @@ def main() -> None:
     dist = answer_dist_table(df)
     conf, mass = confusion_table(df), option_mass_table(df)
     free = freetext_table(df, args.split, args.n_boot)
+    free_sub = freetext_subset_table(df, args.split, args.n_boot)
 
     for name, t in [("accuracy", acc), ("paired", paired), ("default_frame", dflt), ("echo", echo),
                     ("stated_vs_implied", svi), ("answer_dist", dist),
-                    ("confusion", conf), ("option_mass", mass)] + ([("freetext", free)] if len(free) else []):
+                    ("confusion", conf), ("option_mass", mass)] + (
+                        [("freetext", free), ("freetext_subsets", free_sub)] if len(free) else []):
         t.to_csv(RESULTS / f"m1_analysis_{name}.csv", index=False, float_format="%.4f")
     (RESULTS / "m1_error_examples.md").write_text(error_examples(df), encoding="utf-8")
 
@@ -373,7 +400,9 @@ def main() -> None:
            "A low value means the model wanted to say something else, so forced choice may not reflect its answer.",
            "", md_table(short(mass)), ""]
     md += ["## Standard prompt: free text vs forced choice", "",
-           md_table(short(free).set_index("model").T.reset_index()) if len(free) else "Not run yet (scripts/m1/run_freetext.py).", ""]
+           md_table(short(free).set_index("model").T.reset_index()) if len(free) else "Not run yet (scripts/m1/run_freetext.py).", "",
+           "### Forced-choice variant minus free-text standard, by subset (scene-level 95% CI; unparsed = wrong)", "",
+           md_table(short(free_sub)) if len(free_sub) else "Not run yet.", ""]
     (RESULTS / "m1_analysis.md").write_text("\n".join(md), encoding="utf-8")
     print("wrote results/m1_analysis_*.csv, results/m1_error_examples.md, results/m1_analysis.md")
 

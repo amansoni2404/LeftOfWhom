@@ -1,7 +1,8 @@
 # M1 behavioral section: outline and verified facts
 
 Working notes, not report text. Numbers: `results/m1_analysis.md` (test split, 5,182 items per run).
-**Provisional (†):** every number involving Mistral + standard prompt, until the free-text check is in.
+**†** Mistral + standard under forced choice: depends on the answer format. Always give the free-text
+number with it (section 5).
 
 ## 1. Setup
 - FoREST QA, commit 05d9e78. A-split = ambiguous context (1,656 test items); C-split = clear (3,526).
@@ -35,7 +36,7 @@ Working notes, not report text. Numbers: `results/m1_analysis.md` (test split, 5
 
 ## 3. RQ4: prompting (change vs standard, scene-level 95% CI)
 - Qwen: CoT -.066 [-.080, -.052]; VF -.036 [-.049, -.022].
-- Llama: CoT +.033 [+.014, +.052]; VF +.150 [+.131, +.169].
+- Llama: CoT +.033 [+.014, +.052] (gone against free text, section 5); VF +.150 [+.131, +.169].
 - Mistral †: CoT -.149 [-.162, -.135]; VF -.132 [-.148, -.117].
 - Clear items only: Qwen VF vs standard Holm p = .095; Llama CoT vs standard Holm p = .116.
 - Side effects on unrelated questions: **not measured**. Figure: `m1_fig_prompt_effect`.
@@ -49,7 +50,27 @@ Working notes, not report text. Numbers: `results/m1_analysis.md` (test split, 5
 
 ## 5. Limitations to state
 - Median probability on the four options: Mistral standard .007; all other runs .71 to 1.00.
-- Free-text check: **[fill in after run_freetext.py]**.
+- Free-text check (standard prompt, all 5,182 test items, 24 new tokens, parser fixed before the test run):
+
+| | Qwen | Llama | Mistral |
+|---|---|---|---|
+| parsed | 1.000 | 1.000 | .987 |
+| agreement with forced choice (parsed) | .937 | .853 | .761 |
+| accuracy, forced / free | .688 / .710 | .427 / .456 | .601 / .554 |
+| no conversion, forced / free | .831 / .866 | .436 / .486 | .717 / .623 |
+| conversion, forced / free | .163 / .152 | .242 / .221 | .139 / .217 |
+| repeating where wrong, forced / free | .651 / .671 | .304 / .360 | .570 / .496 |
+| CoT minus free-text standard | -.087 [-.101, -.074] | +.004 [-.015, +.023] | -.102 [-.115, -.087] |
+| VF minus free-text standard | -.058 [-.071, -.044] | +.121 [+.101, +.141] | -.085 [-.101, -.069] |
+
+  - Holds: Qwen and Mistral drop with both reasoning prompts; Llama gains with VF; no model converts above
+    the .25 guessing rate with the standard prompt.
+  - Changes: Llama's overall CoT gain disappears. Mistral's VF conversion gain disappears:
+    -.012 [-.046, +.025]; its CoT conversion gain stays but shrinks, +.073 [+.042, +.106].
+  - Mistral unparsed answers (69) count as wrong; even if all were right, accuracy would be at most .567.
+  - Llama's rare "front" is not specific to forced choice (.050 forced, .046 free text).
+  - The reasoning prompts were only scored by forced choice, so these differences mix prompt and format.
+    Subsets: `m1_analysis_freetext_subsets.csv`.
 - Where a written answer could be parsed, it matched forced choice in >= 99%, but coverage was
   0-74% depending on the run. At most about 4% of reasoning outputs may be truncated (256 tokens).
 - The viewpoint-first instruction may be misread as asking about the question's viewpoint.

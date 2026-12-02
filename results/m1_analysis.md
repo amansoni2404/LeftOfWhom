@@ -291,4 +291,69 @@ A low value means the model wanted to say something else, so forced choice may n
 
 ## Standard prompt: free text vs forced choice
 
-Not run yet (scripts/m1/run_freetext.py).
+| index | Llama-3.1-8B-Instruct | Mistral-7B-Instruct-v0.3 | Qwen2.5-7B-Instruct |
+|---|---|---|---|
+| n | 5182.000 | 5182.000 | 5182.000 |
+| parse_rate | 1.000 | 0.987 | 1.000 |
+| agree_with_forced_if_parsed | 0.853 | 0.761 | 0.937 |
+| acc_forced | 0.427 | 0.601 | 0.688 |
+| acc_freetext | 0.456 | 0.554 | 0.710 |
+| ci_low | 0.436 | 0.535 | 0.695 |
+| ci_high | 0.476 | 0.571 | 0.724 |
+| forced_no_transform | 0.436 | 0.717 | 0.831 |
+| freetext_no_transform | 0.486 | 0.623 | 0.866 |
+| forced_transform | 0.242 | 0.139 | 0.163 |
+| freetext_transform | 0.221 | 0.217 | 0.152 |
+| forced_echo_transform | 0.304 | 0.570 | 0.651 |
+| freetext_echo_transform | 0.360 | 0.496 | 0.671 |
+| freetext_share_left | 0.375 | 0.173 | 0.230 |
+| freetext_share_right | 0.384 | 0.376 | 0.336 |
+| freetext_share_front | 0.046 | 0.029 | 0.178 |
+| freetext_share_back | 0.195 | 0.408 | 0.256 |
+| chain_of_thought_minus_freetext | 0.004 | -0.102 | -0.087 |
+| chain_of_thought_diff_ci_low | -0.015 | -0.115 | -0.101 |
+| chain_of_thought_diff_ci_high | 0.023 | -0.087 | -0.074 |
+| viewpoint_first_minus_freetext | 0.121 | -0.085 | -0.058 |
+| viewpoint_first_diff_ci_low | 0.101 | -0.101 | -0.071 |
+| viewpoint_first_diff_ci_high | 0.141 | -0.069 | -0.044 |
+
+### Forced-choice variant minus free-text standard, by subset (scene-level 95% CI; unparsed = wrong)
+
+| model | subset | forced_choice_variant | n | acc_freetext_standard | acc_variant | diff | ci_low | ci_high |
+|---|---|---|---|---|---|---|---|---|
+| Llama-3.1-8B-Instruct | ambiguous | standard | 1656 | 0.595 | 0.555 | -0.040 | -0.057 | -0.024 |
+| Llama-3.1-8B-Instruct | ambiguous | chain_of_thought | 1656 | 0.595 | 0.624 | 0.029 | -0.008 | 0.064 |
+| Llama-3.1-8B-Instruct | ambiguous | viewpoint_first | 1656 | 0.595 | 0.783 | 0.188 | 0.149 | 0.226 |
+| Llama-3.1-8B-Instruct | clear | standard | 3526 | 0.391 | 0.366 | -0.024 | -0.035 | -0.014 |
+| Llama-3.1-8B-Instruct | clear | chain_of_thought | 3526 | 0.391 | 0.383 | -0.008 | -0.030 | 0.015 |
+| Llama-3.1-8B-Instruct | clear | viewpoint_first | 3526 | 0.391 | 0.480 | 0.089 | 0.067 | 0.111 |
+| Llama-3.1-8B-Instruct | clear_no_transform | standard | 2257 | 0.486 | 0.436 | -0.050 | -0.066 | -0.034 |
+| Llama-3.1-8B-Instruct | clear_no_transform | chain_of_thought | 2257 | 0.486 | 0.362 | -0.125 | -0.157 | -0.092 |
+| Llama-3.1-8B-Instruct | clear_no_transform | viewpoint_first | 2257 | 0.486 | 0.523 | 0.037 | 0.003 | 0.071 |
+| Llama-3.1-8B-Instruct | clear_transform | standard | 1269 | 0.221 | 0.242 | 0.021 | 0.004 | 0.039 |
+| Llama-3.1-8B-Instruct | clear_transform | chain_of_thought | 1269 | 0.221 | 0.420 | 0.199 | 0.169 | 0.232 |
+| Llama-3.1-8B-Instruct | clear_transform | viewpoint_first | 1269 | 0.221 | 0.403 | 0.182 | 0.152 | 0.214 |
+| Mistral-7B-Instruct-v0.3 | ambiguous | standard | 1656 | 0.717 | 0.796 | 0.079 | 0.058 | 0.100 |
+| Mistral-7B-Instruct-v0.3 | ambiguous | chain_of_thought | 1656 | 0.717 | 0.588 | -0.129 | -0.156 | -0.101 |
+| Mistral-7B-Instruct-v0.3 | ambiguous | viewpoint_first | 1656 | 0.717 | 0.604 | -0.113 | -0.144 | -0.080 |
+| Mistral-7B-Instruct-v0.3 | clear | standard | 3526 | 0.477 | 0.509 | 0.032 | 0.020 | 0.045 |
+| Mistral-7B-Instruct-v0.3 | clear | chain_of_thought | 3526 | 0.477 | 0.388 | -0.089 | -0.105 | -0.072 |
+| Mistral-7B-Instruct-v0.3 | clear | viewpoint_first | 3526 | 0.477 | 0.405 | -0.072 | -0.090 | -0.054 |
+| Mistral-7B-Instruct-v0.3 | clear_no_transform | standard | 2257 | 0.623 | 0.717 | 0.094 | 0.074 | 0.113 |
+| Mistral-7B-Instruct-v0.3 | clear_no_transform | chain_of_thought | 2257 | 0.623 | 0.444 | -0.180 | -0.205 | -0.156 |
+| Mistral-7B-Instruct-v0.3 | clear_no_transform | viewpoint_first | 2257 | 0.623 | 0.518 | -0.106 | -0.131 | -0.079 |
+| Mistral-7B-Instruct-v0.3 | clear_transform | standard | 1269 | 0.217 | 0.139 | -0.077 | -0.096 | -0.058 |
+| Mistral-7B-Instruct-v0.3 | clear_transform | chain_of_thought | 1269 | 0.217 | 0.290 | 0.073 | 0.042 | 0.106 |
+| Mistral-7B-Instruct-v0.3 | clear_transform | viewpoint_first | 1269 | 0.217 | 0.205 | -0.012 | -0.046 | 0.025 |
+| Qwen2.5-7B-Instruct | ambiguous | standard | 1656 | 0.923 | 0.894 | -0.029 | -0.040 | -0.017 |
+| Qwen2.5-7B-Instruct | ambiguous | chain_of_thought | 1656 | 0.923 | 0.825 | -0.098 | -0.122 | -0.072 |
+| Qwen2.5-7B-Instruct | ambiguous | viewpoint_first | 1656 | 0.923 | 0.822 | -0.101 | -0.127 | -0.073 |
+| Qwen2.5-7B-Instruct | clear | standard | 3526 | 0.609 | 0.591 | -0.018 | -0.026 | -0.011 |
+| Qwen2.5-7B-Instruct | clear | chain_of_thought | 3526 | 0.609 | 0.527 | -0.083 | -0.098 | -0.066 |
+| Qwen2.5-7B-Instruct | clear | viewpoint_first | 3526 | 0.609 | 0.572 | -0.037 | -0.053 | -0.021 |
+| Qwen2.5-7B-Instruct | clear_no_transform | standard | 2257 | 0.866 | 0.831 | -0.035 | -0.046 | -0.025 |
+| Qwen2.5-7B-Instruct | clear_no_transform | chain_of_thought | 2257 | 0.866 | 0.637 | -0.230 | -0.250 | -0.207 |
+| Qwen2.5-7B-Instruct | clear_no_transform | viewpoint_first | 2257 | 0.866 | 0.726 | -0.140 | -0.162 | -0.120 |
+| Qwen2.5-7B-Instruct | clear_transform | standard | 1269 | 0.152 | 0.163 | 0.011 | 0.000 | 0.023 |
+| Qwen2.5-7B-Instruct | clear_transform | chain_of_thought | 1269 | 0.152 | 0.331 | 0.179 | 0.143 | 0.215 |
+| Qwen2.5-7B-Instruct | clear_transform | viewpoint_first | 1269 | 0.152 | 0.299 | 0.147 | 0.110 | 0.181 |
