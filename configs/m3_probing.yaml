@@ -1,0 +1,19 @@
+# M3: synthetic set + layer-wise linear probing (RQ3). Layered on configs/shared.yaml.
+
+# Same model ids as M1 so probing results line up with M1's behavioral results.
+# revision = exact HF commit. Qwen is pinned to the commit M1's runs used (results/m1_*.meta.json).
+# M1 did not record commits for Llama/Mistral (resolved_commit: null); scripts/m3/download_models.py
+# prints the commit it downloads, so pin it here afterwards.
+models:
+  - id: Qwen/Qwen2.5-7B-Instruct
+    revision: a09a35458c702b33eeacc393d103063234e8bc28
+  - id: meta-llama/Llama-3.1-8B-Instruct      # gated: accept the license on huggingface.co first
+    revision: null
+  - id: mistralai/Mistral-7B-Instruct-v0.3    # gated: accept the terms on huggingface.co first
+    revision: null
+
+# Control baselines for selectivity (real accuracy minus control accuracy), decided Dec 3:
+#   hewitt_liang: Hewitt & Liang (2019) control task, a random label fixed per surface type,
+#                 so the probe can only succeed by memorising the type -> label map.
+#   shuffled:     the real labels randomly permuted across items.
+control_tasks: [hewitt_liang, shuffled]

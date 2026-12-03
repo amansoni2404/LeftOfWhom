@@ -10,7 +10,7 @@ Last updated: Fri Nov 13, 2026. Source of truth for the plan: the team's proposa
 |---|---|---|
 | **M1** | Aman | Text LLM behavior and prompting (FoREST) |
 | **M2** | Sidharth | VLM track (COMFORT protocol) |
-| **M3** | Sri Krishnan | Synthetic set and linear probing |
+| **M3** | Srikrishnan | Synthetic set and linear probing |
 | **M4** | Shrey | Activation steering and side-effect evaluation |
 
 Course: CSE 595 (Natural Language Processing), University of Michigan, Fall 2026. Team of four, graduate level. Grades can differ between teammates, so each person's work must be clearly their own and attributable.
