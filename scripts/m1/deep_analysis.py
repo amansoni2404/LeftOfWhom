@@ -13,6 +13,10 @@ each row back to its FoREST item for the relation word and scenario. Writes to r
   m1_analysis_echo.csv            share of answers that repeat the context's relation word
   m1_analysis_stated_vs_implied.csv  viewpoint_first: declared perspective vs perspective the answer implies
   m1_analysis_answer_dist.csv     distribution of predicted answer words vs gold
+  m1_analysis_confusion.csv       clear items where the readings differ: intended vs implied frame
+  m1_analysis_option_mass.csv     probability the model puts on the four options (forced-choice validity)
+  m1_analysis_freetext.csv        standard prompt, free text vs forced choice (only if m1_freetext_* exist)
+  m1_analysis_freetext_subsets.csv  the same comparison against every prompt, by item subset
   m1_error_examples.md            seeded sample of wrong answers per error type, with model reasoning
   m1_analysis.md                  all key tables in one file
 
@@ -27,6 +31,7 @@ Definitions
 from __future__ import annotations
 
 import argparse
+import json
 import math
 import re
 
@@ -219,6 +224,82 @@ def answer_dist_table(df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
+def confusion_table(df: pd.DataFrame) -> pd.DataFrame:
+    """Clear items whose two readings give different answers, so the implied frame is identifiable."""
+    d = df[(df.cue == "clear") & (df.answer_if_intrinsic != "") & (df.answer_if_relative != "")
+           & (df.answer_if_intrinsic != df.answer_if_relative)]
+    out = []
+    for (model, variant, frame), g in d.groupby(["model", "prompt_variant", "frame"], observed=True):
+        for implied in ("relative", "intrinsic", "neither"):
+            c = int((g.implied_frame == implied).sum())
+            out.append(dict(model=model, prompt_variant=variant, intended=frame, implied=implied,
+                            count=c, n=len(g), share=c / len(g)))
+    return pd.DataFrame(out)
+
+
+def option_mass_table(df: pd.DataFrame) -> pd.DataFrame:
+    mass = df.option_logprobs.map(lambda s: sum(math.exp(v) for v in json.loads(s).values()))
+    g = mass.groupby([df.model, df.prompt_variant], observed=True)
+    return pd.DataFrame({"median_mass": g.median(), "p10_mass": g.quantile(0.1)}).reset_index()
+
+
+def freetext_table(df: pd.DataFrame, split: str, n_boot: int) -> pd.DataFrame:
+    """Free-text vs forced-choice answers to the standard prompt, on the same items."""
+    out = []
+    for f in sorted(RESULTS.glob(f"m1_freetext_standard_{split}_*.csv")):
+        if re.search(r"_n\d+_", f.name):
+            continue
+        ft = pd.read_csv(f, dtype=str, keep_default_na=False).set_index("item_id")
+        model = ft.model.iloc[0]
+        base = df[df.model == model]
+        std = base[base.prompt_variant == "standard"].set_index("item_id")
+        if set(std.index) != set(ft.index):
+            raise SystemExit(f"{f.name}: items differ from the forced-choice run")
+        ft = ft.loc[std.index]
+        ok, pred = ft.correct.astype(int), ft.prediction
+        parsed = pred != "unparsed"
+        tr, nt = std.needs_transform == "transform", std.needs_transform == "no_transform"
+        acc, lo, hi = cluster_boot(ok, std.scenario, n_boot)
+        row = dict(model=model, n=len(ft), parse_rate=parsed.mean(),
+                   agree_with_forced_if_parsed=(pred == std.prediction)[parsed].mean(),
+                   acc_forced=std.correct.mean(), acc_freetext=acc, ci_low=lo, ci_high=hi,
+                   forced_no_transform=std.correct[nt].mean(), freetext_no_transform=ok[nt].mean(),
+                   forced_transform=std.correct[tr].mean(), freetext_transform=ok[tr].mean(),
+                   forced_echo_transform=std.echo[tr].mean(), freetext_echo_transform=(pred == std.relation)[tr].mean())
+        for w in ("left", "right", "front", "back"):
+            row[f"freetext_share_{w}"] = (pred == w).mean()
+        for v in ("chain_of_thought", "viewpoint_first"):
+            other = base[base.prompt_variant == v].set_index("item_id").loc[std.index]
+            d, l, h = cluster_boot_diff(other.correct.to_numpy(), ok.to_numpy(), std.scenario.to_numpy(), n_boot)
+            row.update({f"{v}_minus_freetext": d, f"{v}_diff_ci_low": l, f"{v}_diff_ci_high": h})
+        out.append(row)
+    return pd.DataFrame(out)
+
+
+def freetext_subset_table(df: pd.DataFrame, split: str, n_boot: int) -> pd.DataFrame:
+    """Reasoning prompts (forced choice) minus standard (free text), by item subset; unparsed = wrong."""
+    out = []
+    for f in sorted(RESULTS.glob(f"m1_freetext_standard_{split}_*.csv")):
+        if re.search(r"_n\d+_", f.name):
+            continue
+        ft = pd.read_csv(f, dtype=str, keep_default_na=False).set_index("item_id")
+        base = df[df.model == ft.model.iloc[0]]
+        std = base[base.prompt_variant == "standard"].set_index("item_id")
+        ok = ft.loc[std.index].correct.astype(int)
+        subsets = {"ambiguous": std.cue == "ambiguous", "clear": std.cue == "clear",
+                   "clear_no_transform": std.needs_transform == "no_transform",
+                   "clear_transform": std.needs_transform == "transform"}
+        for name, k in subsets.items():
+            for v in VARIANTS:
+                other = base[base.prompt_variant == v].set_index("item_id").loc[std.index]
+                d, l, h = cluster_boot_diff(other.correct[k].to_numpy(), ok[k].to_numpy(),
+                                            std.scenario[k].to_numpy(), n_boot)
+                out.append(dict(model=ft.model.iloc[0], subset=name, forced_choice_variant=v, n=int(k.sum()),
+                                acc_freetext_standard=ok[k].mean(), acc_variant=other.correct[k].mean(),
+                                diff=d, ci_low=l, ci_high=h))
+    return pd.DataFrame(out)
+
+
 def error_examples(df: pd.DataFrame, k: int = 3, seed: int = 595) -> str:
     vf = df[(df.prompt_variant == "viewpoint_first") & df.stated_frame.isin(["relative", "intrinsic"])]
     std = df[df.prompt_variant == "standard"]
@@ -276,9 +357,14 @@ def main() -> None:
     echo = echo_table(df, args.n_boot)
     svi = stated_vs_implied_table(df)
     dist = answer_dist_table(df)
+    conf, mass = confusion_table(df), option_mass_table(df)
+    free = freetext_table(df, args.split, args.n_boot)
+    free_sub = freetext_subset_table(df, args.split, args.n_boot)
 
     for name, t in [("accuracy", acc), ("paired", paired), ("default_frame", dflt), ("echo", echo),
-                    ("stated_vs_implied", svi), ("answer_dist", dist)]:
+                    ("stated_vs_implied", svi), ("answer_dist", dist),
+                    ("confusion", conf), ("option_mass", mass)] + (
+                        [("freetext", free), ("freetext_subsets", free_sub)] if len(free) else []):
         t.to_csv(RESULTS / f"m1_analysis_{name}.csv", index=False, float_format="%.4f")
     (RESULTS / "m1_error_examples.md").write_text(error_examples(df), encoding="utf-8")
 
@@ -309,6 +395,14 @@ def main() -> None:
     md += ["## Echo rate (answer = relation word in the context)", "", md_table(ci(t, "echo_rate", "ci_low", "ci_high")), ""]
     md += ["## Viewpoint-first: stated vs implied perspective", "", md_table(short(svi)), ""]
     md += ["## Predicted answer distribution", "", md_table(short(dist)), ""]
+    md += ["## Clear items where the readings differ: intended vs implied frame", "", md_table(short(conf)), ""]
+    md += ["## Forced-choice validity: probability on the four options", "",
+           "A low value means the model wanted to say something else, so forced choice may not reflect its answer.",
+           "", md_table(short(mass)), ""]
+    md += ["## Standard prompt: free text vs forced choice", "",
+           md_table(short(free).set_index("model").T.reset_index()) if len(free) else "Not run yet (scripts/m1/run_freetext.py).", "",
+           "### Forced-choice variant minus free-text standard, by subset (scene-level 95% CI; unparsed = wrong)", "",
+           md_table(short(free_sub)) if len(free_sub) else "Not run yet.", ""]
     (RESULTS / "m1_analysis.md").write_text("\n".join(md), encoding="utf-8")
     print("wrote results/m1_analysis_*.csv, results/m1_error_examples.md, results/m1_analysis.md")
 
