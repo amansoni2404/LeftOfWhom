@@ -1,0 +1,10 @@
+model,layer,alpha,steering_mode,position_mode,normalize,n_items,accuracy,acc_clear,acc_ambiguous,acc_relative,acc_intrinsic,acc_transform,acc_no_transform,acc_with_front,acc_without_front,n_side_effect,acc_side_effect,acc_spatial_nofront,acc_general_qa,delta_accuracy,delta_side_effect
+Qwen/Qwen2.5-7B-Instruct,-1,0.0,targeted,answer,False,512,0.6387,0.5657,0.8345,0.5635,0.5682,0.1875,0.8035,0.6253,0.9524,400,0.9425,0.935,0.95,0.0,0.0
+Qwen/Qwen2.5-7B-Instruct,18,-3.0,targeted,answer,False,512,0.6465,0.5737,0.8417,0.599,0.5455,0.1806,0.821,0.6314,1.0,400,0.925,0.89,0.96,0.0078,-0.0175
+Qwen/Qwen2.5-7B-Instruct,18,-2.0,targeted,answer,False,512,0.6445,0.571,0.8417,0.5888,0.5511,0.1736,0.821,0.6293,1.0,400,0.9375,0.915,0.96,0.0058,-0.005
+Qwen/Qwen2.5-7B-Instruct,18,-1.0,targeted,answer,False,512,0.6465,0.5764,0.8345,0.5888,0.5625,0.1944,0.8166,0.6334,0.9524,400,0.94,0.925,0.955,0.0078,-0.0025
+Qwen/Qwen2.5-7B-Instruct,18,-0.5,targeted,answer,False,512,0.6387,0.5657,0.8345,0.5685,0.5625,0.1875,0.8035,0.6253,0.9524,400,0.94,0.93,0.95,0.0,-0.0025
+Qwen/Qwen2.5-7B-Instruct,18,0.5,targeted,answer,False,512,0.6406,0.5684,0.8345,0.5736,0.5625,0.2014,0.7991,0.6293,0.9048,400,0.9475,0.945,0.95,0.0019,0.005
+Qwen/Qwen2.5-7B-Instruct,18,1.0,targeted,answer,False,512,0.6387,0.5657,0.8345,0.5635,0.5682,0.2014,0.7948,0.6273,0.9048,400,0.9525,0.955,0.95,0.0,0.01
+Qwen/Qwen2.5-7B-Instruct,18,2.0,targeted,answer,False,512,0.6328,0.5576,0.8345,0.5482,0.5682,0.2083,0.7773,0.6212,0.9048,400,0.9675,0.98,0.955,-0.0059,0.025
+Qwen/Qwen2.5-7B-Instruct,18,3.0,targeted,answer,False,512,0.625,0.5469,0.8345,0.533,0.5625,0.2153,0.7555,0.613,0.9048,400,0.97,0.98,0.96,-0.0137,0.0275
