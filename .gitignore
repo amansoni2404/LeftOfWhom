@@ -36,3 +36,7 @@ Thumbs.db
 
 # M1 in-progress run checkpoints
 results/*.partial.jsonl
+
+.env
+.env.*
+!.env.example
