@@ -19,4 +19,5 @@ python scripts/m4/sweep_dev.py \
   ${POSITION_MODE:+--position-mode "$POSITION_MODE"} \
   ${LAYERS:+--layers "$LAYERS"} \
   ${ALPHAS:+--alphas "$ALPHAS"} \
-  ${FULL_DEV:+--full-dev}
+  ${FULL_DEV:+--full-dev} \
+  ${TAG:+--tag "$TAG"}
