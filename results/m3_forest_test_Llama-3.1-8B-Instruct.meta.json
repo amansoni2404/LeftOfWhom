@@ -1,0 +1,38 @@
+{
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "requested_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "resolved_commit": null,
+  "dtype": "float16",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "has_chat_template": true,
+  "dataset": "forest_test",
+  "n_items": 5182,
+  "subset": null,
+  "seed": 595,
+  "prompt_variant": "standard",
+  "prompt_version": "v2",
+  "positions": [
+    "answer",
+    "context_end"
+  ],
+  "n_layers_plus_embeddings": 33,
+  "hidden_size": 4096,
+  "stored_dtype": "float16",
+  "batch_size": 32,
+  "n_option_scoring_fallback": 0,
+  "hidden_dir": "/scratch/engin_root/engin1/srikrish/leftofwhom_m3/hidden/Llama-3.1-8B-Instruct/forest_test",
+  "repo_commit": "52211fdd8eb8a786151d567a92e2493c817fc515",
+  "seconds": 94.9,
+  "seconds_forward": 87.7,
+  "seconds_write": 1.4,
+  "accuracy": 0.4276,
+  "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
+  "m1_comparison": {
+    "m1_file": "m1_forest_standard_test_Llama-3.1-8B-Instruct.csv",
+    "n_common": 5182,
+    "agreement": 0.995,
+    "m3_accuracy": 0.4276,
+    "m1_accuracy": 0.4267
+  }
+}
