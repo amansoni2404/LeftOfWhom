@@ -22,6 +22,12 @@ extraction:
   positions: [answer, context_end]   # fixed in extract.POSITIONS; listed here for the record
   batch_size: 32                     # A40 48 GB, 7-8B fp16
 
+# Layer-wise probes (src/leftofwhom/m3_probing/probe.py, scripts/m3/probe.py).
+probing:
+  folds: 5                 # synthetic: CV folds grouped by scene (FoREST uses its train/test split)
+  control_seeds: 3         # random draws per control task
+  C_grid: [0.0001, 0.001, 0.01, 0.1, 1.0]   # chosen by grouped inner CV on training items, middle layer
+
 # Control baselines for selectivity (real accuracy minus control accuracy), decided Dec 3:
 #   hewitt_liang: Hewitt & Liang (2019) control task, a random label fixed per surface type,
 #                 so the probe can only succeed by memorising the type -> label map.

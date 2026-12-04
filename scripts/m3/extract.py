@@ -131,24 +131,33 @@ def main() -> None:
     order = sorted(range(len(items)), key=lambda i: len(encs[i].ids))  # less padding per batch
     print(f"tokenized in {time.time() - t0:.0f} s; prompt length {len(encs[order[0]].ids)}-{len(encs[order[-1]].ids)} tokens")
 
-    arrays: dict[str, np.memmap] = {}
+    # States are collected in RAM and written once at the end: scattered writes into a memory-mapped
+    # file on GPFS scratch were ~13x slower than the forward passes themselves.
+    arrays: dict[str, np.ndarray] = {}
     scores: list[list[float] | None] = [None] * len(items)
-    n_fallback = 0
+    n_fallback, t_forward = 0, 0.0
     for start in tqdm(range(0, len(order), bs), desc="extract", mininterval=30):
         idx = order[start : start + bs]
+        tb = time.time()
         ans, ctx, sc, nf = X.run_batch(llm, [encs[i] for i in idx])
+        t_forward += time.time() - tb
         if not arrays:  # shapes known after the first batch
             for name, a in zip(X.POSITIONS, (ans, ctx)):
-                arrays[name] = np.lib.format.open_memmap(
-                    out_dir / f"{name}.npy", mode="w+", dtype=np.float16, shape=(len(items), *a.shape[1:]))
+                arrays[name] = np.empty((len(items), *a.shape[1:]), dtype=np.float16)
+            print(f"holding {2 * arrays['answer'].nbytes / 1e9:.1f} GB of states in RAM", flush=True)
         arrays["answer"][idx] = ans
         arrays["context_end"][idx] = ctx
         for i, s in zip(idx, sc):
             scores[i] = s
         n_fallback += nf
-    for a in arrays.values():
-        a.flush()
     seconds = time.time() - t0
+    tw = time.time()
+    for name, a in arrays.items():  # one sequential write per file; rename so a partial file never looks complete
+        tmp = out_dir / f"{name}.tmp.npy"
+        np.save(tmp, a)
+        tmp.replace(out_dir / f"{name}.npy")
+    t_write = time.time() - tw
+    print(f"forward passes {t_forward:.0f} s, all extraction {seconds:.0f} s, writing {t_write:.0f} s", flush=True)
 
     split = {"forest_train": "train", "forest_test": "test"}.get(args.dataset)
     rows = []
@@ -175,6 +184,7 @@ def main() -> None:
         positions=list(X.POSITIONS), n_layers_plus_embeddings=int(n_layers_p1), hidden_size=int(hidden),
         stored_dtype="float16", batch_size=bs, n_option_scoring_fallback=n_fallback,
         hidden_dir=str(out_dir), repo_commit=git_commit(), seconds=round(seconds, 1),
+        seconds_forward=round(t_forward, 1), seconds_write=round(t_write, 1),
         accuracy=round(sum(r["correct"] for r in rows) / len(rows), 4),
     )
     if args.dataset == "synthetic":

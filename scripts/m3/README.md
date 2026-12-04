@@ -118,3 +118,31 @@ Disk (both positions): Qwen ~2.2 GB (test) + ~6.3 GB (train); Llama and Mistral 
 about 30 GB in total. The `forest_test` logs end with the item-level **agreement with M1's
 `standard` predictions** (same prompt and scoring): it should be close to 1 for Qwen (same weights);
 Llama/Mistral may differ slightly if their pinned commits differ from M1's.
+
+## 5. Probing (CPU)
+
+`src/leftofwhom/m3_probing/probe.py` (method, targets, controls) and `scripts/m3/probe.py` (runner).
+Per layer and position: standardised L2 logistic regression; C picked by grouped inner CV on the
+training items at the middle layer; balanced accuracy; Hewitt & Liang and shuffled-label controls
+(3 seeds each); symbolic baseline (model's answer + setup, no hidden states).
+
+| `--dataset` | What is fitted |
+|---|---|
+| `synthetic` | 5-fold CV grouped by scene, for `intended`, `implied_nocue`, `implied_all`; plus leave-one-cue-phrasing-out for `intended` |
+| `forest` | train on `forest_train`, test on `forest_test`; plus synthetic -> `forest_test` transfer if the synthetic extraction exists |
+
+Quick check on three layers first, then all layers (needs the extraction finished for that model):
+
+```bash
+bash scripts/m3/slurm/submit_probe.sh --dataset synthetic --layers 0,14,28 --time 00:30:00 Qwen/Qwen2.5-7B-Instruct
+bash scripts/m3/slurm/submit_probe.sh --dataset synthetic        # all models, all layers
+bash scripts/m3/slurm/submit_probe.sh --dataset forest           # after the FoREST extractions
+tail -f logs/m3-probe-<model>-<dataset>-<jobid>.out
+```
+
+Outputs: `results/m3_summary_probe_<dataset>_<model>.csv` (per target/scheme/position/layer: `acc`,
+`acc_hewitt_liang`, `acc_shuffled`, `selectivity_*`, `acc_symbolic_baseline`),
+`results/m3_probe_items_<dataset>_<model>.csv` (held-out per-item probe predictions at the best
+layer), and in `$M3_DATA/probes/<model>/`: every fold (`<dataset>_folds.csv`) and the probe
+directions for every layer (`<dataset>_directions_<target>_<position>.npz`: `W`, `b` in raw
+hidden-state space, `diff_means`), for the comparison with M4.
