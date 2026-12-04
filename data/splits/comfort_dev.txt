@@ -1,0 +1,3 @@
+ball/default
+car/object_basketball_and_dog
+car/object_basketball_and_laptop

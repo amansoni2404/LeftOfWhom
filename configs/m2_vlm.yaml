@@ -1,0 +1,30 @@
+# M2: VLMs on COMFORT, image vs text-only, prompting. Layered on configs/shared.yaml.
+experiment: comfort
+
+# Exact commits. Both are ungated. Qwen2.5-VL-7B shares its LLM family with M1's Qwen2.5-7B;
+# LLaVA-1.5-7B is one of the models evaluated in the COMFORT code (external sanity check).
+models:
+  - id: Qwen/Qwen2.5-VL-7B-Instruct
+    revision: cc594898137f460bfe9f0759e9844b3ce807cfb5
+  - id: llava-hf/llava-1.5-7b-hf
+    revision: b234b804b114d9e37bb655e11cbbb5f5e971b7a9
+
+# shared.yaml says float16. Qwen2.5-VL is released in bfloat16 and its vision tower can overflow in
+# float16, so M2 uses bfloat16 (also half precision) for both models.
+dtype: bfloat16
+
+prompt_variants: [standard, chain_of_thought, viewpoint_first]
+
+# image       the COMFORT render + question
+# text_only   no image; a viewpoint-neutral (compass) description of the same scene + question
+# text_camera no image; the same scene described as the camera sees it. Added Dec 4 after the dev check, before any
+#             test output was read: an image shows the camera's view directly, so this is the closer text match.
+# blind       no image and no description: the answer prior. Not a RQ2 condition, a floor.
+modes: [image, text_camera, text_only, blind]
+
+generation:               # reasoning variants only; greedy
+  max_new_tokens: 512     # 256 cut off 19% of Qwen's text_only chain-of-thought outputs on dev (Dec 4)
+
+batch_size:
+  generate: 32
+  score: 32

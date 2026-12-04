@@ -1,0 +1,73 @@
+model,mode,subset,comparison,n,n_scenes,acc_a,acc_b,diff,ci_low,ci_high,same_answer,both_right,both_wrong
+Qwen2.5-VL-7B-Instruct,image,all clear,chain_of_thought - standard,7488,20,0.686165,0.671207,0.014957,0.008054,0.022302,0.905449,0.631410,0.274038
+Qwen2.5-VL-7B-Instruct,image,camera,chain_of_thought - standard,2304,16,0.947483,0.948351,-0.000868,-0.009983,0.007378,0.975694,0.935764,0.039931
+Qwen2.5-VL-7B-Instruct,image,addressee,chain_of_thought - standard,2304,16,0.536458,0.490017,0.046441,0.028201,0.065972,0.827691,0.427083,0.400608
+Qwen2.5-VL-7B-Instruct,image,reference,chain_of_thought - standard,2304,16,0.500434,0.501736,-0.001302,-0.015625,0.013021,0.896267,0.449219,0.447049
+Qwen2.5-VL-7B-Instruct,image,all clear,viewpoint_first - standard,7488,20,0.659054,0.671207,-0.012153,-0.019676,-0.003889,0.922676,0.626469,0.296207
+Qwen2.5-VL-7B-Instruct,image,camera,viewpoint_first - standard,2304,16,0.939236,0.948351,-0.009115,-0.016493,-0.001736,0.956163,0.921875,0.034288
+Qwen2.5-VL-7B-Instruct,image,addressee,viewpoint_first - standard,2304,16,0.471788,0.490017,-0.018229,-0.032986,0.000000,0.894965,0.428385,0.466580
+Qwen2.5-VL-7B-Instruct,image,reference,viewpoint_first - standard,2304,16,0.498698,0.501736,-0.003038,-0.016493,0.010417,0.906684,0.453559,0.453125
+Qwen2.5-VL-7B-Instruct,image,all clear,viewpoint_first - chain_of_thought,7488,20,0.659054,0.686165,-0.027110,-0.037551,-0.016332,0.863916,0.604567,0.259348
+Qwen2.5-VL-7B-Instruct,image,camera,viewpoint_first - chain_of_thought,2304,16,0.939236,0.947483,-0.008247,-0.017361,0.000868,0.936198,0.911458,0.024740
+Qwen2.5-VL-7B-Instruct,image,addressee,viewpoint_first - chain_of_thought,2304,16,0.471788,0.536458,-0.064670,-0.088118,-0.043403,0.807726,0.407986,0.399740
+Qwen2.5-VL-7B-Instruct,image,reference,viewpoint_first - chain_of_thought,2304,16,0.498698,0.500434,-0.001736,-0.019108,0.018674,0.829861,0.414497,0.415365
+Qwen2.5-VL-7B-Instruct,text_camera,all clear,chain_of_thought - standard,7488,20,0.668937,0.626870,0.042067,0.019804,0.062641,0.800881,0.548344,0.252537
+Qwen2.5-VL-7B-Instruct,text_camera,camera,chain_of_thought - standard,2304,16,0.896701,0.773003,0.123698,0.088108,0.153657,0.773872,0.721788,0.052083
+Qwen2.5-VL-7B-Instruct,text_camera,addressee,chain_of_thought - standard,2304,16,0.529948,0.522135,0.007812,-0.022580,0.036024,0.796007,0.424045,0.371962
+Qwen2.5-VL-7B-Instruct,text_camera,reference,chain_of_thought - standard,2304,16,0.516493,0.501736,0.014757,-0.005642,0.034722,0.798611,0.408420,0.390191
+Qwen2.5-VL-7B-Instruct,text_camera,all clear,viewpoint_first - standard,7488,20,0.643830,0.626870,0.016960,0.003469,0.030001,0.776309,0.523504,0.252804
+Qwen2.5-VL-7B-Instruct,text_camera,camera,viewpoint_first - standard,2304,16,0.802083,0.773003,0.029080,-0.003472,0.056858,0.618490,0.596788,0.021701
+Qwen2.5-VL-7B-Instruct,text_camera,addressee,viewpoint_first - standard,2304,16,0.501302,0.522135,-0.020833,-0.031250,-0.010417,0.809896,0.416667,0.393229
+Qwen2.5-VL-7B-Instruct,text_camera,reference,viewpoint_first - standard,2304,16,0.545139,0.501736,0.043403,0.026042,0.062066,0.850694,0.448785,0.401910
+Qwen2.5-VL-7B-Instruct,text_camera,all clear,viewpoint_first - chain_of_thought,7488,20,0.643830,0.668937,-0.025107,-0.039307,-0.011140,0.800214,0.556490,0.243723
+Qwen2.5-VL-7B-Instruct,text_camera,camera,viewpoint_first - chain_of_thought,2304,16,0.802083,0.896701,-0.094618,-0.119368,-0.071615,0.776042,0.737413,0.038628
+Qwen2.5-VL-7B-Instruct,text_camera,addressee,viewpoint_first - chain_of_thought,2304,16,0.501302,0.529948,-0.028646,-0.055132,-0.000868,0.814236,0.422743,0.391493
+Qwen2.5-VL-7B-Instruct,text_camera,reference,viewpoint_first - chain_of_thought,2304,16,0.545139,0.516493,0.028646,0.003906,0.052951,0.776042,0.418837,0.357205
+Qwen2.5-VL-7B-Instruct,text_only,all clear,chain_of_thought - standard,7488,20,0.529781,0.541400,-0.011619,-0.026102,0.004410,0.661993,0.366587,0.295406
+Qwen2.5-VL-7B-Instruct,text_only,camera,chain_of_thought - standard,2304,16,0.608507,0.578993,0.029514,0.015191,0.043403,0.657986,0.422743,0.235243
+Qwen2.5-VL-7B-Instruct,text_only,addressee,chain_of_thought - standard,2304,16,0.397569,0.515191,-0.117622,-0.130642,-0.104156,0.674045,0.293403,0.380642
+Qwen2.5-VL-7B-Instruct,text_only,reference,chain_of_thought - standard,2304,16,0.550347,0.522135,0.028212,-0.008681,0.063802,0.636719,0.354601,0.282118
+Qwen2.5-VL-7B-Instruct,text_only,all clear,viewpoint_first - standard,7488,20,0.520299,0.541400,-0.021100,-0.028936,-0.013622,0.624466,0.343082,0.281384
+Qwen2.5-VL-7B-Instruct,text_only,camera,viewpoint_first - standard,2304,16,0.605469,0.578993,0.026476,0.009549,0.045573,0.628906,0.406684,0.222222
+Qwen2.5-VL-7B-Instruct,text_only,addressee,viewpoint_first - standard,2304,16,0.441840,0.515191,-0.073351,-0.095920,-0.049913,0.648872,0.302951,0.345920
+Qwen2.5-VL-7B-Instruct,text_only,reference,viewpoint_first - standard,2304,16,0.503906,0.522135,-0.018229,-0.035156,-0.000434,0.609375,0.317708,0.291667
+Qwen2.5-VL-7B-Instruct,text_only,all clear,viewpoint_first - chain_of_thought,7488,20,0.520299,0.529781,-0.009482,-0.024466,0.003344,0.713007,0.381544,0.331464
+Qwen2.5-VL-7B-Instruct,text_only,camera,viewpoint_first - chain_of_thought,2304,16,0.605469,0.608507,-0.003038,-0.019097,0.013021,0.709635,0.461806,0.247830
+Qwen2.5-VL-7B-Instruct,text_only,addressee,viewpoint_first - chain_of_thought,2304,16,0.441840,0.397569,0.044271,0.018663,0.068153,0.712674,0.276042,0.436632
+Qwen2.5-VL-7B-Instruct,text_only,reference,viewpoint_first - chain_of_thought,2304,16,0.503906,0.550347,-0.046441,-0.069444,-0.023003,0.715712,0.384983,0.330729
+llava-1.5-7b-hf,image,all clear,chain_of_thought - standard,7488,20,0.546741,0.618857,-0.072115,-0.088920,-0.054354,0.622062,0.393830,0.228232
+llava-1.5-7b-hf,image,camera,chain_of_thought - standard,2304,16,0.576389,0.786024,-0.209635,-0.238281,-0.178385,0.609809,0.486111,0.123698
+llava-1.5-7b-hf,image,addressee,chain_of_thought - standard,2304,16,0.531250,0.525174,0.006076,-0.014323,0.027344,0.561632,0.309028,0.252604
+llava-1.5-7b-hf,image,reference,chain_of_thought - standard,2304,16,0.504774,0.505642,-0.000868,-0.023003,0.021701,0.695312,0.352865,0.342448
+llava-1.5-7b-hf,image,all clear,viewpoint_first - standard,7488,20,0.508280,0.618857,-0.110577,-0.137230,-0.089799,0.610043,0.368590,0.241453
+llava-1.5-7b-hf,image,camera,viewpoint_first - standard,2304,16,0.486979,0.786024,-0.299045,-0.321181,-0.271701,0.535156,0.404080,0.131076
+llava-1.5-7b-hf,image,addressee,viewpoint_first - standard,2304,16,0.536892,0.525174,0.011719,-0.008681,0.032563,0.661024,0.361545,0.299479
+llava-1.5-7b-hf,image,reference,viewpoint_first - standard,2304,16,0.509115,0.505642,0.003472,-0.023003,0.029080,0.703993,0.359375,0.344618
+llava-1.5-7b-hf,image,all clear,viewpoint_first - chain_of_thought,7488,20,0.508280,0.546741,-0.038462,-0.056716,-0.023276,0.740385,0.397703,0.342682
+llava-1.5-7b-hf,image,camera,viewpoint_first - chain_of_thought,2304,16,0.486979,0.576389,-0.089410,-0.113281,-0.068576,0.794271,0.428819,0.365451
+llava-1.5-7b-hf,image,addressee,viewpoint_first - chain_of_thought,2304,16,0.536892,0.531250,0.005642,-0.011719,0.025174,0.759115,0.413628,0.345486
+llava-1.5-7b-hf,image,reference,viewpoint_first - chain_of_thought,2304,16,0.509115,0.504774,0.004340,-0.016493,0.024306,0.680556,0.347222,0.333333
+llava-1.5-7b-hf,text_camera,all clear,chain_of_thought - standard,7488,20,0.545406,0.536725,0.008681,0.000385,0.018752,0.490785,0.286458,0.204327
+llava-1.5-7b-hf,text_camera,camera,chain_of_thought - standard,2304,16,0.651042,0.593316,0.057726,0.037760,0.078559,0.627170,0.435764,0.191406
+llava-1.5-7b-hf,text_camera,addressee,chain_of_thought - standard,2304,16,0.480903,0.493056,-0.012153,-0.022135,-0.003038,0.434896,0.204427,0.230469
+llava-1.5-7b-hf,text_camera,reference,chain_of_thought - standard,2304,16,0.479167,0.510417,-0.031250,-0.042101,-0.019965,0.376736,0.183160,0.193576
+llava-1.5-7b-hf,text_camera,all clear,viewpoint_first - standard,7488,20,0.503739,0.536725,-0.032986,-0.047366,-0.021100,0.548210,0.294338,0.253873
+llava-1.5-7b-hf,text_camera,camera,viewpoint_first - standard,2304,16,0.537326,0.593316,-0.055990,-0.082910,-0.032118,0.715712,0.423177,0.292535
+llava-1.5-7b-hf,text_camera,addressee,viewpoint_first - standard,2304,16,0.500000,0.493056,0.006944,-0.015191,0.027778,0.433160,0.213108,0.220052
+llava-1.5-7b-hf,text_camera,reference,viewpoint_first - standard,2304,16,0.476997,0.510417,-0.033420,-0.062500,-0.006076,0.487413,0.237413,0.250000
+llava-1.5-7b-hf,text_camera,all clear,viewpoint_first - chain_of_thought,7488,20,0.503739,0.545406,-0.041667,-0.056918,-0.029638,0.677618,0.363381,0.314236
+llava-1.5-7b-hf,text_camera,camera,viewpoint_first - chain_of_thought,2304,16,0.537326,0.651042,-0.113715,-0.139757,-0.088542,0.633681,0.411024,0.222656
+llava-1.5-7b-hf,text_camera,addressee,viewpoint_first - chain_of_thought,2304,16,0.500000,0.480903,0.019097,0.001291,0.035601,0.685764,0.333333,0.352431
+llava-1.5-7b-hf,text_camera,reference,viewpoint_first - chain_of_thought,2304,16,0.476997,0.479167,-0.002170,-0.028646,0.024306,0.698351,0.327257,0.371094
+llava-1.5-7b-hf,text_only,all clear,chain_of_thought - standard,7488,20,0.472756,0.506811,-0.034054,-0.043032,-0.026267,0.421074,0.200321,0.220753
+llava-1.5-7b-hf,text_only,camera,chain_of_thought - standard,2304,16,0.474392,0.498698,-0.024306,-0.034722,-0.013889,0.413194,0.193142,0.220052
+llava-1.5-7b-hf,text_only,addressee,chain_of_thought - standard,2304,16,0.472656,0.501736,-0.029080,-0.032552,-0.025174,0.474392,0.224392,0.250000
+llava-1.5-7b-hf,text_only,reference,chain_of_thought - standard,2304,16,0.471354,0.524740,-0.053385,-0.077257,-0.032552,0.377170,0.186632,0.190538
+llava-1.5-7b-hf,text_only,all clear,viewpoint_first - standard,7488,20,0.490919,0.506811,-0.015892,-0.029815,-0.003343,0.578125,0.287927,0.290198
+llava-1.5-7b-hf,text_only,camera,viewpoint_first - standard,2304,16,0.509115,0.498698,0.010417,-0.012153,0.032118,0.659722,0.333767,0.325955
+llava-1.5-7b-hf,text_only,addressee,viewpoint_first - standard,2304,16,0.480035,0.501736,-0.021701,-0.033420,-0.009104,0.519097,0.250434,0.268663
+llava-1.5-7b-hf,text_only,reference,viewpoint_first - standard,2304,16,0.492188,0.524740,-0.032552,-0.057726,-0.009538,0.513455,0.265191,0.248264
+llava-1.5-7b-hf,text_only,all clear,viewpoint_first - chain_of_thought,7488,20,0.490919,0.472756,0.018162,0.004438,0.030878,0.428419,0.196047,0.232372
+llava-1.5-7b-hf,text_only,camera,viewpoint_first - chain_of_thought,2304,16,0.509115,0.474392,0.034722,0.016059,0.053830,0.324653,0.154080,0.170573
+llava-1.5-7b-hf,text_only,addressee,viewpoint_first - chain_of_thought,2304,16,0.480035,0.472656,0.007378,-0.006944,0.021712,0.559462,0.256076,0.303385
+llava-1.5-7b-hf,text_only,reference,viewpoint_first - chain_of_thought,2304,16,0.492188,0.471354,0.020833,-0.002615,0.042980,0.344618,0.154080,0.190538

@@ -1,0 +1,26 @@
+{
+  "model_id": "llava-hf/llava-1.5-7b-hf",
+  "requested_revision": "b234b804b114d9e37bb655e11cbbb5f5e971b7a9",
+  "resolved_commit": "b234b804b114d9e37bb655e11cbbb5f5e971b7a9",
+  "dtype": "bfloat16",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.17.0",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "mode": "text_camera",
+  "variant": "standard",
+  "prompt_version": "v1",
+  "split": "test",
+  "n_items": 10368,
+  "subset": null,
+  "seed": 595,
+  "generation": {
+    "max_new_tokens": 512
+  },
+  "batch_size": {
+    "generate": 32,
+    "score": 32
+  },
+  "comfort_revision": "b1e5bcc421cc3fd78186001a7881146712658534",
+  "repo_commit": "641f656a777d3032b590cb28b52dccef1b5227c2 +uncommitted M2 changes",
+  "seconds_last_job": 69.9
+}

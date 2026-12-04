@@ -1,0 +1,12 @@
+ball/cam_position
+ball/color
+ball/distractor
+ball/size
+car/default
+car/object_basketball_and_bed
+car/object_basketball_and_bench
+car/object_basketball_and_bicycle
+car/object_basketball_and_chair
+car/object_basketball_and_duck
+car/object_basketball_and_horse
+car/object_basketball_and_sofa

@@ -1,0 +1,26 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "requested_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "resolved_commit": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "dtype": "bfloat16",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.17.0",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "mode": "blind",
+  "variant": "standard",
+  "prompt_version": "v1",
+  "split": "dev",
+  "n_items": 256,
+  "subset": 256,
+  "seed": 595,
+  "generation": {
+    "max_new_tokens": 256
+  },
+  "batch_size": {
+    "generate": 32,
+    "score": 32
+  },
+  "comfort_revision": "b1e5bcc421cc3fd78186001a7881146712658534",
+  "repo_commit": "641f656a777d3032b590cb28b52dccef1b5227c2 +uncommitted M2 changes",
+  "seconds_last_job": 0.9
+}
