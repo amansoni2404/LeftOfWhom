@@ -50,9 +50,12 @@ tail -f logs/m3-setup-<jobid>.out       # Ctrl-C stops watching, not the job
 When job 1 has finished (the log ends with `done at ...`):
 
 ```bash
-# e) store your HF token in personal scratch (paste it; answer "n" to the git-credential question)
+# e) store your HF token in personal scratch (paste it; answer "n" to the git-credential question).
+#    Call the venv's hf by full path: a stray ~/.local/bin/hf from another Python can shadow it.
 source scripts/m3/slurm/env.sh
-hf auth login
+"$VENV/bin/hf" auth login
+"$VENV/bin/hf" auth whoami          # prints your HF username
+ls -l "$HF_HOME/token"              # token is stored in personal scratch
 
 # f) job 2: the gated models (Qwen is already cached and is skipped quickly)
 bash scripts/m3/slurm/setup.sh
@@ -64,3 +67,38 @@ the Llama and Mistral commits back so they can be pinned in `configs/m3_probing.
 
 **If a job fails with connection errors** (compute nodes cannot reach the internet), stop and report
 the log; the fallback is downloading through a different route.
+
+## 2. Synthetic set
+
+`src/leftofwhom/m3_probing/synthetic.py` (tests: `tests/test_m3_synthetic.py`). 8,112 items:
+1,536 scenes with a front-facing relatum (relatum x locatum x relation x orientation x question
+perspective), each as a no-cue item + 2 relative-cue + 2 intrinsic-cue items (same phrasing indices,
+so they are minimal pairs), and 144 scenes with a front-less relatum (no-cue + 2 relative-cue).
+Labels come from M1's `answer_under` geometry. Generation is deterministic (seed in
+`configs/shared.yaml`); to look at the items:
+
+```bash
+python scripts/m3/make_synthetic.py     # -> data/processed/m3/synthetic_v1.jsonl (+ composition summary)
+```
+
+## 3. Hidden-state extraction (GPU)
+
+Smoke test first (64 items, ~5 min incl. model loading), then the full set (~15-20 min):
+
+```bash
+bash scripts/m3/slurm/submit_extract.sh --subset 64 --time 00:15:00 Qwen/Qwen2.5-7B-Instruct
+tail -f logs/m3-extract-Qwen2.5-7B-Instruct-synthetic-n64-<jobid>.out
+
+bash scripts/m3/slurm/submit_extract.sh Qwen/Qwen2.5-7B-Instruct
+```
+
+Re-running a finished run refuses to overwrite; add `--overwrite` to redo it. Output:
+
+- `$M3_DATA/hidden/<model>/synthetic[_n64]/answer.npy`, `context_end.npy`: float16
+  `[items, layers + 1, hidden]` (layer 0 = embeddings), `rows.csv` (labels + the model's answer),
+  `meta.json` (written last; marks a complete run). About 3.4 GB per model for the full set.
+- `results/m3_synthetic[_n64]_<model>.csv` (+ `.meta.json`): behaviour in the shared format.
+
+The log ends with accuracy by cue and the frame the model's answers imply; check that the
+`option-scoring fallbacks` count is 0 (otherwise some answer options are multi-token and were
+scored with M1's slower path, which is still correct).
