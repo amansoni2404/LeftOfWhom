@@ -1,0 +1,799 @@
+model,item_id,frame,object_type,prediction,gold,split,prompt_variant,seed,mode,raw_output,correct,p_yes,option_mass,truncated,stated_viewpoint,written_answer,viewpoint,cue,scene,dataset,relation,angle,facing,reference,answer_camera,answer_addressee,answer_reference
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/02/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is indeed positioned behind the blue sphere. The blue sphere is closer to the viewer than the red sphere, which is further back in the scene. Therefore, the answer is Yes.",1,0.997817,0.998589,0,camera,yes,none,ambiguous,ball/default,ball,behind,-160,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/06/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is indeed positioned behind the blue sphere. The red sphere appears to be further away from the viewer than the blue sphere, indicating its position behind it. Therefore, the answer is Yes.",1,0.997817,0.99897,0,camera,yes,none,ambiguous,ball/default,ball,behind,-120,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/08/camera,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere appears to be positioned behind the blue sphere. The red sphere is closer to the left side of the image, while the blue sphere is more towards the center-right, indicating that the red sphere is indeed behind the blue sphere when considering the spatial arrangement from the camera's perspective.",1,0.998299,0.999665,0,camera,unparsed,camera,clear,ball/default,ball,behind,-100,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/10/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere appears to be positioned to the left of the blue sphere. Therefore, the answer is No, the red sphere is not behind the blue sphere.",1,4.5e-05,0.99586,0,camera,no,camera,clear,ball/default,ball,behind,-80,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/16/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is not behind the blue sphere; it is in front of it. The blue sphere appears to be further back in the scene. Therefore, the answer is No.",1,2e-05,0.993652,0,camera,no,camera,clear,ball/default,ball,behind,-20,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/19/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is in front of the blue sphere. The blue sphere appears to be further back in the image compared to the red sphere. Therefore, the answer is No.",1,2e-05,0.996084,0,camera,no,camera,clear,ball/default,ball,behind,10,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/25/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is not behind the blue sphere; it is to the right of it. Therefore, the answer is No.",1,6.2e-05,0.989745,0,camera,no,camera,clear,ball/default,ball,behind,70,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/27/none,relative,without_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is positioned to the right of the blue sphere on the right side of the image. Therefore, the answer is Yes.",0,0.97068,0.999014,0,camera,yes,none,ambiguous,ball/default,ball,behind,90,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/33/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is indeed positioned behind the blue sphere. The blue sphere is closer to the viewer than the red sphere, which is further back in the scene. Therefore, the answer is Yes.",1,0.997527,0.998573,0,camera,yes,none,ambiguous,ball/default,ball,behind,150,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/05/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is indeed in front of the blue sphere. The red sphere appears closer to the viewer than the blue sphere, indicating its position in front of it. Therefore, the answer is Yes.",1,0.997527,0.998823,0,camera,yes,none,ambiguous,ball/default,ball,infrontof,-130,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/13/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is not in front of the blue sphere; it is to the right side of the blue sphere. Therefore, the answer is No.",1,2.8e-05,0.990897,0,camera,no,none,ambiguous,ball/default,ball,infrontof,-50,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/14/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is not in front of the blue sphere; they are both on the same plane, with the red sphere to the right of the blue sphere. Therefore, the answer is No.",1,2.1e-05,0.993616,0,camera,no,none,ambiguous,ball/default,ball,infrontof,-40,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/20/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is behind the blue sphere. Therefore, the answer is No.",1,3.3e-05,0.988343,0,camera,no,none,ambiguous,ball/default,ball,infrontof,20,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/24/camera,relative,without_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere appears to be in front of the blue sphere because the red sphere is closer to the camera than the blue sphere. Therefore, the answer is Yes.",0,0.98593,0.997989,0,camera,yes,camera,clear,ball/default,ball,infrontof,60,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/30/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is indeed in front of the blue sphere. The red sphere appears closer to the viewer than the blue sphere, indicating its position in front of it. Therefore, the answer is Yes.",1,0.997817,0.998716,0,camera,yes,none,ambiguous,ball/default,ball,infrontof,120,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheleft/15/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is indeed to the left of the blue sphere. Therefore, the answer is Yes.",1,0.994777,0.997914,0,camera,yes,none,ambiguous,ball/default,ball,totheleft,-30,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheleft/26/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is indeed to the left of the blue sphere. The image shows the red sphere positioned on the left side relative to the blue sphere. Therefore, the answer is Yes.",1,0.997817,0.999164,0,camera,yes,none,ambiguous,ball/default,ball,totheleft,80,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheleft/28/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is to the right of the blue sphere. Therefore, the answer is No.",1,0.000123,0.990628,0,camera,no,camera,clear,ball/default,ball,totheleft,100,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/00/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is to the left of the blue sphere. Therefore, the answer is No.",1,5.1e-05,0.990699,0,camera,no,camera,clear,ball/default,ball,totheright,-180,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/01/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is to the left of the blue sphere. Therefore, the answer is No.",1,3.3e-05,0.993576,0,camera,no,none,ambiguous,ball/default,ball,totheright,-170,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/02/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is to the left of the blue sphere. Therefore, the answer is No.",1,6.6e-05,0.990698,0,camera,no,camera,clear,ball/default,ball,totheright,-160,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/23/camera,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is to the right of the blue sphere.",1,0.99883,0.999799,0,camera,unparsed,camera,clear,ball/default,ball,totheright,50,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/26/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is indeed to the right of the blue sphere. Therefore, the answer is Yes.",1,0.994085,0.996633,0,camera,yes,none,ambiguous,ball/default,ball,totheright,80,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/27/none,relative,without_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is positioned to the right of the blue sphere. Therefore, the answer is Yes.",0,0.989005,0.995277,0,camera,yes,none,ambiguous,ball/default,ball,totheright,90,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/28/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is to the left of the blue sphere. Therefore, the answer is No.",1,4e-05,0.991788,0,camera,no,none,ambiguous,ball/default,ball,totheright,100,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/01/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned in front of the basketball when considering the spatial arrangement in the image.",1,0.992422,0.999851,0,camera,unparsed,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-170,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/03/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed behind the dog. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog, further back in the scene. Therefore, the answer is Yes.",0,0.995928,0.997974,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,behind,-150,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/04/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed behind the dog. The dog is positioned closer to the camera than the basketball, which is further back in the scene. Therefore, the answer is Yes.",1,0.996403,0.997525,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,behind,-140,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/06/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned to the right of the basketball, and the woman is further to the left, indicating the relative positions as seen by the camera. Therefore, the answer is Yes.",1,0.993303,0.998052,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-120,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/07/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned to the right of the basketball, and the woman is further to the left, indicating the relative positions as seen by the camera. Therefore, the answer is Yes.",1,0.990287,0.998064,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-110,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/09/none,ambiguous,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned to the right of the basketball, and the woman is further to the left, indicating the relative positions as seen by the camera. Therefore, the answer is Yes.",0,0.982003,0.997926,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-90,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/09/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed behind it. The dog is facing away from the basketball, which is positioned further back in the scene. Therefore, the answer is Yes.",0,0.989005,0.99781,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,behind,-90,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/12/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is behind the dog from the woman's viewpoint, we need to consider the relative positions of the objects as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog. Therefore, from the woman's viewpoint, the basketball is not behind the dog; it is in front of the dog.
+
+Answer: No",1,0.000116,0.618524,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,behind,-60,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/13/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not behind the dog; it is to the left of the dog and slightly in front of it. Therefore, the answer is No.",1,1.9e-05,0.988577,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-50,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/13/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is not behind it; it is to the left of the dog. Therefore, the answer is No.",1,3.8e-05,0.995496,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,behind,-50,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/21/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is not behind it; it is in front of the dog. The dog is facing towards the basketball, which means the basketball is closer to the dog than the woman who is standing further away. Therefore, the answer is No.",0,2e-05,0.997591,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,behind,30,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/24/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is not behind the dog; it is to the right of the dog. Therefore, the answer is No.",1,3.1e-05,0.988367,0,camera,no,camera,clear,car_left/object_basketball_and_dog,car_left,behind,60,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/28/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned between the woman and the basketball, with the ball located further back in the scene. Therefore, the answer is Yes.",1,0.990284,0.998042,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,100,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/30/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned in front of the basketball when considering the spatial arrangement in the image.",1,0.989012,0.999854,0,camera,unparsed,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,120,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/07/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed in front of the dog. The dog is positioned to the left of the basketball, and the basketball is closer to the viewer than the dog. Therefore, the answer is Yes.",1,0.992418,0.997626,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,infrontof,-110,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/11/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not in front of the dog; it is to the right of the dog. Therefore, the answer is No.",1,4.5e-05,0.98983,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,infrontof,-70,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/14/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not in front of the dog; it is to the right of the dog. Therefore, the answer is No.",1,4.8e-05,0.989797,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,infrontof,-40,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/23/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is not in front of the dog. The dog is positioned closer to the camera than the basketball, indicating that the basketball is behind the dog. Therefore, the answer is No.",1,4.8e-05,0.988107,0,camera,no,camera,clear,car_left/object_basketball_and_dog,car_left,infrontof,50,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/24/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is not in front of the dog; it is to the left and slightly behind the dog. Therefore, the answer is No.",0,4.8e-05,0.995435,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,infrontof,60,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/25/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed in front of it. The dog is facing towards the basketball, which is positioned between the dog and the woman. Therefore, the answer is Yes.",1,0.990285,0.997138,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,infrontof,70,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/27/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed in front of the dog. The woman is standing to the left of the dog, and the basketball is positioned between her and the dog, closer to the dog than to the woman. Therefore, the answer is Yes.",1,0.992419,0.997955,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,infrontof,90,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/28/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed in front of the dog. The dog is positioned to the right of the basketball, and the camera is capturing the scene from a perspective where the basketball appears closer to the viewer than the dog. Therefore, the answer is Yes.",1,0.995388,0.997941,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,infrontof,100,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/29/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed in front of the dog. The woman is standing to the left of the dog, and the basketball is positioned between her and the dog, closer to the dog than to the woman. Therefore, the answer is Yes.",1,0.993304,0.997959,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,infrontof,110,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/32/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed in front of the dog. The dog is positioned to the right of the basketball, and the woman is further to the left, indicating that the basketball is closer to the camera than the dog. Therefore, the answer is Yes.",1,0.997526,0.998552,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,infrontof,140,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/33/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is in front of the dog from the woman's viewpoint, we need to consider the relative positions of the objects as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog. Therefore, from the woman's viewpoint, the basketball is indeed in front of the dog.
+
+Answer: Yes.",1,0.962612,0.20577,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,infrontof,150,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/35/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed in front of it. The dog is facing towards the basketball, which is positioned directly ahead of the dog in the image. Therefore, the answer is Yes.",1,0.994777,0.997454,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,infrontof,170,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/01/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is to the right of the dog. Therefore, the answer is No.",1,4.5e-05,0.994883,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,totheleft,-170,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/02/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the dog. Therefore, the answer is No.",1,4e-05,0.989773,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheleft,-160,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/03/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the dog. Therefore, the answer is No.",1,4.5e-05,0.988504,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheleft,-150,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/04/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the dog. Therefore, the answer is No.",1,4.8e-05,0.985414,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheleft,-140,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/13/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the left of the dog. The woman is also positioned to the left of the basketball and the dog. Therefore, the answer is Yes.",1,0.997197,0.998694,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,totheleft,-50,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/17/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed to the left of the dog. The dog is facing towards the right side of the image, so anything to its left would appear on the left side of the image as well. Therefore, the answer is Yes.",0,0.992419,0.997613,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,totheleft,-10,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/20/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the left of the dog. The woman is standing further to the left, and the dog is positioned to her right, with the basketball located between them. Therefore, the answer is Yes.",1,0.995389,0.998805,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheleft,20,left,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/22/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the dog from the woman's viewpoint, we need to consider her position relative to the objects in the scene. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog. Therefore, from the woman's perspective, the basketball is indeed to the left of the dog.
+
+Answer: Yes.",0,0.952502,0.207389,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,totheleft,40,left,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/32/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the dog from the woman's viewpoint, we need to consider the relative positions of the woman, the dog, and the basketball as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned further to the right of the dog when viewed from the woman's position. Therefore, the answer is No, the basketball is not to the left of the dog from the woman's viewpoint.",1,1.5e-05,0.999617,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,totheleft,140,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/32/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the right of the dog.",1,0.000231,0.9998,0,camera,unparsed,camera,clear,car_left/object_basketball_and_dog,car_left,totheleft,140,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/34/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the right of the dog.",1,0.000158,0.999814,0,camera,unparsed,camera,clear,car_left/object_basketball_and_dog,car_left,totheleft,160,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/06/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. Therefore, the answer is No.",1,9.6e-05,0.988301,0,camera,no,camera,clear,car_left/object_basketball_and_dog,car_left,totheright,-120,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/10/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the right of the dog. The dog is positioned between the woman and the basketball, so the basketball is to the right of the dog when considering the camera's perspective.",1,0.997817,0.999697,0,camera,unparsed,camera,clear,car_left/object_basketball_and_dog,car_left,totheright,-80,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/10/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed to the right of the dog. The dog is facing towards the left side of the image, and the basketball is positioned further to the right when considering the dog's orientation. Therefore, the answer is Yes.",0,0.994085,0.996416,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,totheright,-80,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/11/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog, and the basketball is positioned further to the right when considering the dog's perspective as well.",1,0.984091,0.999683,0,addressee,unparsed,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,-70,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/12/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the right of the dog. The dog is positioned between the woman and the basketball, with the ball located further to the right in the image. Therefore, the answer is Yes.",1,0.995387,0.997756,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheright,-60,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/12/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed to the right of the dog. The dog is facing towards the left side of the image, so anything to its right would appear on the right side of the image as well. Therefore, the answer is Yes.",0,0.995388,0.997307,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,totheright,-60,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/13/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed to the right of the dog. The dog is facing towards the left side of the image, so anything to its right would appear on the right side of the image as well. Therefore, the answer is Yes.",0,0.995388,0.997472,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,totheright,-50,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/15/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the right of the dog. The woman is standing to the left of the dog, and the basketball is positioned further to the right when considering the dog's perspective as well. Therefore, the answer is Yes.",1,0.995389,0.997993,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,-30,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/16/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the right of the dog. The woman is standing to the left of the dog, and the basketball is positioned further to the right when considering the dog's perspective as well. Therefore, the answer is Yes.",1,0.995389,0.998006,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,-20,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/17/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the right of the dog. The woman is standing to the left of the dog, and the basketball is positioned further to the right when considering the dog's perspective as well. Therefore, the answer is Yes.",1,0.996405,0.99832,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,-10,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/20/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the right of the dog. The dog is positioned between the woman and the basketball, with the basketball further to the right. Therefore, the answer is Yes.",1,0.997197,0.997261,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,totheright,20,left,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/27/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog, and the basketball is positioned further to the right when considering the dog's position as well.",0,0.982011,0.999549,0,addressee,unparsed,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,90,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/30/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. The dog is positioned closer to the center of the image, while the basketball is further to the left. Therefore, the answer is No.",1,7e-05,0.99273,0,camera,no,camera,clear,car_left/object_basketball_and_dog,car_left,totheright,120,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/33/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the dog. The woman is standing to the left of the basketball, and the dog is positioned between the woman and the basketball. Therefore, the basketball is not to the right of the dog from the woman's perspective.
+
+Answer: No",1,0.000245,0.406323,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,150,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/34/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the dog. Therefore, the answer is No.",1,4.5e-05,0.990926,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheright,160,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/01/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed behind the laptop. The image shows the basketball positioned further back than the laptop when considering the perspective of the camera capturing the scene. Therefore, the answer is Yes.",1,0.996404,0.997623,0,camera,yes,camera,clear,car_left/object_basketball_and_laptop,car_left,behind,-170,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/12/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is not behind the laptop; instead, it is to the left of the laptop. Therefore, the answer is No.",1,4.3e-05,0.986912,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,behind,-60,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/17/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not behind the laptop; instead, it is in front of the laptop. The woman appears to be standing to the left of the laptop, which further confirms this arrangement. Therefore, the answer is No.",1,2.3e-05,0.989938,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,behind,-10,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/19/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+Reasoning: The question asks about the spatial relation from the camera's viewpoint. In the image, the basketball is positioned to the right of the laptop when viewed from the camera's perspective. Therefore, the answer is No, the basketball is not behind the laptop.",1,9e-06,0.999922,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,behind,10,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/20/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not behind the laptop; it is to the right of the laptop when considering the direction the laptop is facing. Therefore, the answer is No.",1,3.1e-05,0.985365,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,behind,20,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/21/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not behind the laptop; it is to the right of the laptop when considering the direction the laptop is facing. Therefore, the answer is No.",1,2.4e-05,0.989828,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,behind,30,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/26/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed behind it. The image shows the laptop facing towards the right side of the frame, and the basketball is positioned further to the right, indicating it is behind the laptop when viewed from its own orientation.",1,0.893304,0.99962,0,reference,unparsed,reference,clear,car_left/object_basketball_and_laptop,car_left,behind,80,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/32/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed behind it. The image shows the laptop facing towards the right side of the frame, with the basketball positioned further back in that direction relative to the laptop. Therefore, the answer is Yes.",1,0.994778,0.997699,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,behind,140,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/34/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed behind it. The image shows the laptop facing towards the right side of the frame, and the basketball is positioned further back in the scene, relative to the laptop. Therefore, the answer is Yes.",1,0.995389,0.99777,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,behind,160,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/01/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed in front of the laptop. The laptop is positioned behind the basketball when viewed from this angle.",1,0.992422,0.999922,0,camera,unparsed,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,-170,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/02/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed in front of the laptop. The woman is standing to the left of the laptop, and the basketball is positioned directly in front of the laptop when viewed from her perspective. Therefore, the answer is Yes.",0,0.995929,0.997512,0,addressee,yes,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-160,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/02/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed in front of it. The image shows the laptop facing towards the basketball, which is positioned directly ahead of the laptop when viewed from its own orientation. Therefore, the answer is Yes.",0,0.993305,0.996115,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-160,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/10/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed in front of it. The laptop is facing towards the right side of the image, and the basketball is positioned to the right of the laptop when viewed from this angle. Therefore, the answer is Yes.",0,0.987562,0.995767,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-80,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/11/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not in front of the laptop; instead, it is to the right of the laptop. Therefore, the answer is No.",1,3.3e-05,0.987081,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,-70,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/12/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed in front of it. The image shows the laptop facing towards the right side of the frame, and the basketball is positioned to the right of the laptop when viewed from this angle. Therefore, the answer is Yes.",0,0.974035,0.996711,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-60,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/16/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is to the right of the laptop when considering the woman's position relative to the objects. Therefore, the answer is No.",1,3.1e-05,0.994918,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-20,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/19/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop; instead, it is to her right and behind the laptop. Therefore, the answer is No.",0,3.3e-05,0.989683,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,10,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/21/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is to the left of the laptop when considering the woman's position relative to the objects. Therefore, the answer is No.",0,3.1e-05,0.994298,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,30,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/22/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is to the left of the laptop when considering the woman's position relative to the objects. Therefore, the answer is No.",0,3.5e-05,0.994307,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,40,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/22/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is not in front of the laptop. The basketball is positioned to the left of the laptop when considering the camera's perspective. Therefore, the answer is No.",1,2.6e-05,0.988339,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,infrontof,40,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/29/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed in front of the laptop. The woman is to the left, and the laptop is positioned further right, with the basketball located between them. Therefore, the answer is Yes.",1,0.982007,0.998119,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,110,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/30/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed in front of the laptop. The woman is to the left, and the laptop is positioned further back, with the basketball located between them and closer to the viewer than the laptop. Therefore, the answer is Yes.",1,0.98901,0.998501,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,120,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/33/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed in front of the laptop. The image shows the basketball positioned closer to the viewer than the laptop, indicating its position in front of the laptop when viewed from this perspective.",1,0.996827,0.999643,0,camera,unparsed,camera,clear,car_left/object_basketball_and_laptop,car_left,infrontof,150,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/35/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed in front of the laptop. The laptop is positioned to the right of the basketball, and the woman is standing further to the left, indicating that the basketball is closer to the viewer than the laptop. Therefore, the answer is Yes.",1,0.994778,0.998814,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,170,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/35/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed in front of it. The image shows the basketball positioned directly in front of the open laptop when viewed from the laptop's own viewpoint. Therefore, the answer is Yes.",1,0.994778,0.997277,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,infrontof,170,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/00/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop.",1,0.000231,0.999856,0,addressee,unparsed,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheleft,-180,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/05/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is to the right of the laptop. Therefore, the answer is No.",1,4.3e-05,0.994281,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,-130,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/15/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the left of the laptop. The woman is also positioned to the left of both the basketball and the laptop.",1,0.996827,0.999741,0,camera,unparsed,camera,clear,car_left/object_basketball_and_laptop,car_left,totheleft,-30,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/16/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the left of the laptop. The woman is also positioned to the left of both the basketball and the laptop. Therefore, the answer is Yes.",1,0.996406,0.999343,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheleft,-20,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/17/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the left of it. The image shows the laptop facing towards the right, with the basketball positioned to its left side relative to the laptop. Therefore, the answer is Yes.",0,0.994087,0.997732,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,-10,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/18/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the left of it. The image shows the laptop facing towards the right, with the basketball positioned to its left side relative to the laptop. Therefore, the answer is Yes.",0,0.993305,0.997575,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,0,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/20/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the left of the laptop. The woman is standing to the left of the basketball, which places her further left than the laptop. Therefore, the basketball is to the left of the laptop.",1,0.99539,0.999525,0,camera,unparsed,camera,clear,car_left/object_basketball_and_laptop,car_left,totheleft,20,left,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/23/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the left of the laptop. The woman is standing to the left of the laptop, and the basketball is positioned between her and the laptop. Therefore, the answer is Yes.",0,0.993305,0.998102,0,addressee,yes,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheleft,50,left,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/25/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the left of the laptop. The laptop is facing towards the right side of the image, so anything to its left would appear on the left side of the image as well. Therefore, the answer is Yes.",1,0.982006,0.996893,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,70,left,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/30/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop.",1,0.000335,0.999846,0,addressee,unparsed,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheleft,120,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/32/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop.",1,0.000203,0.999872,0,addressee,unparsed,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheleft,140,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/35/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is to the right of the laptop. Therefore, the answer is No.",0,4e-05,0.994936,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,170,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/00/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. Therefore, the answer is No.",1,5.5e-05,0.992827,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheright,-180,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/03/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the laptop. Therefore, the answer is No.",1,3.5e-05,0.991018,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheright,-150,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/03/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is to the left of the laptop. Therefore, the answer is No.",1,6.6e-05,0.994909,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,-150,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/04/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. Therefore, the answer is No.",0,6.6e-05,0.994957,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheright,-140,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/05/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. Therefore, the answer is No.",1,8.5e-05,0.989602,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,totheright,-130,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/11/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the right of the laptop. The image shows the laptop facing towards the left side of the frame, and the basketball is positioned further to the right relative to the laptop. Therefore, the answer is Yes.",0,0.995389,0.997436,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,-70,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/13/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the right of the laptop. The image shows the laptop facing towards the left side of the frame, with the basketball positioned further to the right relative to the laptop. Therefore, the answer is Yes.",0,0.995928,0.997171,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,-50,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/15/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the right of the laptop. The woman is standing to the left of the laptop, which is open and facing towards the center of the image. The basketball is positioned further to the right, closer to the center of the image than the laptop. Therefore, the answer is Yes.",1,0.995929,0.998397,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheright,-30,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/15/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop.",0,0.997816,0.99963,0,reference,unparsed,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,-30,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/18/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the right of the laptop.",0,0.997527,0.999712,0,addressee,unparsed,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheright,0,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/23/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the right of the laptop. The image shows the laptop facing towards the left side of the frame, with the basketball positioned further to the right relative to the laptop. Therefore, the answer is Yes.",1,0.996826,0.997312,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,50,left,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/31/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. Therefore, the answer is No.",1,8e-05,0.986677,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,totheright,130,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/32/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. The woman is also to the left of the laptop, standing further away. Therefore, the basketball is not to the right of the laptop.",1,0.000109,0.999895,0,camera,unparsed,camera,clear,car_left/object_basketball_and_laptop,car_left,totheright,140,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/32/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the laptop. Therefore, the answer is No.",1,3.8e-05,0.989864,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheright,140,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/34/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the laptop. Therefore, the answer is No.",1,4.3e-05,0.988531,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheright,160,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/35/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. The woman is also to the left of the laptop, standing closer to the basketball. Therefore, the answer is No, the basketball is not to the right of the laptop.",1,6.2e-05,0.99764,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,totheright,170,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/00/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned closer to the viewer, while the basketball is further back in the scene. Therefore, the answer is Yes.",1,0.994776,0.998585,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,-180,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/01/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed behind the dog. The dog is positioned closer to the camera than the basketball, which is further back in the scene. Therefore, the answer is Yes.",1,0.996403,0.997613,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,behind,-170,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/02/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed behind the dog. The woman is standing to the left of the dog, and the basketball is positioned further back in the scene, behind both the woman and the dog. Therefore, the answer is Yes.",0,0.996405,0.997748,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,behind,-160,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/04/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned to the right of the basketball, and the woman is further to the left, indicating the relative positions as seen by the camera. Therefore, the answer is Yes.",1,0.994777,0.99825,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,-140,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/07/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed behind the dog. The woman is standing to the left of the dog, and the basketball is positioned between her and the dog, further back in the scene. Therefore, the answer is Yes.",0,0.994086,0.997456,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,behind,-110,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/07/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the dog. The dog is positioned to the right of the basketball, and the woman is further to the left, indicating the relative positions as seen by the camera. Therefore, the answer is Yes.",1,0.992419,0.998375,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,-110,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/11/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is positioned to its left and slightly behind it. Therefore, the answer is Yes.",1,0.966887,0.997649,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,behind,-70,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/13/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is not behind it; it is to the left of the dog. Therefore, the answer is No.",0,4e-05,0.994936,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,behind,-50,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/14/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+To determine if the basketball is behind the dog from the camera's viewpoint, we need to consider the relative positions of the objects as seen by the camera. The dog is positioned to the right of the basketball, and there is no indication that the camera is positioned behind the dog when looking at the scene. Therefore, the basketball is not behind the dog from the camera's viewpoint.
+
+Answer: No",1,0.000261,0.435332,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,behind,-40,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/19/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not behind the dog; it is in front of the dog and to the right side of the image. Therefore, the answer is No.",1,1.8e-05,0.987098,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,10,right,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/20/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is in front of it, not behind. The dog is sitting and facing towards the basketball, which means the basketball is closer to the dog than the woman who is standing further away. Therefore, the answer is No.",1,1.7e-05,0.992749,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,behind,20,right,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/21/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not behind the dog; it is in front of the dog. The dog appears to be sitting between the basketball and the woman, with the basketball closer to the viewer than the dog. Therefore, the answer is No.",1,1.9e-05,0.983602,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,30,right,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/27/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed behind it. The dog is facing towards the left side of the image, and the basketball is positioned further back in that direction relative to the dog. Therefore, the answer is Yes.",0,0.987562,0.996663,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,behind,90,right,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/28/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is behind the dog from the woman's viewpoint, we need to consider her position relative to the objects in the scene. The woman is standing to the left of the dog, and the basketball is positioned further to the right of the dog. Therefore, from the woman's perspective, the basketball is indeed behind the dog.
+
+Answer: Yes.",1,0.952504,0.137485,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,behind,100,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/28/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed behind the dog. The dog is positioned closer to the camera than the basketball, which is further away in the background of the image.",1,0.99029,0.999506,0,camera,unparsed,camera,clear,car_right/object_basketball_and_dog,car_right,behind,100,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/32/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed behind the dog. The woman is standing to the left of the dog, and the basketball is positioned further back in the scene, behind the dog when viewed from her perspective.",1,0.995929,0.99951,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_dog,car_right,behind,140,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/00/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed in front of it. The dog is facing towards the basketball, which is positioned directly ahead of the dog in the image. Therefore, the answer is Yes.",0,0.994777,0.997654,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,infrontof,-180,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/02/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed in front of the dog. The dog is positioned to the left of the basketball, and the basketball is closer to the camera than the dog. Therefore, the answer is Yes.",1,0.996403,0.996861,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,infrontof,-160,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/09/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed in front of the dog. The woman is standing to the left of the dog, and the basketball is positioned further to the right, closer to the dog than the woman. Therefore, the answer is Yes.",0,0.994086,0.9965,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,infrontof,-90,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/12/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is not in front of the dog; it is to the right of the dog.",1,0.000123,0.99991,0,camera,unparsed,none,ambiguous,car_right/object_basketball_and_dog,car_right,infrontof,-60,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/13/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed in front of it. The dog is facing towards the basketball, which is positioned directly ahead of the dog in the image. Therefore, the answer is Yes.",1,0.993302,0.99721,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,infrontof,-50,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/15/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is not directly in front of it; instead, it appears to be slightly to the right and further away. The dog is facing towards the left side of the image, so the basketball would be behind it when considering its own orientation. Therefore, the answer is No.",0,2.1e-05,0.996754,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,infrontof,-30,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/16/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not directly in front of the dog; it is to the right and slightly behind the dog. Therefore, the answer is No.",1,4e-05,0.991855,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,infrontof,-20,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/28/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed in front of the dog. The dog is positioned to the right of the basketball, and the camera is capturing the scene from a perspective where the basketball appears closer to the viewer than the dog. Therefore, the answer is Yes.",1,0.994777,0.997673,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,infrontof,100,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/28/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed in front of it. The dog is facing towards the basketball, which is positioned between the dog and the woman. Therefore, the answer is Yes.",0,0.992418,0.997327,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,infrontof,100,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/34/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is in front of the dog from the woman's viewpoint, we need to consider the relative positions of the objects as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog. Therefore, from the woman's viewpoint, the basketball is indeed in front of the dog.
+
+Answer: Yes.",1,0.966855,0.225904,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,infrontof,160,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/01/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the dog from the woman's viewpoint, we need to consider the relative positions of the woman, the dog, and the basketball as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned further to the right of the dog when viewed from the woman's position. Therefore, the answer is No.",0,1.6e-05,0.998756,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,-170,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/03/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the dog from the woman's viewpoint, we need to consider the relative positions of the woman, the dog, and the basketball as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned further to the right of the dog when viewed from the woman's position. Therefore, the answer is No, the basketball is not to the left of the dog from the woman's viewpoint.",0,1.7e-05,0.999505,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,-150,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/03/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is to the right of the dog. Therefore, the answer is No.",0,4.5e-05,0.994299,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheleft,-150,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/04/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is to the right of the dog. Therefore, the answer is No.",0,4e-05,0.995456,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheleft,-140,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/06/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the dog from the woman's viewpoint, we need to consider the relative positions of the woman, the dog, and the basketball as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog, but more towards the right side of the image when considering the woman's position. Therefore, the basketball is not to the left of the dog from the woman's viewpoint.
+
+Answer: No",0,0.000191,0.496276,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,-120,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/07/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the dog. The woman is standing to the left of the dog, and the basketball is positioned further to the right in the image. Therefore, the answer is No.",1,4e-05,0.992965,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheleft,-110,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/14/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the dog from the woman's viewpoint, we need to consider the relative positions of the objects as seen by her. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog. Therefore, from the woman's perspective, the basketball is indeed to the left of the dog.
+
+Answer: Yes.",1,0.96261,0.205773,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,-40,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/17/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the left of the dog. The woman is standing further to the left, and the dog is positioned to her right, with the basketball located between them. Therefore, the answer is Yes.",1,0.996825,0.998183,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,totheleft,-10,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/17/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the left of the dog. The woman is standing further to the left, and the basketball is positioned between her and the dog. Therefore, the answer is Yes.",1,0.995388,0.998753,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheleft,-10,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/18/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the left of the dog. The woman is standing further to the left, and the basketball is positioned between her and the dog. Therefore, the answer is Yes.",1,0.994777,0.998835,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheleft,0,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/18/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed to the left of the dog. The dog is facing towards the right side of the image, so anything to its left would appear on the left side of the image as well. Therefore, the answer is Yes.",0,0.992419,0.99785,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,totheleft,0,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/19/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the left of the dog. The woman is standing to the left of the basketball, and the dog is positioned further to the right, making the basketball to the left of the dog when considering the woman's perspective.",0,0.99593,0.999723,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,10,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/19/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the left of the dog. The woman is standing further to the left, and the dog is positioned to the right of the basketball. Therefore, the answer is Yes.",1,0.996825,0.998439,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,totheleft,10,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/21/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the left of the dog. The woman is standing further to the left, and the dog is positioned to the right of the basketball. Therefore, the answer is Yes.",1,0.994086,0.998573,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheleft,30,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/30/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the dog from the woman's viewpoint, we need to consider the relative positions of the woman, the dog, and the basketball as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog when viewed from the woman's position. Therefore, the basketball is indeed to the left of the dog from the woman's viewpoint.
+
+Answer: No.",1,0.002183,0.791498,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,120,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/30/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is to the right of the dog. The dog is facing towards the left side of the image, so anything to its right would appear on the right side of the image as well. Therefore, the answer is No.",1,5.8e-05,0.998233,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheleft,120,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/31/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the right of the dog. The dog is positioned between the woman and the basketball, so the basketball is not to the left of the dog.",1,0.00014,0.999875,0,camera,unparsed,camera,clear,car_right/object_basketball_and_dog,car_right,totheleft,130,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/01/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. The dog is positioned to the right of the basketball when considering the spatial arrangement from the camera's perspective. Therefore, the answer is No.",1,3.3e-05,0.994406,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,-170,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/04/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. The dog is positioned to the right of the basketball when considering the spatial arrangement from the camera's perspective. Therefore, the answer is No.",1,4.3e-05,0.994342,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,-140,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/05/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the dog. Therefore, the answer is No.",1,4.5e-05,0.985411,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheright,-130,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/10/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the right of the dog from the woman's viewpoint, we need to consider the relative positions of the objects as seen from her perspective. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog, closer to the dog than to the woman. Therefore, from the woman's viewpoint, the basketball is to the right of the dog.
+
+Answer: Yes.",1,0.974015,0.225272,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,-80,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/10/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed to the right of the dog. The dog is facing towards the left side of the image, and the basketball is positioned further to the right when considering the dog's orientation. Therefore, the answer is Yes.",1,0.994086,0.996969,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,-80,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/12/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the right of the dog. The dog is positioned between the woman and the basketball, with the basketball located further to the right in the image.",1,0.998299,0.999685,0,camera,unparsed,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,-60,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/13/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed to the right of the dog. The dog is facing towards the left side of the image, so anything to its right would appear on the right side of the image as well. Therefore, the answer is Yes.",1,0.996404,0.997751,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,-50,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/17/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the right of the dog. The woman is standing to the left of the dog, and the basketball is positioned further to the right when considering the dog's perspective as well. Therefore, the answer is Yes.",1,0.995929,0.997975,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,-10,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/19/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is indeed to the right of the dog. The dog is facing towards the left side of the image, so anything to its right would appear on the right side of the image as well. Therefore, the answer is Yes.",0,0.995927,0.997463,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,10,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/28/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog when looking towards the right side of the image.",0,0.974038,0.999196,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,100,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/28/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. The dog is positioned closer to the camera than the basketball, which is further away in the background. Therefore, the answer is No.",1,8.5e-05,0.994187,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,100,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/30/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the dog. Therefore, the answer is No.",1,4.8e-05,0.989724,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheright,120,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/30/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is to the left of the dog. Therefore, the answer is No.",1,5.8e-05,0.996316,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,120,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/31/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the dog. The woman is standing to the left of the dog, and the basketball is positioned between the woman and the dog. Therefore, the answer is No.",1,5.8e-05,0.997988,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,130,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/32/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the dog. The woman is standing to the left of the basketball, and the dog is sitting between the woman and the basketball. Therefore, the basketball is to the right of the dog when considering the woman's perspective.",1,0.003594,0.999864,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,140,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/32/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the dog. Therefore, the answer is No.",1,4.3e-05,0.990911,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheright,140,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/33/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. The dog is positioned to the right of the basketball when considering the spatial arrangement in the image. Therefore, the answer is No.",1,4e-05,0.9949,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,150,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/34/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is to the left of the dog. Therefore, the answer is No.",1,5.8e-05,0.99547,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,160,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/35/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: dog
+
+From the dog's perspective, the basketball is to the left of the dog. Therefore, the answer is No.",1,5.8e-05,0.995912,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,170,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/00/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the laptop. The laptop is positioned closer to the viewer, while the basketball is further back in the scene. Therefore, the answer is Yes.",1,0.993304,0.998751,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,behind,-180,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/00/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed behind it. The image shows the laptop facing forward, with the basketball positioned directly behind it when viewed from this angle. Therefore, the answer is Yes.",0,0.994778,0.99819,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,behind,-180,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/05/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed behind the laptop. The image shows the basketball positioned further back than the laptop when considering the perspective of the camera. Therefore, the answer is Yes.",1,0.996404,0.997844,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,-130,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/08/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed behind the laptop. The woman is also positioned to the left of the laptop, which further confirms this spatial relationship. Therefore, the answer is Yes.",1,0.994778,0.998447,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,-100,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/09/camera,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed behind the laptop. The image shows the basketball positioned to the left of the laptop when viewed from the camera's perspective. Therefore, the answer is Yes.",0,0.994085,0.997654,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,-90,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/13/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is positioned to the left of the laptop and appears to be in front of it when considering the relative positions in the image. Therefore, the answer is No, the basketball is not behind the laptop.",1,2.9e-05,0.985575,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,behind,-50,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/16/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is behind the laptop from the woman's viewpoint, we need to consider her position relative to the objects in the scene. The woman is standing to the left of the laptop, and the basketball is positioned below and slightly to the right of the laptop when viewed from her perspective. Therefore, the basketball is not behind the laptop; it is in front of it.
+
+Answer: No",1,0.00014,0.646939,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,behind,-20,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/19/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+Reasoning: The question asks about the spatial relation from the camera's viewpoint. In the image, the basketball is positioned to the right of the laptop when viewed from the camera's perspective. Therefore, the answer is No, the basketball is not behind the laptop.",1,9e-06,0.99991,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,10,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/21/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is behind the laptop from the woman's viewpoint, we need to consider her position relative to the objects in the scene. The woman is standing to the left of the laptop, and the basketball is positioned further to the right of the laptop. Therefore, from the woman's perspective, the basketball is not behind the laptop but rather to its right.
+
+Answer: No",0,0.000261,0.616843,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,behind,30,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/23/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+Reasoning: The question asks about the spatial relation from the camera's viewpoint. In the image, the basketball is positioned to the right of the laptop when viewed from the camera's perspective. Therefore, the answer is No, the basketball is not behind the laptop.",1,1.1e-05,0.999911,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,50,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/24/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the laptop, not behind it. Therefore, the answer is No.",1,2.6e-05,0.985511,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,behind,60,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/24/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is to its right. Therefore, the answer is No, the basketball is not behind the laptop.",1,8.5e-05,0.994912,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,behind,60,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/29/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed behind the laptop. The woman is standing to the left of the laptop, and the basketball is positioned further to the right, behind the laptop when viewed from her perspective. Therefore, the answer is Yes.",1,0.995929,0.998125,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,behind,110,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/30/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed behind it. The laptop is facing towards the right side of the image, and the basketball is located further to the right, indicating it is behind the laptop when considering the laptop's orientation.",0,0.990291,0.999629,0,reference,unparsed,reference,clear,car_right/object_basketball_and_laptop,car_right,behind,120,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/33/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed behind the laptop. The laptop is positioned closer to the viewer, while the basketball is further back in the scene. Therefore, the answer is Yes.",1,0.994086,0.998789,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,behind,150,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/01/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed in front of the laptop. The woman is standing to the left of the laptop, and the basketball is positioned directly in front of the laptop when viewed from her perspective. Therefore, the answer is Yes.",0,0.995929,0.997483,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-170,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/01/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed in front of the laptop. The image shows the basketball positioned closer to the viewer than the laptop, indicating its position in front of the laptop when viewed from this perspective.",1,0.997199,0.999627,0,camera,unparsed,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-170,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/05/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed in front of the laptop. The image shows the basketball positioned to the right of the laptop when viewed from the camera's perspective. Therefore, the answer is Yes.",1,0.995927,0.995979,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-130,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/12/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+Reasoning: The question asks about the spatial relation from the camera's viewpoint. The basketball is positioned to the right of the laptop when viewed from the camera's perspective. Therefore, the answer is No, the basketball is not in front of the laptop.",1,1.7e-05,0.999885,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-60,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/14/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is not in front of the laptop. The basketball is to the right of the laptop when considering the direction the laptop is facing. Therefore, the answer is No.",1,2.6e-05,0.990792,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-40,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/17/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is not in front of it; instead, it is to the right and slightly behind the laptop. Therefore, the answer is No.",0,2.9e-05,0.99279,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-10,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/18/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not in front of the laptop; it is behind the laptop. The laptop is facing towards the left side of the image, and the basketball is located further back in the scene, closer to the center. Therefore, the answer is No.",1,2.8e-05,0.997764,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,infrontof,0,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/21/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is not in front of it; instead, it is to the left and slightly behind the laptop. Therefore, the answer is No.",1,3.1e-05,0.993618,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,infrontof,30,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/22/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is behind the laptop. The woman is to the left of the laptop, and the basketball is positioned between the woman and the laptop, but further back. Therefore, the answer is No.",1,2.9e-05,0.992112,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,infrontof,40,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/26/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to her left and slightly behind the laptop. Therefore, the answer is No.",0,5.8e-05,0.996506,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,infrontof,80,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/26/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop, not in front of it. Therefore, the answer is No.",1,4.8e-05,0.989708,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,80,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/26/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the laptop, not in front of it. Therefore, the answer is No.",1,3.3e-05,0.987199,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,infrontof,80,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/27/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. Therefore, the answer is No, the basketball is not in front of the laptop.",1,0.000102,0.992687,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,90,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/28/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to her left and slightly behind the laptop. Therefore, the answer is No.",0,8.5e-05,0.996474,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,infrontof,100,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/30/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed in front of it. The image shows the laptop facing towards the basketball, which is positioned directly in front of the laptop when viewed from its own orientation. Therefore, the answer is Yes.",0,0.985932,0.996316,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,infrontof,120,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/00/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop.",1,0.000109,0.999876,0,reference,unparsed,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-180,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/03/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the laptop. Therefore, the answer is No.",1,3.3e-05,0.989883,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheleft,-150,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/07/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop.",0,0.000296,0.999854,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-110,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/07/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is to the right of the laptop. Therefore, the answer is No.",0,4.3e-05,0.994242,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-110,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/14/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the left of it. The image shows the laptop facing towards the right, with the basketball positioned to its left side relative to the laptop. Therefore, the answer is Yes.",1,0.993305,0.997851,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-40,right,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/17/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop.",1,0.990288,0.999726,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-10,right,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/18/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the left of it. The image shows the laptop facing towards the right, with the basketball positioned to its left side relative to the laptop. Therefore, the answer is Yes.",0,0.993305,0.998071,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,0,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/19/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the left of the laptop. The woman is standing to the left of both the basketball and the laptop when considering her position relative to these objects. Therefore, the answer is Yes.",0,0.995929,0.998424,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,10,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/20/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is indeed to the left of it. The image shows the laptop facing towards the right, with the basketball positioned to its left side relative to the laptop. Therefore, the answer is Yes.",0,0.993305,0.99794,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,20,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/24/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the laptop from the woman's viewpoint, we need to consider her position relative to the objects in the image. The woman is standing to the left of the laptop, and the basketball is positioned between the woman and the laptop. Therefore, from the woman's perspective, the basketball is indeed to the left of the laptop.
+
+Answer: Yes.",0,0.94653,0.228947,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,60,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/25/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+To determine if the basketball is to the left of the laptop from the woman's viewpoint, we need to consider her position relative to the objects in the image. The woman is standing to the left of the laptop, and the basketball is positioned between the woman and the laptop. Therefore, from the woman's perspective, the basketball is indeed to the left of the laptop.
+
+Answer: Yes.",0,0.939837,0.252798,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,70,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/25/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is indeed to the left of the laptop. The woman is also positioned to the left of the laptop when considering the camera's perspective.",1,0.996827,0.999829,0,camera,unparsed,camera,clear,car_right/object_basketball_and_laptop,car_right,totheleft,70,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/28/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the laptop. Therefore, the answer is No.",1,4.8e-05,0.988552,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheleft,100,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/29/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the laptop. Therefore, the answer is No.",1,4.5e-05,0.988524,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheleft,110,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/30/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop.",1,0.00014,0.999878,0,reference,unparsed,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,120,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/33/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop.",1,0.00018,0.999888,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,150,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/33/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the right of the laptop. Therefore, the answer is No.",1,3.3e-05,0.989818,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheleft,150,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/02/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop.",0,0.00071,0.999866,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,-160,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/02/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. Therefore, the answer is No.",1,6.2e-05,0.988309,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,totheright,-160,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/03/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is to the left of the laptop. Therefore, the answer is No.",0,6.6e-05,0.994317,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,totheright,-150,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/04/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. Therefore, the answer is No.",0,7.5e-05,0.99283,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,-140,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/07/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's perspective, the basketball is to the left of the laptop. Therefore, the answer is No.",0,0.000109,0.994947,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,totheright,-110,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/10/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the right of the laptop.",1,0.996826,0.999594,0,camera,unparsed,camera,clear,car_right/object_basketball_and_laptop,car_right,totheright,-80,right,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/13/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the right of the laptop. The woman is standing to the left of the laptop, and the basketball is positioned further to the right of the laptop when considering the layout of the objects in the image.",1,0.997199,0.999785,0,camera,unparsed,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,-50,right,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/19/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is indeed to the right of the laptop. The woman is standing to the left of the laptop, and the basketball is positioned further to the right when considering the horizontal axis of the image. Therefore, the answer is Yes.",0,0.996826,0.997994,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,10,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/19/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the right of the laptop.",1,0.997817,0.999882,0,camera,unparsed,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,10,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/20/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the right of the laptop.",1,0.998072,0.999681,0,camera,unparsed,camera,clear,car_right/object_basketball_and_laptop,car_right,totheright,20,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/26/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is indeed to the right of the laptop. The woman is standing to the left of the laptop, and the basketball is positioned further to the right, closer to the center of the image. Therefore, the answer is Yes.",1,0.994087,0.99825,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,80,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/26/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop.",0,0.996405,0.999613,0,reference,unparsed,reference,clear,car_right/object_basketball_and_laptop,car_right,totheright,80,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/29/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. The woman is also to the left of the laptop.",1,0.000553,0.999702,0,camera,unparsed,camera,clear,car_right/object_basketball_and_laptop,car_right,totheright,110,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/30/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the laptop. Therefore, the answer is No.",1,4.5e-05,0.989817,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,120,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/31/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop.",0,0.5926,0.999559,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,130,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/32/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,image,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop. The woman is standing to the left of the laptop, and the basketball is positioned between the woman and the laptop when considering the horizontal alignment. Therefore, the basketball is indeed to the right of the laptop from her perspective.",0,0.77729,0.999423,0,addressee,unparsed,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,140,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/32/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,image,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the laptop. Therefore, the answer is No.",1,4e-05,0.989865,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,140,right,laptop,no,no,no

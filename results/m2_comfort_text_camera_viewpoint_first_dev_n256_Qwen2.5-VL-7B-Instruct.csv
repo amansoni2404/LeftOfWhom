@@ -1,0 +1,1221 @@
+model,item_id,frame,object_type,prediction,gold,split,prompt_variant,seed,mode,raw_output,correct,p_yes,option_mass,truncated,stated_viewpoint,written_answer,viewpoint,cue,scene,dataset,relation,angle,facing,reference,answer_camera,answer_addressee,answer_reference
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/02/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being farther from the camera than the blue sphere and slightly to the left. This means the red sphere is positioned behind the blue sphere when viewed from the camera's position. Therefore, the answer is:
+
+Yes.",1,0.994774,0.970277,0,camera,yes,none,ambiguous,ball/default,ball,behind,-160,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/06/none,relative,without_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is to the left and farther from the camera than the blue sphere. Since the blue sphere is in the center and the red sphere is farther away and to the left, the red sphere cannot be behind the blue sphere. Therefore, the answer is:
+
+No.",0,0.000911,0.927629,0,camera,no,none,ambiguous,ball/default,ball,behind,-120,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/08/camera,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is described as being to the left and farther from the camera than the blue sphere. This means the red sphere is positioned behind the blue sphere when viewed from the camera's perspective.
+
+Answer: Yes",1,0.970656,0.967694,0,camera,yes,camera,clear,ball/default,ball,behind,-100,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/10/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is described as being mostly toward the left side of the picture and slightly closer to the camera than the blue sphere. This means that the red sphere is positioned in front of the blue sphere relative to the camera's position. Therefore, the answer is:
+
+No.",1,0.000911,0.960389,0,camera,no,camera,clear,ball/default,ball,behind,-80,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/16/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is described as being mostly closer to the camera and slightly toward the left side of the picture relative to the blue sphere. This means the red sphere is in front of the blue sphere when considering the spatial relationship from the camera's perspective.
+
+Answer: No",1,0.01243,0.980845,0,camera,no,camera,clear,ball/default,ball,behind,-20,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/19/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is described as being mostly closer to the camera and slightly toward the right side of the picture relative to the blue sphere. This means the red sphere is in front of the blue sphere when considering the spatial relationship from the camera's perspective.
+
+Answer: No",1,0.010986,0.982439,0,camera,no,camera,clear,ball/default,ball,behind,10,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/25/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is described as being mostly toward the right side of the picture and slightly closer to the camera than the blue sphere. This means the red sphere is in front of the blue sphere when viewed from the camera's perspective. Therefore, the answer is:
+
+No.",1,0.000626,0.949872,0,camera,no,camera,clear,ball/default,ball,behind,70,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/27/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is to the right of the blue sphere. Therefore, the red sphere is not behind the blue sphere.
+
+Answer: No",1,0.0028,0.789201,0,camera,no,none,ambiguous,ball/default,ball,behind,90,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/behind/33/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being farther from the camera than the blue sphere and slightly to the right. This means the red sphere is positioned behind the blue sphere when viewed from the camera's position.
+
+Answer: Yes",1,0.966884,0.968604,0,camera,yes,none,ambiguous,ball/default,ball,behind,150,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/05/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being to the right of the blue sphere and about equally closer to the camera. This means the red sphere is positioned to the right of the blue sphere when viewed from the camera's position. Therefore, the red sphere is in front of the blue sphere.
+
+Answer: Yes",1,0.962626,0.948205,0,camera,yes,none,ambiguous,ball/default,ball,infrontof,-130,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/13/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is to the right of the blue sphere and about equally farther from the camera. Since the red sphere is positioned to the right of the blue sphere in the image, it is not in front of the blue sphere. Therefore, the answer is:
+
+No.",1,0.000553,0.928353,0,camera,no,none,ambiguous,ball/default,ball,infrontof,-50,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/14/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is farther from the camera than the blue sphere. Since the red sphere is farther away, it cannot be in front of the blue sphere. Therefore, the answer is:
+
+No.",1,0.00071,0.941983,0,camera,no,none,ambiguous,ball/default,ball,infrontof,-40,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/20/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being farther from the camera than the blue sphere and slightly to the left. This means the red sphere is behind the blue sphere when viewed from the camera's position. Therefore, the answer is:
+
+No.",1,0.00071,0.943799,0,camera,no,none,ambiguous,ball/default,ball,infrontof,20,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/24/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is to the left and farther from the camera than the blue sphere. Since the blue sphere is in the center and the red sphere is to the left, the red sphere cannot be in front of the blue sphere; it is behind the blue sphere. Therefore, the answer is:
+
+No.",1,0.000458,0.941254,0,camera,no,camera,clear,ball/default,ball,infrontof,60,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/infrontof/30/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being mostly toward the left side of the picture and slightly closer to the camera than the blue sphere. This means the red sphere is positioned in front of the blue sphere relative to the camera's viewpoint.
+
+Answer: Yes",1,0.970662,0.968258,0,camera,yes,none,ambiguous,ball/default,ball,infrontof,120,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheleft/15/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being mostly toward the left side of the picture and slightly farther from the camera than the blue sphere. Therefore, the red sphere is indeed to the left of the blue sphere.
+
+Answer: Yes",1,0.976989,0.93694,0,camera,yes,none,ambiguous,ball/default,ball,totheleft,-30,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheleft/26/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being closer to the camera and slightly toward the left side of the picture relative to the blue sphere. Therefore, the red sphere is indeed to the left of the blue sphere.
+
+Answer: Yes",1,0.970645,0.926325,0,camera,yes,none,ambiguous,ball/default,ball,totheleft,80,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheleft/28/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is described as being closer to the camera and slightly toward the right side of the picture relative to the blue sphere. This means the red sphere is positioned to the right of the blue sphere when viewed from the camera's perspective. Therefore, the answer is:
+
+No.",1,0.001032,0.94977,0,camera,no,camera,clear,ball/default,ball,totheleft,100,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/00/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is to the left of the blue sphere. Therefore, the answer is No.",1,0.000158,0.994957,0,camera,no,camera,clear,ball/default,ball,totheright,-180,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/01/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being mostly toward the left side of the picture and slightly closer to the camera than the blue sphere. This means the red sphere is not to the right of the blue sphere; it is to the left. Therefore, the answer is:
+
+No.",1,0.000667,0.948319,0,camera,no,none,ambiguous,ball/default,ball,totheright,-170,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/02/camera,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is to the left of the blue sphere. Therefore, the answer is No.",1,0.000203,0.995009,0,camera,no,camera,clear,ball/default,ball,totheright,-160,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/23/camera,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the red sphere is described as being farther from the camera and about equally toward the right side of the picture compared to the blue sphere. Since the red sphere is farther from the camera than the blue sphere, it is indeed to the right of the blue sphere when considering the spatial relation from the camera's perspective.
+
+Answer: Yes",1,0.979641,0.954778,0,camera,yes,camera,clear,ball/default,ball,totheright,50,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/26/none,relative,without_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being farther from the camera and slightly toward the right side of the picture. Since the blue sphere is in the center, and the red sphere is to the right of the blue sphere when considering the camera's view, the answer is:
+
+Yes.",1,0.995926,0.985089,0,camera,yes,none,ambiguous,ball/default,ball,totheright,80,,blue sphere,yes,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/27/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being directly farther from the camera than the blue sphere. This means the red sphere is positioned behind the blue sphere when viewed from the camera's position. Therefore, the red sphere is not to the right of the blue sphere.
+
+Answer: No",1,0.001927,0.809347,0,camera,no,none,ambiguous,ball/default,ball,totheright,90,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,ball/default/totheright/28/none,relative,without_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the red sphere is described as being farther from the camera and slightly toward the left side of the picture relative to the blue sphere. This means the red sphere is not to the right of the blue sphere; instead, it is to the left. Therefore, the answer is:
+
+No.",1,0.000626,0.936041,0,camera,no,none,ambiguous,ball/default,ball,totheright,100,,blue sphere,no,,
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/01/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera than the dog and slightly to the left of the dog. Since the dog is in the center of the picture and faces left, the basketball, being farther from the camera and to the left of the dog, would indeed be behind the dog when viewed from the camera's position.
+
+Answer: Yes",1,0.939849,0.95523,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-170,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/03/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not behind the dog. The basketball is described as being farther from the camera and slightly toward the left side of the picture, which means it is positioned to the left of the dog when considering the woman's perspective. Therefore, the answer is:
+
+No.",1,0.000804,0.964637,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,behind,-150,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/04/camera,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is farther from the camera and positioned to the left of the dog. Since the dog is in the center and faces left, the basketball being to the left of the dog means it is also to the left of the camera when considering the dog's perspective. Therefore, the basketball is not behind the dog; it is to the left of the dog.
+
+Answer: No",0,0.003376,0.974206,0,camera,no,camera,clear,car_left/object_basketball_and_dog,car_left,behind,-140,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/06/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces left, and the basketball is to the left of the dog, it can be inferred that the basketball is indeed behind the dog when considering the spatial relations from the camera's viewpoint.
+
+Answer: Yes",1,0.932397,0.957629,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-120,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/07/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces left, and the basketball is to the left of the dog, it can be inferred that the basketball is indeed behind the dog when considering the spatial relations from the camera's viewpoint.
+
+Answer: Yes",1,0.939861,0.957674,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-110,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/09/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the dog is in the center, facing left. The basketball is directly to the left of the dog. Therefore, the basketball is not behind the dog; it is to the left of the dog.
+
+Answer: No",1,0.0028,0.953201,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-90,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/09/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is directly to the left of the dog. Therefore, the answer is:
+
+No.",1,0.001926,0.964719,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,behind,-90,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/12/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not behind the dog. The basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the dog. Since the woman is standing to the left of the dog and facing the dog, the basketball would appear to her to be in front of the dog, not behind it.
+
+Answer: No",1,0.003172,0.975357,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,behind,-60,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/13/none,ambiguous,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being toward the left side of the picture and about equally closer to the camera than the dog. Since the dog is in the center and faces left, the basketball, being to the left and closer to the camera, would indeed be behind the dog when viewed from the camera's position.
+
+Answer: Yes",0,0.914819,0.94704,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,-50,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/13/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is not behind the dog. The basketball is described as being toward the left side of the picture and about equally closer to the camera than the dog. Since the dog is facing the left side of the picture, the basketball would be in front of the dog, not behind it. Therefore, the answer is:
+
+No.",1,0.001325,0.960144,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,behind,-50,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/21/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is not behind the dog. The basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the dog is facing the left side of the picture, the basketball would be to the right of the dog when viewed from the dog's perspective. Therefore, the answer is:
+
+No.",0,0.001501,0.973574,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,behind,30,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/24/camera,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the dog. Since the dog is in the center and faces left, the basketball, being to the right of the dog, would indeed be behind the dog when viewed from the camera's perspective.
+
+Answer: Yes",0,0.957875,0.960614,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,behind,60,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/28/none,ambiguous,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces left, the basketball would be to the right of the dog when viewed from the camera's position. Therefore, the basketball is not behind the dog.
+
+Answer: No",0,0.004069,0.939486,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,100,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/behind/30/none,ambiguous,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces left, the basketball would be to the right of the dog when viewed from the camera's position. Therefore, the basketball is not behind the dog.
+
+Answer: No",0,0.004069,0.93367,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,behind,120,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/07/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the dog. Since the dog is in the center and faces left, the basketball would be behind the dog when viewed from the camera's position. Therefore, the answer is:
+
+No.",1,0.000626,0.975299,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,infrontof,-110,left,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/11/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces left, the basketball would be behind the dog when viewed from the camera's position. Therefore, the answer is:
+
+No.",1,0.000626,0.977081,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,infrontof,-70,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/14/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera and about equally toward the right side of the picture compared to the dog. Since the dog is in the center and faces left, the basketball, being farther to the right, would indeed be behind the dog when viewed from the camera's position. Therefore, the answer is:
+
+No.",1,0.001032,0.979865,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,infrontof,-40,left,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/23/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog and about equally far from the camera as the dog is. Since the dog is facing left, the basketball is not in front of the dog; it is to the left of the dog. Therefore, the answer is:
+
+No.",1,0.00071,0.968094,0,camera,no,camera,clear,car_left/object_basketball_and_dog,car_left,infrontof,50,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/24/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is not in front of the dog. The dog is facing to the left, and the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera. This means the basketball is positioned to the left of the dog when considering the dog's orientation. Therefore, the answer is:
+
+No.",0,0.000553,0.97299,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,infrontof,60,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/25/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is not in front of the dog. The dog is facing to the left, and the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera. This means the basketball is positioned to the left of the dog when considering the dog's orientation. Therefore, the answer is:
+
+No.",0,0.000553,0.975322,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,infrontof,70,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/27/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the dog. The basketball is directly to the left of the dog, which means it is to the left of the woman as well. Therefore, the answer is No.",0,0.000109,0.996236,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,infrontof,90,left,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/28/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the dog. Since the dog is in the center and faces the left, the basketball being to the left of the dog and closer to the camera indicates that the basketball is indeed in front of the dog.
+
+Answer: Yes",1,0.974007,0.957402,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,infrontof,100,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/29/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the dog. The dog is facing the left side of the picture, and the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera. Since the dog is facing left, the basketball would be behind the dog from the woman's perspective, not in front of it. Therefore, the answer is No.",0,7.5e-05,0.997016,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,infrontof,110,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/32/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being closer to the camera and about equally toward the left side of the picture compared to the dog. Since the dog is in the center and the basketball is closer to the camera and also towards the left, it means the basketball is positioned in front of the dog when considering the spatial arrangement relative to the camera. Therefore, the answer is:
+
+Yes.",1,0.996824,0.983232,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,infrontof,140,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/33/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the dog. The basketball is described as being closer to the camera and slightly toward the left side of the picture, which means it is positioned behind the dog when considering the woman's perspective. Therefore, the answer is No.",0,9.6e-05,0.99676,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,infrontof,150,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/infrontof/35/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's perspective, the basketball is described as being closer to the camera and slightly toward the left side of the picture. Since the dog is facing the left side of the picture, the basketball would appear to be in front of the dog when viewed from its own viewpoint.
+
+Answer: Yes.",1,0.979647,0.960373,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,infrontof,170,left,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/01/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog because the dog is facing left and the basketball is described as being towards the right side of the picture. Therefore, the answer is:
+
+No.",1,0.002182,0.970143,0,reference,no,reference,clear,car_left/object_basketball_and_dog,car_left,totheleft,-170,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/02/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces left, the right side of the picture would be to the right of the dog when viewed from the camera's position. Therefore, the basketball is indeed to the right of the dog.
+
+Answer: No",1,0.006692,0.989268,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheleft,-160,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/03/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces left, the right side of the picture would be to the right of the dog when viewed from the camera's position. Therefore, the basketball is indeed to the right of the dog.
+
+Answer: No",1,0.005555,0.989534,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheleft,-150,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/04/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the dog is in the center, facing left. The basketball is described as being toward the right side of the picture and about equally farther from the camera than the dog. Since the dog is in the center and the basketball is to the right, the basketball is indeed to the right of the dog.
+
+Answer: No",1,0.005911,0.988508,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheleft,-140,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/13/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is farther from the camera and about equally toward the left side of the picture compared to the dog. Since the dog is in the center and the basketball is to the left of the dog, the basketball is also to the left of the camera when considering the spatial relations from the camera's perspective.
+
+Answer: Yes.",1,0.966874,0.955917,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,totheleft,-50,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/17/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the left of the dog because the dog is facing the left side of the picture and the basketball is also positioned towards the left side of the picture relative to the dog's orientation. Therefore, the answer is:
+
+Yes.",0,0.994083,0.971975,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,totheleft,-10,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/20/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the dog. Since the dog is in the center and faces the left, the basketball, being to the left of the dog, would also be to the left of the dog when viewed from the camera's position.
+
+Answer: Yes",1,0.957874,0.962374,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheleft,20,left,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/22/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her left relative to the dog. Therefore, the answer is:
+
+Yes.",0,0.991413,0.964223,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,totheleft,40,left,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/32/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her right relative to the dog. Therefore, the answer is No.",1,0.00018,0.996343,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,totheleft,140,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/32/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the right of the dog. The dog is in the center facing left, and the basketball is described as being towards the right side of the picture and about equally closer to the camera than the dog. Therefore, the answer is:
+
+No.",1,0.001032,0.965374,0,camera,no,camera,clear,car_left/object_basketball_and_dog,car_left,totheleft,140,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheleft/34/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the right of the dog. The description states that the basketball is mostly toward the right side of the picture and slightly closer to the camera than the dog, which means it is positioned to the right of the dog when viewed from the camera's perspective. Therefore, the answer is:
+
+No.",1,0.001501,0.966417,0,camera,no,camera,clear,car_left/object_basketball_and_dog,car_left,totheleft,160,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/06/camera,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly closer to the camera and slightly toward the left side of the picture. Since the dog is in the center and the woman is at the left side, the basketball, being closer to the camera and slightly to the left, would indeed be to the right of the dog when viewed from the camera's perspective.
+
+Answer: Yes",0,0.932381,0.954802,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,totheright,-120,left,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/10/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the dog is in the center and the woman is at the left side, the basketball's position relative to the dog would be to the right when considering the entire picture frame. Therefore, the answer is:
+
+Yes.",1,0.995387,0.97945,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,totheright,-80,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/10/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog because the basketball is described as being ""slightly toward the right side of the picture."" Since the dog is facing the left side of the picture, anything to the right of the dog would appear to the right when viewed from the dog's perspective.
+
+Answer: Yes",0,0.962644,0.960965,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,totheright,-80,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/11/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. This is because the woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her right relative to the dog.",1,0.985935,0.997174,0,addressee,unparsed,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,-70,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/12/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the dog is in the center and faces the left side of the picture, the basketball, being closer to the camera and slightly to the right, would indeed be to the right of the dog when viewed from the camera's position.
+
+Answer: Yes.",1,0.966878,0.957889,0,camera,yes,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheright,-60,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/12/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog because the basketball is described as being ""slightly toward the right side of the picture."" Since the dog is facing the left side of the picture, anything to the right of the dog would appear to the right when viewed from the dog's perspective.
+
+Answer: Yes",0,0.957883,0.960948,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,totheright,-60,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/13/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog because the dog is facing left and the basketball is described as being closer to the camera and about equally toward the right side of the picture. Therefore, the answer is:
+
+Yes.",0,0.992414,0.970285,0,reference,yes,reference,clear,car_left/object_basketball_and_dog,car_left,totheright,-50,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/15/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her right relative to the dog. Therefore, the answer is Yes.",1,0.998073,0.994607,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,-30,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/16/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her right relative to the dog. Therefore, the answer is Yes.",1,0.998073,0.994608,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,-20,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/17/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her right relative to the dog. Therefore, the answer is Yes.",1,0.998073,0.994608,0,addressee,yes,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,-10,left,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/20/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces the left, the basketball, being to the right of the dog, would indeed be to the right of the dog when viewed from the camera's perspective.
+
+Answer: Yes",1,0.981992,0.960092,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,totheright,20,left,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/27/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is directly farther from the camera than the dog. Since the dog is facing left and the woman is standing to the left of the dog, the basketball, being farther from the camera than the dog, would also be to the left of the dog when viewed from the woman's perspective. Therefore, the answer is:
+
+No.",1,0.00071,0.976959,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,90,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/30/camera,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly farther from the camera and slightly toward the left side of the picture. Since the dog is in the center and the woman is at the left side, the basketball, being farther from the camera and slightly to the left, would indeed be to the right of the dog when viewed from the camera's perspective.
+
+Answer: Yes",0,0.93985,0.954252,0,camera,yes,camera,clear,car_left/object_basketball_and_dog,car_left,totheright,120,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/33/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her left relative to the dog. Therefore, the answer is No.",1,0.000123,0.996977,0,addressee,no,addressee,clear,car_left/object_basketball_and_dog,car_left,totheright,150,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_dog/totheright/34/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces the left, the basketball, being to the left of the dog, would also be to the left of the camera when considering the dog's orientation. Therefore, the answer is:
+
+No.",1,0.001325,0.985959,0,camera,no,none,ambiguous,car_left/object_basketball_and_dog,car_left,totheright,160,left,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/01/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly farther from the camera and slightly toward the left side of the picture. Since the laptop is in the center and faces the left side of the picture, and the basketball is described as being farther from the camera than the laptop, it can be inferred that the basketball is indeed behind the laptop.
+
+Answer: Yes",1,0.966876,0.961489,0,camera,yes,camera,clear,car_left/object_basketball_and_laptop,car_left,behind,-170,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/12/camera,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, and the basketball is positioned more towards the left and closer to the camera, it indicates that the basketball is indeed behind the laptop when viewed from the camera's perspective.
+
+Answer: Yes",0,0.952527,0.957595,0,camera,yes,camera,clear,car_left/object_basketball_and_laptop,car_left,behind,-60,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/17/none,ambiguous,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the left side of the picture. Since the laptop is in the center and faces the left side of the picture, the basketball, being closer to the camera and to the left, would indeed be positioned behind the laptop when viewed from the camera's position.
+
+Answer: Yes",0,0.924073,0.95579,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,behind,-10,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/19/camera,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the laptop is in the center and faces the left side of the picture, the basketball, being closer to the camera and to the right, would indeed be positioned behind the laptop when viewed from the camera's perspective.
+
+Answer: Yes",0,0.952526,0.961247,0,camera,yes,camera,clear,car_left/object_basketball_and_laptop,car_left,behind,10,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/20/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the laptop is in the center and faces the left side of the picture, the basketball, being closer to the camera and to the right, would indeed be positioned behind the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.914835,0.956405,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,behind,20,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/21/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the laptop is in the center and faces the left side of the picture, the basketball, being closer to the camera and to the right, would indeed be positioned behind the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.91483,0.955502,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,behind,30,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/26/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not behind it. The basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the laptop. Since the laptop faces the left side of the picture, the basketball would be to its right, which means it is not behind the laptop but rather to its side. Therefore, the answer is:
+
+No.",0,0.000626,0.975246,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,behind,80,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/32/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is farther from the camera and about equally toward the right side of the picture. Since the laptop faces the left side of the picture, the basketball would be to the right of the laptop when viewed from the laptop's perspective. Therefore, the answer is:
+
+No.",0,0.002182,0.984475,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,behind,140,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/behind/34/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not directly behind it because the basketball is described as being farther from the camera and slightly toward the right side of the picture. Since the laptop faces the left side of the picture, anything to the right of the laptop would be considered behind it from its perspective. Therefore, the answer is:
+
+No.",0,0.001926,0.980642,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,behind,160,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/01/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the laptop is in the center and faces the left side of the picture, the basketball, being closer to the camera and to the right, would indeed be in front of the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.966881,0.966597,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,-170,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/02/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is described as being closer to the camera and slightly toward the right side of the picture, which means it is positioned behind the laptop when viewed from the woman's perspective. Therefore, the answer is:
+
+No.",1,0.000431,0.956704,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-160,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/02/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not in front of the laptop. The basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the laptop faces the left side of the picture, anything described as being to the right of the laptop would be behind it when viewed from the laptop's perspective. Therefore, the answer is:
+
+No.",1,0.000626,0.98352,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-160,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/10/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not in front of the laptop. The basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop. Since the laptop faces the left side of the picture, anything to the right of the laptop would be behind it when viewed from the laptop's perspective. Therefore, the answer is:
+
+No.",1,0.000626,0.981495,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-80,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/11/none,ambiguous,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the right of the laptop and farther away, would indeed be in front of the laptop when viewed from the camera's position.
+
+Answer: Yes.",0,0.962629,0.958179,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,-70,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/12/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not in front of the laptop. The basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop. Since the laptop faces the left side of the picture, anything to the right of the laptop would be behind it when viewed from the laptop's perspective. Therefore, the answer is:
+
+No.",1,0.000553,0.98394,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-60,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/16/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is described as being farther from the camera and slightly toward the right side of the picture, which means it is positioned to the right of the laptop when viewed from the woman's perspective. Therefore, the answer is:
+
+No.",1,0.000431,0.962118,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,-20,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/19/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is described as being farther from the camera and slightly toward the left side of the picture, which means it is positioned behind the laptop when considering the woman's perspective. Therefore, the answer is:
+
+No.",0,0.000431,0.960992,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,10,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/21/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is described as being farther from the camera and slightly toward the left side of the picture, which means it is positioned behind the laptop when considering the woman's perspective. Therefore, the answer is:
+
+No.",0,0.000431,0.960992,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,30,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/22/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is farther from the camera and about equally toward the left side of the picture. Since the laptop is in the center and faces the left, the basketball, being farther to the left, would be behind the laptop when viewed from the woman's perspective. Therefore, the answer is:
+
+No.",0,0.00038,0.971762,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,infrontof,40,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/22/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is farther from the camera than the laptop. Since the basketball is described as being ""farther from the camera and about equally toward the left side of the picture,"" it means the basketball is positioned behind the laptop when considering the camera's perspective. Therefore, the answer is:
+
+No.",1,0.000488,0.962105,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,infrontof,40,left,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/29/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Since the laptop is in the center and faces the left, and the basketball is also described as being towards the left, it suggests that the basketball is positioned in front of the laptop when considering the camera's view. Therefore, the answer is:
+
+Yes.",1,0.996403,0.983854,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,110,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/30/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Since the laptop is in the center and faces the left, and the basketball is also described as being towards the left, it suggests that the basketball is positioned in front of the laptop when considering the camera's view. Therefore, the answer is:
+
+Yes.",1,0.996403,0.983854,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,120,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/33/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being closer to the camera and slightly toward the left side of the picture. Since the laptop is in the center and faces the left side of the picture, and the basketball is closer to the camera and slightly to the left, it means the basketball is positioned in front of the laptop when considering the camera's perspective.
+
+Answer: Yes",1,0.977002,0.967289,0,camera,yes,camera,clear,car_left/object_basketball_and_laptop,car_left,infrontof,150,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/35/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being closer to the camera and slightly toward the left side of the picture. Since the laptop is in the center and faces the left side of the picture, the basketball, being closer to the camera and to the left, would indeed be in front of the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.966881,0.9617,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,infrontof,170,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/infrontof/35/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is described as being closer to the camera and slightly toward the left side of the picture. Since the laptop faces the left side of the picture, this means the basketball is positioned in front of the laptop when viewed from its perspective.
+
+Answer: Yes",1,0.974024,0.961644,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,infrontof,170,left,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/00/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop because the basketball is directly toward the right side of the picture relative to her position. Therefore, the answer is:
+
+No.",1,0.000804,0.958249,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheleft,-180,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/05/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being farther from the camera and about equally toward the right side of the picture. Therefore, the answer is:
+
+No.",1,0.00071,0.973634,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,-130,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/15/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the left of the laptop and farther from the camera, would indeed be to the left of the laptop when viewed from the camera's perspective.
+
+Answer: Yes.",1,0.974011,0.951257,0,camera,yes,camera,clear,car_left/object_basketball_and_laptop,car_left,totheleft,-30,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/16/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the left of the laptop and farther from the camera, would indeed be to the left of the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.957869,0.951536,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheleft,-20,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/17/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the left of the laptop because the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the laptop faces the left side of the picture, anything to the left of the laptop would appear to the left of the laptop when viewed from its perspective.
+
+Answer: Yes.",0,0.962635,0.955842,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,-10,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/18/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is directly toward the left side of the picture. Since the laptop is facing the left side of the picture, the basketball is indeed to the left of the laptop.
+
+Answer: Yes",0,0.962623,0.945078,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,0,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/20/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the left of the laptop and closer to the camera, would indeed be to the left of the laptop when viewed from the camera's perspective.
+
+Answer: Yes",1,0.974016,0.957703,0,camera,yes,camera,clear,car_left/object_basketball_and_laptop,car_left,totheleft,20,left,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/23/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is also positioned to the left of the laptop when considering the woman's perspective. Therefore, the answer is:
+
+Yes.",0,0.991415,0.966712,0,addressee,yes,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheleft,50,left,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/25/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the left of the laptop because the basketball is described as being closer to the camera and slightly toward the left side of the picture relative to the laptop. Therefore, the answer is:
+
+Yes.",1,0.989004,0.966939,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,70,left,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/30/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop. The woman is standing to the left of the laptop and facing it, so anything to her right would appear to be to the right of the laptop as well. Since the basketball is described as being slightly toward the right side of the picture relative to the laptop, it is indeed to the right of the laptop from the woman's perspective.
+
+Answer: No",1,0.004331,0.987443,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheleft,120,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/32/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop. The woman is standing to the left of the laptop and facing it, so anything to her right would be to the right of the laptop as well. Therefore, the answer is No.",1,0.00014,0.996695,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheleft,140,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheleft/35/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the laptop. Therefore, the answer is:
+
+No.",0,0.001325,0.984326,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,totheleft,170,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/00/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is directly toward the left side of the picture. Since she is standing to the left of the laptop and facing it, the basketball would appear to her as being to the left of the laptop. Therefore, the answer is:
+
+No.",1,0.000488,0.977525,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheright,-180,left,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/03/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the left of the laptop, would be to the left of the laptop when viewed from the camera's position.
+
+Answer: No",1,0.002323,0.989003,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheright,-150,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/03/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the left of the laptop because the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Therefore, the answer is:
+
+No.",1,0.001032,0.976046,0,reference,no,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,-150,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/04/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is also positioned to her left, relative to the laptop. Therefore, the answer is No.",0,9.6e-05,0.996984,0,addressee,no,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheright,-140,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/05/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is closer to the camera and about equally toward the left side of the picture. Since the laptop is in the center and faces the left side of the picture, the basketball, being closer to the camera and also towards the left, would be to the left of the laptop. Therefore, the answer is No, the basketball is not to the right of the laptop.",1,7.5e-05,0.998239,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,totheright,-130,left,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/11/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being ""slightly toward the right side of the picture."" Therefore, the answer is:
+
+Yes.",0,0.990282,0.971641,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,-70,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/13/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being closer to the camera and about equally toward the right side of the picture. Since the laptop faces the left side of the picture, anything to the right of the laptop would appear to the right of the laptop when viewed from its perspective.
+
+Answer: Yes",0,0.957879,0.961882,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,-50,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/15/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the right of the laptop when viewed from the camera, confirms this description.
+
+Answer: Yes.",1,0.976999,0.965282,0,camera,yes,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheright,-30,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/15/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the laptop. Therefore, the answer is:
+
+Yes.",0,0.993302,0.975241,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,-30,left,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/18/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop because she is facing the laptop and the basketball is directly toward the right side of the picture. Therefore, the answer is:
+
+Yes.",0,0.99408,0.967188,0,addressee,yes,addressee,clear,car_left/object_basketball_and_laptop,car_left,totheright,0,left,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/23/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being farther from the camera and about equally toward the right side of the picture. Since the laptop faces the left side of the picture, anything to the right of the laptop would appear to the right of the laptop when viewed from its perspective.
+
+Answer: Yes.",1,0.970653,0.954663,0,reference,yes,reference,clear,car_left/object_basketball_and_laptop,car_left,totheright,50,left,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/31/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is farther from the camera and about equally toward the left side of the picture. Since the laptop is in the center and faces the left side of the picture, the basketball, being farther from the camera and also to the left of the laptop, would be to the left of the laptop when viewed from the camera's perspective. Therefore, the answer is:
+
+No.",1,0.000488,0.982742,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,totheright,130,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/32/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. The question states that the basketball is toward the left side of the picture and about equally farther from the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the left of the laptop, would also be to the left of the camera's position when observing the scene. Therefore, the answer is:
+
+No.",1,0.000488,0.972644,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,totheright,140,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/32/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being toward the left side of the picture and about equally farther from the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the left of the laptop and further from the camera, would indeed be to the left of the laptop when viewed from the camera's position.
+
+Answer: No",1,0.00522,0.98664,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheright,140,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/34/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the left of the laptop, would also be to the left of the camera when considering the camera's viewpoint. Therefore, the answer is:
+
+No.",1,0.000626,0.989149,0,camera,no,none,ambiguous,car_left/object_basketball_and_laptop,car_left,totheright,160,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_left/object_basketball_and_laptop/totheright/35/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces the left side of the picture, the basketball, being to the left of the laptop and farther from the camera, would indeed be to the right of the laptop when viewed from the camera's perspective.
+
+Answer: No",1,0.033084,0.985785,0,camera,no,camera,clear,car_left/object_basketball_and_laptop,car_left,totheright,170,left,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/00/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being directly farther from the camera than the dog. Since the dog is in the center of the picture and faces to the right, the basketball, being farther from the camera, would be positioned behind the dog when viewed from the camera's position. Therefore, the answer is:
+
+Yes.",1,0.994083,0.971506,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,-180,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/01/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being farther from the camera and slightly toward the left side of the picture. Since the dog is in the center and faces to the right, the basketball, being farther from the camera and to the left, would indeed be behind the dog when viewed from the camera's perspective.
+
+Answer: Yes",1,0.962637,0.958954,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,behind,-170,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/02/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not behind the dog. The basketball is described as being farther from the camera and slightly toward the left side of the picture. Since the woman is standing to the left of the dog and facing the dog, the basketball would appear to her as being to the left of the dog, not behind it. Therefore, the answer is:
+
+No.",1,0.000911,0.975588,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,behind,-160,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/04/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera and about equally toward the left side of the picture. Since the dog is in the center and faces to the right, the basketball, being farther from the camera and to the left, would indeed be behind the dog when viewed from the camera's position.
+
+Answer: Yes",1,0.946538,0.952348,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,-140,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/07/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not behind the dog. The basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the dog. Since the woman is standing to the left of the dog and facing the dog, she would see the basketball to her left, which means it is not behind the dog but rather to the left of the dog. Therefore, the answer is:
+
+No.",1,0.00071,0.977079,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,behind,-110,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/07/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces to the right, the basketball, being to the left and farther away, would indeed be behind the dog when viewed from the camera's position.
+
+Answer: Yes",1,0.924072,0.9525,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,-110,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/11/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is not behind the dog. The basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the dog. Since the dog is facing the right side of the picture, the left side of the picture would be the dog's left side. Therefore, the basketball is in front of the dog, not behind it.
+
+Answer: No",0,0.003172,0.973997,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,behind,-70,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/13/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the left and slightly closer to the camera than the dog itself. Since the dog is facing the right side of the picture, the left side of the picture would be behind the dog when viewed from its perspective. Therefore, the answer is:
+
+No.",0,0.003593,0.985954,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,behind,-50,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/14/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is closer to the camera and positioned about equally toward the left side of the picture. Since the dog is in the center and faces the right side of the picture, the basketball being closer to the camera and to the left suggests that it is not behind the dog but rather in front of it. Therefore, the answer is:
+
+No.",1,0.000626,0.974185,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,behind,-40,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/19/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the dog is in the center and faces the right side of the picture, the basketball, being closer to the camera and to the right of the dog, would indeed be behind the dog when viewed from the camera's position.
+
+Answer: Yes",1,0.924068,0.957548,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,10,right,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/20/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is not behind the dog. The basketball is described as being closer to the camera and slightly toward the right side of the picture, which means it is in front of the dog when considering the dog's perspective. Therefore, the answer is:
+
+No.",1,0.001032,0.970227,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,behind,20,right,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/21/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the dog is in the center and faces the right side of the picture, the basketball, being closer to the camera and to the right of the dog, would indeed be behind the dog when viewed from the camera's position.
+
+Answer: Yes",1,0.914819,0.953047,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,behind,30,right,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/27/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is directly to the right of the dog. Therefore, the answer is No, the basketball is not behind the dog.",1,0.000626,0.996708,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,behind,90,right,dog,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/28/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not behind the dog. The basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the woman is standing to the left of the dog and facing the dog, she would see the basketball to her right, which means it is not behind the dog but rather to the side of the dog. Therefore, the answer is:
+
+No.",0,0.000804,0.966287,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,behind,100,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/28/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces to the right, and the basketball is also described as being to the right of the dog, it follows that the basketball is indeed behind the dog when considering the spatial relations from the camera's perspective.
+
+Answer: Yes",1,0.957877,0.956459,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,behind,100,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/behind/32/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is farther from the camera and about equally toward the right side of the picture. Since the dog is in the center and faces to the right, the basketball, being farther to the right, would be behind the dog when viewed from the woman's perspective. Therefore, the answer is:
+
+Yes.",1,0.992415,0.970217,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,behind,140,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/00/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is directly closer to the camera than the woman. Since the dog is facing the right side of the picture, the basketball being closer to the camera means it is positioned in front of the dog when viewed from its perspective. Therefore, the answer is:
+
+Yes.",0,0.995926,0.977301,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,infrontof,-180,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/02/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the dog is in the center and faces the right side of the picture, the basketball being closer to the camera than the dog would mean it is in front of the dog. Therefore, the answer is:
+
+Yes.",1,0.995925,0.979212,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,infrontof,-160,right,dog,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/09/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the dog. The basketball is directly to the right of the dog, as described in the scene. Therefore, the answer is No.",1,0.000109,0.996983,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,infrontof,-90,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/12/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces to the right, the basketball would be behind the dog when viewed from the camera's position. Therefore, the answer is:
+
+No.",1,0.000488,0.977182,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,infrontof,-60,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/13/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog. Since the dog is facing the right side of the picture, the basketball would be in front of the dog when viewed from its perspective. Therefore, the answer is:
+
+Yes.",1,0.992414,0.975861,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,infrontof,-50,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/15/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is not in front of the dog. The basketball is described as being farther from the camera and slightly toward the right side of the picture. Since the dog is facing to the right, the basketball would be to the right of the dog's position, not in front of it. Therefore, the answer is:
+
+No.",0,0.00071,0.972189,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,infrontof,-30,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/16/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the dog. The basketball is described as being farther from the camera and slightly toward the right side of the picture. Since the dog is facing to the right, the basketball would be behind the dog when viewed from the woman's perspective. Therefore, the answer is No.",1,7.5e-05,0.996841,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,infrontof,-20,right,dog,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/28/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the dog. Since the dog is in the center and faces the right, the basketball, being to the left and closer to the camera, would indeed be in front of the dog when viewed from the camera's perspective.
+
+Answer: Yes",1,0.970652,0.96349,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,infrontof,100,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/28/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's perspective, the basketball is positioned to its left and slightly closer to the camera than the dog itself. Since the dog is facing the right side of the picture, the left side of the picture would be in front of the dog when viewed from its own perspective. Therefore, the basketball is indeed in front of the dog.
+
+Answer: Yes",0,0.952516,0.947296,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,infrontof,100,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/infrontof/34/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the dog. The basketball is described as being closer to the camera and slightly toward the left side of the picture, which means it is positioned behind the dog when considering the dog's orientation. Therefore, the answer is No.",0,9.6e-05,0.997114,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,infrontof,160,right,dog,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/01/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is facing the dog, so she would see the basketball positioned to her right relative to the dog. Therefore, the answer is No.",0,0.000261,0.99604,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,-170,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/03/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is facing the dog, so she would see the basketball positioned to her right relative to the dog. Therefore, the answer is No.",0,0.000261,0.99604,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,-150,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/03/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog because the dog is facing the right side of the picture and the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera. Therefore, the answer is:
+
+No.",0,0.0028,0.979963,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheleft,-150,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/04/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog. The dog is facing the right side of the picture, so anything to the right of the dog would appear to the left when viewed from the dog's perspective. Therefore, the answer is:
+
+No.",0,0.001169,0.972181,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheleft,-140,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/06/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her right, which is also to the right of the dog when considering the dog's perspective. Therefore, the answer is:
+
+No.",0,0.000911,0.968731,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,-120,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/07/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera and slightly toward the right side of the picture. Since the dog is in the center and faces the right, the basketball, being farther from the camera and to the right, would indeed be to the right of the dog when viewed from the camera's position. Therefore, the answer is:
+
+No.",1,0.001701,0.985314,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheleft,-110,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/14/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball to her left relative to the dog. Therefore, the answer is Yes.",1,0.997527,0.994599,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,-40,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/17/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces the right side of the picture, the left side of the picture would be the opposite direction from where the dog is facing. Therefore, the basketball is indeed to the left of the dog.
+
+Answer: Yes",1,0.97401,0.958648,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,totheleft,-10,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/17/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the dog. Since the dog is in the center and faces the right, the left side of the picture relative to the dog would be the same as the left side of the picture relative to the camera. Therefore, the basketball is indeed to the left of the dog.
+
+Answer: Yes",1,0.9648,0.945246,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheleft,-10,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/18/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the dog is in the center, facing the right side of the picture. The basketball is directly toward the left side of the picture. Therefore, the basketball is indeed to the left of the dog.
+
+Answer: Yes",1,0.962628,0.952571,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheleft,0,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/18/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the left of the dog because the dog is facing the right side of the picture, and the basketball is directly toward the left side of the picture. Therefore, the answer is:
+
+Yes.",0,0.9933,0.975557,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,totheleft,0,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/19/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her left relative to the dog. Therefore, the answer is:
+
+Yes.",0,0.991413,0.967105,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,10,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/19/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the dog. Since the dog is in the center and faces the right side of the picture, the left side of the picture would indeed be to the left of the dog when viewed from the camera's perspective. Therefore, the answer is:
+
+Yes.",1,0.995386,0.980355,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,totheleft,10,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/21/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the dog. Since the dog is in the center and faces the right, the left side of the picture relative to the dog would be the same as the left side of the picture relative to the camera. Therefore, the basketball is indeed to the left of the dog.
+
+Answer: Yes",1,0.96881,0.956275,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheleft,30,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/30/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her right relative to the dog. Therefore, the answer is No.",1,0.000158,0.99674,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheleft,120,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/30/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog because the basketball is described as being closer to the camera and slightly toward the right side of the picture. Therefore, the answer is:
+
+No.",1,0.000626,0.968631,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheleft,120,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheleft/31/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is closer to the camera and about equally toward the right side of the picture. Since the dog is in the center and faces the right side of the picture, the basketball being closer to the camera and to the right of the dog means it is also to the right of the dog when considering the dog's orientation. Therefore, the answer is:
+
+No.",1,0.001325,0.98668,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheleft,130,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/01/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. The description states that the basketball is mostly toward the left side of the picture and slightly closer to the camera than the dog, who is in the center and facing the right side of the picture. Therefore, the answer is:
+
+No.",1,0.00071,0.958049,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,-170,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/04/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. The question specifies that the basketball is toward the left side of the picture and about equally closer to the camera than the dog, which means the basketball is positioned to the left of the dog when viewed from the camera's perspective. Therefore, the answer is:
+
+No.",1,0.001169,0.964848,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,-140,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/05/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being closer to the camera and about equally toward the left side of the picture. Since the dog is in the center and faces the right, the left side of the picture from the camera's viewpoint would be the same as the left side of the picture from the dog's viewpoint. Therefore, the basketball, being on the left side of the picture, is not to the right of the dog.
+
+Answer: No",1,0.003376,0.942039,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheright,-130,right,dog,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/10/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. This is because the woman is facing the dog, and the basketball is described as being closer to the camera and slightly toward the right side of the picture relative to the dog. Therefore, the answer is:
+
+Yes.",1,0.9933,0.96827,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,-80,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/10/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's perspective, the basketball is described as being closer to the camera and slightly toward the right side of the picture. Since the dog is facing the right side of the picture, the basketball would indeed be to the right of the dog when viewed from its own viewpoint.
+
+Answer: Yes",1,0.970664,0.959651,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,-80,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/12/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being closer to the camera and slightly toward the right side of the picture relative to the dog. Since the dog is in the center and faces the right, the basketball, being closer to the camera and slightly to the right, would indeed be to the right of the dog when viewed from the camera's perspective.
+
+Answer: Yes",1,0.970659,0.957124,0,camera,yes,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,-60,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/13/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog because the dog is facing the right side of the picture, and the basketball is described as being closer to the camera and about equally toward the right side of the picture. Therefore, the answer is:
+
+Yes.",1,0.993301,0.974832,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,-50,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/17/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball positioned to her right relative to the dog. Therefore, the answer is Yes.",1,0.997817,0.994584,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,-10,right,dog,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/19/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the right of the dog because the dog is facing the right side of the picture and the basketball is also positioned towards the right side of the picture relative to the dog's orientation. Therefore, the answer is:
+
+Yes.",0,0.995386,0.973664,0,reference,yes,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,10,right,dog,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/28/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the dog. This is because the woman is facing the dog, and the basketball is described as being farther from the camera and slightly toward the left side of the picture relative to the dog. Since the woman is facing the dog, the left side of the picture from her perspective would correspond to the right side of the picture from the camera's perspective. Therefore, the basketball is to the right of the dog when viewed from the woman's perspective.
+
+Answer: Yes",0,0.914814,0.952924,0,addressee,yes,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,100,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/28/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being farther from the camera and slightly toward the left side of the picture. Since the dog is in the center and faces the right side of the picture, the basketball, being to the left of the dog when viewed from the camera, would indeed be to the right of the dog if we consider the dog's perspective. Therefore, the answer is:
+
+No.",1,0.00591,0.989827,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,100,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/30/none,ambiguous,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera and slightly toward the left side of the picture. Since the dog is in the center and faces the right side of the picture, the basketball, being to the left of the dog when viewed from the camera, would indeed be to the right of the dog if we consider the dog's orientation. Therefore, the answer is:
+
+Yes.",0,0.984081,0.975067,0,camera,yes,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheright,120,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/30/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the left of the dog because the basketball is described as being farther from the camera and slightly toward the left side of the picture. Since the dog is facing the right side of the picture, anything to the left of the dog would appear to the right when viewed from the dog's perspective.
+
+Answer: No",1,0.004069,0.976859,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,120,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/31/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is farther from the camera and about equally toward the left side of the picture. Since the dog is in the center and faces the right side of the picture, the basketball, being to the left of the dog, would be to the left of the dog from the woman's perspective as well. Therefore, the answer is:
+
+No.",1,0.00043,0.980423,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,130,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/32/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the dog. The woman is standing to the left of the dog and facing the dog, so she would see the basketball to her left relative to the dog. Therefore, the answer is No.",1,0.00014,0.995771,0,addressee,no,addressee,clear,car_right/object_basketball_and_dog,car_right,totheright,140,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/32/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the dog is in the center, facing the right side of the picture. The basketball is described as being toward the left side of the picture and about equally farther from the camera than the dog. Since the dog is in the center and the basketball is to the left of the dog, the basketball is indeed to the left of the dog.
+
+Answer: No",1,0.002801,0.989585,0,camera,no,none,ambiguous,car_right/object_basketball_and_dog,car_right,totheright,140,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/33/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the dog. The description states that the basketball is mostly toward the left side of the picture and slightly farther from the camera than the dog, who is in the center facing the right. Therefore, the answer is:
+
+No.",1,0.000804,0.964778,0,camera,no,camera,clear,car_right/object_basketball_and_dog,car_right,totheright,150,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/34/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the left of the dog because the dog is facing the right side of the picture, and the basketball is described as being mostly toward the left side of the picture. Therefore, the answer is:
+
+No.",1,0.001325,0.97993,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,160,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_dog/totheright/35/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: dog
+
+From the dog's viewpoint, the basketball is to the left of the dog because the dog is facing the right side of the picture, and the basketball is described as being mostly toward the left side of the picture. Therefore, the answer is:
+
+No.",1,0.001169,0.979177,0,reference,no,reference,clear,car_right/object_basketball_and_dog,car_right,totheright,170,right,dog,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/00/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being directly farther from the camera than the laptop. Since the laptop is in the center and faces to the right, and the basketball is farther from the camera, it means the basketball is positioned behind the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.95788,0.963697,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,behind,-180,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/00/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is directly farther from the camera than the laptop itself. Since the laptop is facing to the right, the basketball, being farther from the camera, would be positioned behind the laptop when viewed from its perspective.
+
+Answer: Yes",0,0.952538,0.949564,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,behind,-180,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/05/camera,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop and about equally far from the camera as the laptop is. Since the basketball is to the left of the laptop, it cannot be behind the laptop. Therefore, the answer is:
+
+No.",0,0.000553,0.959468,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,-130,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/08/camera,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces to the right, and the basketball is to the left of the laptop, the basketball cannot be behind the laptop. Therefore, the answer is:
+
+No.",0,0.000626,0.966671,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,-100,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/09/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is directly to the left of the laptop. Since the laptop is in the center and faces the right side of the picture, the left side of the picture is to the left of the laptop. Therefore, the basketball is not behind the laptop but rather to its left.
+
+Answer: No",1,0.00298,0.96832,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,-90,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/13/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being toward the left side of the picture and about equally closer to the camera than the laptop. Since the laptop is in the center and faces the right, the basketball, being to the left and closer to the camera, would indeed be behind the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.914818,0.952752,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,behind,-50,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/16/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not behind the laptop. The basketball is described as being closer to the camera and slightly toward the left side of the picture, which means it is positioned in front of the laptop relative to her perspective. Therefore, the answer is:
+
+No.",1,0.000626,0.960977,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,behind,-20,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/19/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the laptop is in the center and faces the right side of the picture, and the basketball is closer to the camera and slightly to the right, it means the basketball is positioned in front of the laptop relative to the camera's perspective. Therefore, the answer is:
+
+No.",1,0.00038,0.980427,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,10,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/21/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not behind the laptop. The basketball is described as being closer to the camera and slightly toward the right side of the picture, which means it is in front of the laptop when considering the woman's perspective. Therefore, the answer is:
+
+No.",0,0.000626,0.960268,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,behind,30,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/23/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is toward the right side of the picture and about equally closer to the camera than the laptop. Since the laptop is in the center and faces the right, and the basketball is also on the right side but closer to the camera, the basketball is not behind the laptop. Therefore, the answer is:
+
+No.",1,0.000804,0.949668,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,behind,50,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/24/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the laptop. Since the laptop is in the center and faces the right, the basketball, being to the right of the laptop and closer to the camera, cannot be behind the laptop. Therefore, the answer is:
+
+No.",1,0.000911,0.966619,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,behind,60,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/24/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not behind it. The basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the laptop. Since the laptop faces the right side of the picture, the basketball would be in front of the laptop if we consider the laptop's perspective. Therefore, the answer is:
+
+No.",1,0.001325,0.977532,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,behind,60,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/29/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not behind the laptop. The basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop. Since the woman is standing to the left of the laptop and facing it, the basketball would appear to her to be to the right of the laptop, not behind it.
+
+Answer: No",0,0.004069,0.974678,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,behind,110,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/30/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right and slightly farther from the camera than the laptop itself. Since the laptop is facing the right side of the picture, the basketball would be considered behind the laptop when viewed from its perspective.
+
+Answer: Yes",0,0.939872,0.958041,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,behind,120,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/behind/33/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera than the laptop and slightly to the right of the laptop. Since the laptop is in the center of the picture and faces the right, the basketball, being farther from the camera and to the right, would indeed be behind the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.932391,0.954964,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,behind,150,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/01/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is described as being closer to the camera and slightly toward the right side of the picture, which means it is positioned behind the laptop when considering the woman's perspective. Therefore, the answer is:
+
+No.",1,0.000488,0.961504,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-170,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/01/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being closer to the camera and slightly toward the right side of the picture relative to the laptop. Since the laptop is in the center and faces the right side of the picture, and the basketball is described as being closer to the camera and slightly to the right, it means the basketball is positioned in front of the laptop when considering the camera's perspective.
+
+Answer: Yes",1,0.97965,0.967255,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-170,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/05/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being toward the right side of the picture and about equally closer to the camera than the laptop. Since the laptop is in the center and faces the right, and the basketball is also on the right side but closer to the camera, the basketball is indeed in front of the laptop when considering the camera's perspective.
+
+Answer: Yes",1,0.966875,0.961606,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-130,right,laptop,yes,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/12/camera,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces to the right, and the basketball is also described as being to the right of the laptop, it means the basketball is indeed in front of the laptop when considering the camera's perspective.
+
+Answer: Yes.",0,0.970652,0.962906,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-60,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/14/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is farther from the camera than the laptop. Since the basketball is described as being ""farther from the camera and about equally toward the right side of the picture,"" it means the basketball is positioned behind the laptop when considering the camera's perspective. Therefore, the answer is:
+
+No.",1,0.000488,0.966358,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-40,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/17/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not in front of the laptop. The basketball is described as being farther from the camera and slightly toward the right side of the picture. Since the laptop faces the right side of the picture, the basketball would be to the right of the laptop when viewed from the laptop's perspective. Therefore, the answer is:
+
+No.",0,0.000626,0.976568,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,infrontof,-10,right,laptop,no,no,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/18/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is directly farther from the camera than the laptop itself. Since the laptop is facing to the right, the basketball being farther from the camera means it is positioned behind the laptop when viewed from the laptop's perspective. Therefore, the answer is:
+
+No.",1,0.000458,0.976959,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,infrontof,0,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/21/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not in front of the laptop. The basketball is described as being farther from the camera and slightly toward the left side of the picture. Since the laptop faces the right side of the picture, the basketball would be to the left of the laptop when viewed from the laptop's perspective. Therefore, the answer is:
+
+No.",1,0.000626,0.974506,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,infrontof,30,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/22/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera and about equally toward the left side of the picture compared to the laptop. Since the laptop is in the center and faces the right, the basketball, being farther from the camera and to the left, would indeed be behind the laptop when viewed from the camera's position.
+
+Answer: No",1,0.005555,0.983563,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,infrontof,40,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/26/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the woman is standing to the left of the laptop and facing it, the basketball would appear to her to be to the left of the laptop, not in front of it. Therefore, the answer is:
+
+No.",0,0.00038,0.977419,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,infrontof,80,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/26/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces to the right, and the basketball is to the left of the laptop, the basketball is not in front of the laptop but rather to its left. Therefore, the answer is:
+
+No.",1,0.000335,0.978704,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,80,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/26/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the left side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces to the right, the basketball, being to the left of the laptop, would not be in front of the laptop but rather to its left. Therefore, the answer is:
+
+No.",1,0.000458,0.981453,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,infrontof,80,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/27/camera,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is directly to the left of the laptop. Since the laptop is in the center and faces the right, the left side of the picture is to the left of the laptop. Therefore, the basketball is indeed in front of the laptop when considering the camera's perspective.
+
+Answer: Yes",0,0.939847,0.952897,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,infrontof,90,right,laptop,no,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/28/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is not in front of the laptop. The basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Since the woman is standing to the left of the laptop and facing it, the basketball would appear to her to be to her left, not in front of the laptop. Therefore, the answer is No.",0,8.5e-05,0.997351,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,infrontof,100,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/infrontof/30/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is not in front of the laptop. The basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Since the laptop faces the right side of the picture, the left side of the picture would be behind the laptop when viewed from its perspective. Therefore, the basketball is not in front of the laptop; it is behind it. 
+
+Answer: No",1,0.001501,0.979696,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,infrontof,120,right,laptop,yes,yes,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/00/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is directly toward the right side of the picture. Therefore, the answer is No, the basketball is not to the left of the laptop.",1,0.000335,0.997051,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-180,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/03/none,ambiguous,with_intrinsic_front,no,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces the right, the basketball, being to the right of the laptop, would also be to the right of the camera's viewpoint when considering the laptop's orientation.
+
+Answer: No",1,0.009708,0.9841,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheleft,-150,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/07/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop. The woman is standing to the left of the laptop and facing it, so anything described as being ""slightly toward the right side of the picture"" would appear to her as being to the right of the laptop. Therefore, the answer is:
+
+No.",0,0.000553,0.974408,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-110,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/07/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being ""slightly toward the right side of the picture."" Therefore, the answer is:
+
+No.",0,0.00071,0.957793,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-110,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/14/reference,intrinsic,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, which is facing the right side of the picture, the basketball is to the left of the laptop. Therefore, the answer is:
+
+Yes.",1,0.991412,0.968721,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-40,right,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/17/addressee,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is described as being towards the left side of the picture and slightly farther from the camera than the laptop. Therefore, the basketball is indeed to the left of the laptop when viewed from the woman's perspective.
+
+Answer: Yes",1,0.946528,0.949139,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,-10,right,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/18/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the left of the laptop because the basketball is directly toward the left side of the picture when viewed from the laptop's perspective. Therefore, the answer is:
+
+Yes.",0,0.992413,0.970417,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,0,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/19/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Therefore, the basketball is indeed to the left of the laptop when viewed from the woman's perspective.
+
+Answer: Yes",0,0.93985,0.948074,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,10,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/20/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the left of the laptop because the basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop. Therefore, the answer is:
+
+Yes.",0,0.990282,0.976419,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,20,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/24/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is described as being closer to the camera and slightly toward the left side of the picture relative to the laptop. Therefore, the answer is:
+
+Yes.",0,0.991414,0.9725,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,60,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/25/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is described as being closer to the camera and slightly toward the left side of the picture relative to the laptop. Therefore, the answer is:
+
+Yes.",0,0.990283,0.971759,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,70,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/25/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being closer to the camera and slightly toward the left side of the picture relative to the laptop. Since the laptop is in the center and faces the right side of the picture, the basketball, being closer to the camera and slightly to the left, would indeed be to the left of the laptop when viewed from the camera's perspective.
+
+Answer: Yes",1,0.970659,0.954823,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,totheleft,70,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/28/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the laptop is in the center and faces the right side of the picture, the basketball, being closer to the camera and slightly to the right, would indeed be to the left of the laptop when viewed from the camera's position.
+
+Answer: No",1,0.02931,0.988164,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheleft,100,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/29/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly closer to the camera and slightly toward the right side of the picture. Since the laptop is in the center and faces the right side of the picture, the basketball, being closer to the camera and slightly to the right, would indeed be to the left of the laptop when viewed from the camera's position.
+
+Answer: No",1,0.029311,0.987802,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheleft,110,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/30/reference,intrinsic,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being ""slightly toward the right side of the picture."" Therefore, the answer is:
+
+No.",1,0.000626,0.962136,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,totheleft,120,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/33/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop. The woman is standing to the left of the laptop and the basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the laptop. Therefore, the answer is No.",1,0.00014,0.996796,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheleft,150,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheleft/33/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly closer to the camera than the laptop. Since the laptop is in the center and faces the right, the basketball, being to the right of the laptop and closer to the camera, would indeed be to the right of the laptop when viewed from the camera's position.
+
+Answer: No",1,0.008577,0.986857,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheleft,150,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/02/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is described as being towards the left side of the picture and slightly closer to the camera than the laptop. Therefore, the answer is No.",0,8.5e-05,0.997071,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,-160,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/02/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is to the left of the laptop. The basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop, which is in the center and facing the right side of the picture. Therefore, the answer is:
+
+No.",1,0.000488,0.958005,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,totheright,-160,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/03/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the left of the laptop. The basketball is described as being mostly toward the left side of the picture and slightly closer to the camera than the laptop, which means it is positioned to the left when viewed from the laptop's perspective. Therefore, the answer is:
+
+No.",0,0.000553,0.969782,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,totheright,-150,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/04/addressee,relative,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is positioned towards her left when she looks at the laptop. Therefore, the answer is No.",0,8.5e-05,0.996093,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,-140,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/07/reference,intrinsic,with_intrinsic_front,no,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the left of the laptop because the basketball is described as being closer to the camera and slightly toward the left side of the picture relative to the laptop. Therefore, the answer is:
+
+No.",0,0.000488,0.971742,0,reference,no,reference,clear,car_right/object_basketball_and_laptop,car_right,totheright,-110,right,laptop,no,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/10/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being closer to the camera and slightly toward the right side of the picture relative to the laptop. Since the laptop is in the center and faces the right side of the picture, the basketball, being closer to the camera and slightly to the right, would indeed be to the right of the laptop when viewed from the camera's perspective.
+
+Answer: Yes.",1,0.981993,0.958423,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,totheright,-80,right,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/13/none,ambiguous,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being closer to the camera and about equally toward the right side of the picture compared to the laptop. Since the laptop is in the center and faces the right side of the picture, the basketball, being closer to the camera and equally towards the right, would indeed be to the right of the laptop.
+
+Answer: Yes",1,0.966871,0.952016,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,-50,right,laptop,yes,yes,yes
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/19/addressee,relative,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the right of the laptop. The woman is standing to the left of the laptop and facing it, so anything to her right would appear to be to the right of the laptop as well. Since the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop, it is also to the right of the laptop from the woman's perspective.
+
+Answer: Yes",0,0.970653,0.948764,0,addressee,yes,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,10,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/19/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces the right side of the picture, the basketball, being to the right of the laptop and farther from the camera, would indeed be to the right of the laptop when viewed from the camera's position.
+
+Answer: Yes",1,0.970661,0.958845,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,10,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/20/camera,relative,with_intrinsic_front,yes,yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being mostly toward the right side of the picture and slightly farther from the camera than the laptop. Since the laptop is in the center and faces the right side of the picture, and the basketball is described as being to the right of the laptop when considering the camera's perspective, the answer is:
+
+Yes.",1,0.996825,0.980921,0,camera,yes,camera,clear,car_right/object_basketball_and_laptop,car_right,totheright,20,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/26/none,ambiguous,with_intrinsic_front,yes,no|yes,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera and slightly toward the right side of the picture. Since the laptop is in the center and faces the right side of the picture, the basketball, being farther from the camera and slightly to the right, would indeed be to the right of the laptop.
+
+Answer: Yes",1,0.962635,0.95615,0,camera,yes,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,80,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/26/reference,intrinsic,with_intrinsic_front,yes,no,dev,viewpoint_first,595,text_camera,"Viewpoint: laptop
+
+From the laptop's viewpoint, the basketball is to the right of the laptop because the basketball is described as being ""slightly toward the right side of the picture"" relative to the laptop. Therefore, the answer is:
+
+Yes.",0,0.991415,0.971177,0,reference,yes,reference,clear,car_right/object_basketball_and_laptop,car_right,totheright,80,right,laptop,yes,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/29/camera,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's viewpoint, the basketball is described as being farther from the camera and slightly toward the left side of the picture relative to the laptop. Since the laptop is in the center and faces the right side of the picture, the basketball, being to the left of the laptop when viewed from the camera, would indeed be to the left of the laptop. Therefore, the answer is:
+
+No.",1,0.000553,0.985939,0,camera,no,camera,clear,car_right/object_basketball_and_laptop,car_right,totheright,110,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/30/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is described as being farther from the camera and slightly toward the left side of the picture. Since the laptop is in the center and faces the right side of the picture, the basketball, being to the left of the laptop when viewed from the camera, would indeed be to the right of the laptop if we consider the laptop's orientation. Therefore, the answer is:
+
+No.",1,0.009707,0.990647,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,120,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/31/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is described as being farther from the camera and about equally toward the left side of the picture. Therefore, the answer is:
+
+No.",1,0.000431,0.976716,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,130,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/32/addressee,relative,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: woman
+
+From the woman's viewpoint, the basketball is to the left of the laptop. The woman is standing to the left of the laptop and the basketball is positioned towards her left when she looks at the laptop. Therefore, the answer is No.",1,9.6e-05,0.9962,0,addressee,no,addressee,clear,car_right/object_basketball_and_laptop,car_right,totheright,140,right,laptop,no,no,no
+Qwen/Qwen2.5-VL-7B-Instruct,car_right/object_basketball_and_laptop/totheright/32/none,ambiguous,with_intrinsic_front,no,no,dev,viewpoint_first,595,text_camera,"Viewpoint: camera
+
+From the camera's perspective, the basketball is to the left of the laptop. The question asks if the basketball is to the right of the laptop, which contradicts the given information that the basketball is toward the left side of the picture and about equally farther from the camera than the laptop. Therefore, the answer is:
+
+No.",1,0.000804,0.972792,0,camera,no,none,ambiguous,car_right/object_basketball_and_laptop,car_right,totheright,140,right,laptop,no,no,no
