@@ -2,7 +2,7 @@
 
 ## Setup
 
-Copy `.env.example` to `.env` and fill in your local cluster values (`SLURM_ACCOUNT`, `SCRATCH_DIR`, and optionally `HF_TOKEN`). `.env` is ignored by git.
+Copy `.env.example` to `.env` and fill in `SLURM_ACCOUNT` (and optionally `HF_TOKEN`). `.env` is ignored by git. All paths default to `$HOME` (`$HOME/venvs/leftofwhom-m4`, `$HOME/hf_cache`, `$HOME/leftofwhom_m4`).
 
 On Great Lakes:
 

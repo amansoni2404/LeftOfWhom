@@ -1,12 +1,13 @@
 #!/bin/bash
 #SBATCH --job-name=m4-sweep-dev
-#SBATCH --gres=gpu:1
+#SBATCH --partition=spgpu
+#SBATCH --gpus=1
 #SBATCH --cpus-per-task=4
-#SBATCH --mem=48G
+#SBATCH --mem=32G
 #SBATCH --time=04:00:00
 #SBATCH --output=logs/%x-%j.out
-set -euo pipefail
-cd "${SLURM_SUBMIT_DIR}"
+set -eo pipefail
+cd "${SLURM_SUBMIT_DIR:-$(pwd)}"
 source scripts/m4/slurm/env.sh
 export HF_HUB_OFFLINE=1
 

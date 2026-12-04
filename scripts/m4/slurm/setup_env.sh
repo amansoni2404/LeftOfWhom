@@ -1,12 +1,7 @@
 #!/bin/bash
-set -euo pipefail
+set -eo pipefail
 cd "$(dirname "$0")/../../.."
 source scripts/m4/slurm/env.sh
-
-if [ -z "$SCRATCH_DIR" ]; then
-  echo "Set SCRATCH_DIR in .env first." >&2
-  exit 1
-fi
 
 mkdir -p "$HF_HOME" "$M4_DATA" "$(dirname "$VENV")" logs
 

@@ -1,10 +1,10 @@
 #!/bin/bash
-set -euo pipefail
+set -eo pipefail
 cd "$(dirname "$0")/../../.."
 source scripts/m4/slurm/env.sh
 
-if [ -z "$SLURM_ACCOUNT" ] || [ -z "$SCRATCH_DIR" ]; then
-  echo "Set SLURM_ACCOUNT and SCRATCH_DIR in .env first." >&2
+if [ -z "$SLURM_ACCOUNT" ]; then
+  echo "Set SLURM_ACCOUNT in .env first." >&2
   exit 1
 fi
 
