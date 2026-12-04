@@ -259,9 +259,11 @@ def summarize_forest_rows(rows: Sequence[dict]) -> dict[str, float | int]:
     no_trans = [r for r in clear if r["needs_transform"] == "no_transform"]
     with_front = [r for r in rows if r["object_type"] == "with_intrinsic_front"]
     no_front = [r for r in rows if r["object_type"] == "without_intrinsic_front"]
+    echo = round(sum(r["prediction"] == r["relation"] for r in rows) / len(rows), 4) if rows else float("nan")
     return {
         "n_items": len(rows),
         "accuracy": _mean_correct(rows),
+        "echo_rate": echo,
         "acc_clear": _mean_correct(clear),
         "acc_ambiguous": _mean_correct(ambig),
         "acc_relative": _mean_correct(rel),

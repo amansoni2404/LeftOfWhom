@@ -178,6 +178,7 @@ def test_evaluate_forest_and_side_effects(tmp_path):
     )
     assert [r["alpha"] for r in rows] == [1.5, -1.5, 0.0]
     assert summary["n_items"] == 3
+    assert "echo_rate" in summary
     csv_path = write_results(rows, tmp_path / "m4_forest.csv")
     assert len(read_results(csv_path)) == 3
 

@@ -30,18 +30,22 @@ def git_commit() -> str:
         return "unknown"
 
 
+def _split_tokens(spec: str) -> list[str]:
+    return [x.strip() for x in spec.replace(":", ",").split(",") if x.strip()]
+
+
 def _parse_layers(spec: str | list[int], n_layers: int) -> list[int]:
     if isinstance(spec, list):
         return [int(x) for x in spec]
     if spec == "all":
         return list(range(n_layers))
-    return [int(x.strip()) for x in spec.split(",") if x.strip()]
+    return [int(x) for x in _split_tokens(spec)]
 
 
 def _parse_alphas(spec: str | list[float]) -> list[float]:
     if isinstance(spec, list):
         return [float(x) for x in spec]
-    return [float(x.strip()) for x in spec.split(",") if x.strip()]
+    return [float(x) for x in _split_tokens(spec)]
 
 
 def _write_summary_csv(rows: list[dict], path: Path) -> Path:

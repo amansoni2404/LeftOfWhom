@@ -23,3 +23,11 @@ Or on Slurm:
 ```bash
 bash scripts/m4/slurm/submit_steps1_3.sh
 ```
+
+Use colon-separated lists when overriding `--layers` or `--alphas` through `sbatch --export`, for example `LAYERS="18:20"` and `ALPHAS="3.0:4.0:5.0:6.0:8.0"`.
+
+## Step 4
+
+```bash
+LAYER=20 ALPHA=3.0 sbatch --account="$SLURM_ACCOUNT" --export=ALL scripts/m4/slurm/run_test.sbatch
+```
