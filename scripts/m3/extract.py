@@ -1,7 +1,10 @@
 """M3: extract hidden states (every layer, two positions) and the model's own answers.
 
-    python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct --subset 64     # smoke test
-    python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct                 # full synthetic set
+    python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct --subset 64             # smoke test
+    python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct                         # synthetic set
+    python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct --dataset forest_test   # FoREST test split
+
+Datasets: synthetic | forest_train | forest_test (FoREST dev is reserved for M4's steering tuning).
 
 Writes under $M3_DATA/hidden/<model>/<dataset>[_n<subset>]/ (personal scratch):
   answer.npy, context_end.npy  float16 [n_items, n_layers + 1, hidden]; row i <-> rows.csv row i.
@@ -9,6 +12,9 @@ Writes under $M3_DATA/hidden/<model>/<dataset>[_n<subset>]/ (personal scratch):
   rows.csv                     item labels + the model's answer
   meta.json                    written last: its presence marks a complete run
 and results/m3_<dataset>[_n<subset>]_<model>.csv (+ .meta.json) in the shared results format.
+
+For forest_test, the model's answers are also compared item by item with M1's `standard` run
+(results/m1_forest_standard_test_<model>.csv): same prompt and scoring, so they should agree.
 """
 
 from __future__ import annotations
@@ -26,10 +32,11 @@ import numpy as np
 from tqdm import tqdm
 
 from leftofwhom.common.config import REPO_ROOT, load_config
-from leftofwhom.common.results import results_path, write_results
+from leftofwhom.common.results import read_results, results_path, write_results
 from leftofwhom.common.seed import set_seed
 from leftofwhom.m1_prompting import prompts as P
 from leftofwhom.m1_prompting.models import TextLLM
+from leftofwhom.m3_probing import datasets as D
 from leftofwhom.m3_probing import extract as X
 from leftofwhom.m3_probing import synthetic as S
 
@@ -43,32 +50,51 @@ def git_commit() -> str:
         return "unknown"
 
 
-def load_items(dataset: str, cfg: dict, seed: int) -> list[S.SynItem]:
-    if dataset == "synthetic":
-        return S.generate(seed, cfg["synthetic"]["phrasings_per_scene"])
-    raise SystemExit(f"unknown dataset {dataset!r}; only 'synthetic' so far")
-
-
 def summarize(rows: list[dict]) -> None:
+    # Synthetic rows are grouped by the cue in the context; FoREST rows by FoREST's intended frame.
+    key = "cue_frame" if "cue_frame" in rows[0] else "frame"
+
     def acc(rs):
         return f"{sum(r['correct'] for r in rs) / len(rs):.3f} (n={len(rs)})" if rs else "n/a"
 
-    print("\naccuracy by cue_frame x object_type:")
-    for key in sorted({(r["cue_frame"], r["object_type"]) for r in rows}):
-        print(f"  {key}: {acc([r for r in rows if (r['cue_frame'], r['object_type']) == key])}")
+    print(f"\naccuracy by {key} x object_type:")
+    for k in sorted({(r[key], r["object_type"]) for r in rows}):
+        print(f"  {k}: {acc([r for r in rows if (r[key], r['object_type']) == k])}")
     reveal = [r for r in rows if r["distinguishable"]]
-    print("implied frame on items whose answer reveals the frame (cue_frame x question perspective):")
-    for cue in ("relative", "intrinsic", "none"):
+    print(f"implied frame on items whose answer reveals the frame ({key} x question perspective):")
+    for g in sorted({r[key] for r in reveal}):
         for persp in ("camera", "relatum"):
-            c = Counter(r["implied_frame"] for r in reveal if r["cue_frame"] == cue and r["perspective"] == persp)
-            print(f"  {cue:9s} {persp:7s} {dict(c)}")
+            c = Counter(r["implied_frame"] for r in reveal if r[key] == g and r["perspective"] == persp)
+            if c:
+                print(f"  {g:9s} {persp:7s} {dict(c)}")
+
+
+def compare_with_m1(rows: list[dict], short: str) -> dict | None:
+    """Item-level agreement with M1's standard-prompt predictions on the same items."""
+    path = results_path("m1", "forest_standard_test", short)
+    if not path.exists():
+        print(f"\nno M1 file to compare with ({path.name})")
+        return None
+    m1 = {r["item_id"]: r for r in read_results(path)}
+    common = [r for r in rows if r["item_id"] in m1]
+    if not common:
+        return None
+    out = dict(
+        m1_file=path.name, n_common=len(common),
+        agreement=round(sum(r["prediction"] == m1[r["item_id"]]["prediction"] for r in common) / len(common), 4),
+        m3_accuracy=round(sum(r["correct"] for r in common) / len(common), 4),
+        m1_accuracy=round(sum(int(m1[r["item_id"]]["correct"]) for r in common) / len(common), 4),
+    )
+    print(f"\nagreement with M1 on {out['n_common']} items: {out['agreement']:.4f} "
+          f"(accuracy M3 {out['m3_accuracy']:.4f} vs M1 {out['m1_accuracy']:.4f})")
+    return out
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", required=True, help="HF model id from configs/m3_probing.yaml")
     ap.add_argument("--revision", default=None, help="override the revision pinned in the config")
-    ap.add_argument("--dataset", default="synthetic")
+    ap.add_argument("--dataset", default="synthetic", choices=D.DATASETS)
     ap.add_argument("--subset", type=int, default=None, help="random subset size for smoke tests")
     ap.add_argument("--batch-size", type=int, default=None)
     ap.add_argument("--overwrite", action="store_true")
@@ -85,7 +111,7 @@ def main() -> None:
     if not os.environ.get("M3_DATA"):
         raise SystemExit("M3_DATA is not set (source scripts/m3/slurm/env.sh)")
 
-    items = load_items(args.dataset, cfg, seed)
+    items = D.load_items(args.dataset, seed, cfg["synthetic"]["phrasings_per_scene"])
     if args.subset:
         keep = sorted(random.Random(seed).sample(range(len(items)), args.subset))
         items = [items[i] for i in keep]
@@ -101,7 +127,7 @@ def main() -> None:
     llm = TextLLM(args.model, revision=revision, dtype=cfg.get("dtype", "float16"))
     llm.load()
     t0 = time.time()
-    encs = [X.encode(llm, it.context, it.question, it.relatum) for it in items]
+    encs = [X.encode(llm, it.context, it.question, D.relatum(it)) for it in items]
     order = sorted(range(len(items)), key=lambda i: len(encs[i].ids))  # less padding per batch
     print(f"tokenized in {time.time() - t0:.0f} s; prompt length {len(encs[order[0]].ids)}-{len(encs[order[-1]].ids)} tokens")
 
@@ -124,19 +150,18 @@ def main() -> None:
         a.flush()
     seconds = time.time() - t0
 
+    split = {"forest_train": "train", "forest_test": "test"}.get(args.dataset)
     rows = []
     for i, (it, sc) in enumerate(zip(items, scores)):
         pred = P.OPTIONS[max(range(len(sc)), key=sc.__getitem__)]
         rows.append(dict(
             model=args.model, item_id=it.item_id, frame=it.frame, object_type=it.object_type,
             prediction=pred, gold="|".join(it.gold_answers),
+            **({"split": split} if split else {}),
             prompt_variant=X.PROMPT_VARIANT, seed=seed,
             correct=int(pred in it.gold_answers), implied_frame=it.implied_frame(pred),
-            distinguishable=int(it.distinguishable), dataset=args.dataset, row=i,
-            scene_id=it.scene_id, cue_frame=it.cue_frame, cue_phrasing=it.cue_phrasing,
-            relatum=it.relatum, locatum=it.locatum, relation=it.relation, obj2_dir=it.obj2_dir,
-            perspective=it.perspective, answer_if_relative=it.answer_if_relative,
-            answer_if_intrinsic=it.answer_if_intrinsic or "",
+            distinguishable=int(D.distinguishable(it)), dataset=args.dataset, row=i,
+            **D.item_columns(it),
             option_logprobs=json.dumps(dict(zip(P.OPTIONS, (round(s, 4) for s in sc)))),
             context=it.context, question=it.question,
         ))
@@ -145,22 +170,30 @@ def main() -> None:
 
     n_layers_p1, hidden = arrays["answer"].shape[1:]
     meta = dict(
-        llm.metadata(), dataset=args.dataset, generator_version=S.GENERATOR_VERSION,
-        phrasings_per_scene=cfg["synthetic"]["phrasings_per_scene"], n_items=len(items),
-        subset=args.subset, seed=seed, prompt_variant=X.PROMPT_VARIANT, prompt_version=P.PROMPT_VERSION,
+        llm.metadata(), dataset=args.dataset, n_items=len(items), subset=args.subset, seed=seed,
+        prompt_variant=X.PROMPT_VARIANT, prompt_version=P.PROMPT_VERSION,
         positions=list(X.POSITIONS), n_layers_plus_embeddings=int(n_layers_p1), hidden_size=int(hidden),
         stored_dtype="float16", batch_size=bs, n_option_scoring_fallback=n_fallback,
         hidden_dir=str(out_dir), repo_commit=git_commit(), seconds=round(seconds, 1),
         accuracy=round(sum(r["correct"] for r in rows) / len(rows), 4),
     )
-    for p in (res.with_suffix(".meta.json"), out_dir / "meta.json"):  # scratch meta last = complete
-        p.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    if args.dataset == "synthetic":
+        meta.update(generator_version=S.GENERATOR_VERSION,
+                    phrasings_per_scene=cfg["synthetic"]["phrasings_per_scene"])
+    else:
+        from leftofwhom.m1_prompting.forest import FOREST_COMMIT
+        meta.update(forest_commit=FOREST_COMMIT)
 
     size_gb = sum((out_dir / f"{n}.npy").stat().st_size for n in X.POSITIONS) / 1e9
     print(f"\nwrote {len(rows)} rows to {res}")
     print(f"hidden states: {size_gb:.2f} GB in {out_dir}; {n_layers_p1} layers x {hidden} dims; "
           f"{seconds:.0f} s; option-scoring fallbacks: {n_fallback}")
     summarize(rows)
+    if args.dataset == "forest_test":
+        meta["m1_comparison"] = compare_with_m1(rows, short)
+
+    for p in (res.with_suffix(".meta.json"), out_dir / "meta.json"):  # scratch meta last = complete
+        p.write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

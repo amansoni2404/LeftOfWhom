@@ -102,3 +102,19 @@ Re-running a finished run refuses to overwrite; add `--overwrite` to redo it. Ou
 The log ends with accuracy by cue and the frame the model's answers imply; check that the
 `option-scoring fallbacks` count is 0 (otherwise some answer options are multi-token and were
 scored with M1's slower path, which is still correct).
+
+## 4. FoREST extraction (GPU)
+
+Same extraction on FoREST, loaded with M1's loader and the committed scenario splits. Only train and
+test: **dev is never touched** (M4 tunes steering on it). Probes train on `forest_train` and are
+evaluated on `forest_test`.
+
+```bash
+bash scripts/m3/slurm/submit_extract.sh --dataset forest_test    # 3 jobs, 5,182 items each
+bash scripts/m3/slurm/submit_extract.sh --dataset forest_train   # 3 jobs, 15,204 items each
+```
+
+Disk (both positions): Qwen ~2.2 GB (test) + ~6.3 GB (train); Llama and Mistral ~2.8 + ~8.2 GB each,
+about 30 GB in total. The `forest_test` logs end with the item-level **agreement with M1's
+`standard` predictions** (same prompt and scoring): it should be close to 1 for Qwen (same weights);
+Llama/Mistral may differ slightly if their pinned commits differ from M1's.
