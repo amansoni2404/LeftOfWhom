@@ -11,20 +11,25 @@
   "seed": 595,
   "directions": "/home/kohlishr/leftofwhom_m4/directions/Qwen2.5-7B-Instruct/forest_train.npz",
   "layers": [
-    18
+    18,
+    20
   ],
   "alphas": [
-    3.0
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    8.0
   ],
   "steering_mode": "uniform",
   "position_mode": "answer",
   "normalize": false,
   "baseline_accuracy": 0.6387,
   "baseline_side_effect": 0.9425,
-  "best_layer": 18,
-  "best_alpha": 3.0,
-  "best_accuracy": 0.6816,
+  "best_layer": 20,
+  "best_alpha": 5.0,
+  "best_accuracy": 0.7109,
   "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
-  "repo_commit": "9c4f978472a6492b83a0fdece224de590f3e17a9",
-  "seconds": 35.4
+  "repo_commit": "6453254848834070e03b8154ca6349a258f552f3",
+  "seconds": 194.1
 }

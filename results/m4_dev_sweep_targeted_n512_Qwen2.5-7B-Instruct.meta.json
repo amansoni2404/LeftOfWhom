@@ -11,7 +11,9 @@
   "seed": 595,
   "directions": "/home/kohlishr/leftofwhom_m4/directions/Qwen2.5-7B-Instruct/forest_train.npz",
   "layers": [
-    18
+    18,
+    20,
+    22
   ],
   "alphas": [
     -3.0,
@@ -33,6 +35,6 @@
   "best_alpha": -3.0,
   "best_accuracy": 0.6465,
   "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
-  "repo_commit": "9c4f978472a6492b83a0fdece224de590f3e17a9",
-  "seconds": 158.0
+  "repo_commit": "6453254848834070e03b8154ca6349a258f552f3",
+  "seconds": 437.7
 }
