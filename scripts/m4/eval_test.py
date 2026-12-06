@@ -16,6 +16,7 @@ from leftofwhom.m1_prompting.forest import FOREST_COMMIT, download, load_forest
 from leftofwhom.m1_prompting.models import TextLLM
 from leftofwhom.m4_steering.directions import direction_vector, load_directions
 from leftofwhom.m4_steering.env import data_root, load_env
+from leftofwhom.m4_steering.m3_cross import model_defaults
 from leftofwhom.m4_steering.side_effects import load_side_effects
 from leftofwhom.m4_steering.steer import evaluate_forest, evaluate_side_effects
 
@@ -85,7 +86,8 @@ def main() -> None:
     set_seed(seed)
 
     model_id = args.model or cfg["model"]
-    revision = args.revision if args.revision is not None else cfg.get("revision")
+    default_rev, _ = model_defaults(cfg, model_id)
+    revision = args.revision if args.revision is not None else default_rev
     short = model_id.split("/")[-1]
     sw_cfg = cfg["sweep"]
     dir_cfg = cfg["directions"]

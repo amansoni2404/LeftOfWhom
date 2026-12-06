@@ -14,6 +14,7 @@ from leftofwhom.m1_prompting.forest import FOREST_COMMIT, download, load_forest
 from leftofwhom.m1_prompting.models import TextLLM
 from leftofwhom.m4_steering.directions import extract_diff_means, save_directions
 from leftofwhom.m4_steering.env import data_root, load_env
+from leftofwhom.m4_steering.m3_cross import model_defaults
 
 CONFIG = REPO_ROOT / "configs" / "m4_steering.yaml"
 
@@ -43,7 +44,8 @@ def main() -> None:
     set_seed(seed)
 
     model_id = args.model or cfg["model"]
-    revision = args.revision if args.revision is not None else cfg.get("revision")
+    default_rev, _ = model_defaults(cfg, model_id)
+    revision = args.revision if args.revision is not None else default_rev
     bs = args.batch_size or cfg["batch_size"]["extract"]
     short = model_id.split("/")[-1]
 

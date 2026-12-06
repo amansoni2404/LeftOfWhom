@@ -16,6 +16,12 @@ from leftofwhom.m4_steering.directions import (
     save_directions,
 )
 from leftofwhom.m4_steering.env import load_env
+from leftofwhom.m4_steering.m3_cross import (
+    cosine_curve,
+    load_m3_direction,
+    matched_direction,
+    model_defaults,
+)
 from leftofwhom.m4_steering.side_effects import (
     SideEffectItem,
     load_side_effects,
@@ -194,3 +200,27 @@ def test_evaluate_forest_and_side_effects(tmp_path):
     assert se_summary["n_side_effect"] == 2
     se_csv = write_results(se_rows, tmp_path / "m4_se.csv")
     assert len(read_results(se_csv)) == 2
+
+
+def test_m3_cross_helpers(tmp_path):
+    a = np.array([[1.0, 0.0], [0.0, 2.0]], dtype=np.float32)
+    b = np.array([[2.0, 0.0], [2.0, 0.0]], dtype=np.float32)
+    cos = cosine_curve(a, b)
+    assert np.allclose(cos, [1.0, 0.0], atol=1e-6)
+
+    scaled = matched_direction(np.array([3.0, 4.0], dtype=np.float32), target_norm=10.0)
+    assert np.allclose(scaled, [6.0, 8.0], atol=1e-5)
+
+    cfg = {
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": "rev_q",
+        "models": {"meta-llama/Llama-3.1-8B-Instruct": {"revision": "rev_l", "layers": [12, 14]}},
+        "sweep": {"layers": [8, 12]},
+    }
+    rev, layers = model_defaults(cfg, "meta-llama/Llama-3.1-8B-Instruct")
+    assert rev == "rev_l" and layers == [12, 14]
+
+    npz = tmp_path / "Dummy_forest_intended_answer.npz"
+    np.savez(npz, W=a, diff_means=b, m3_layer=np.array([1, 2]))
+    loaded = load_m3_direction("Dummy", "forest", "intended", m3_dir=tmp_path)
+    assert np.allclose(loaded["W"], a)
