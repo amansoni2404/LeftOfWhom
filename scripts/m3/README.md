@@ -146,3 +146,17 @@ Outputs: `results/m3_summary_probe_<dataset>_<model>.csv` (per target/scheme/pos
 layer), and in `$M3_DATA/probes/<model>/`: every fold (`<dataset>_folds.csv`) and the probe
 directions for every layer (`<dataset>_directions_<target>_<position>.npz`: `W`, `b` in raw
 hidden-state space, `diff_means`), for the comparison with M4.
+
+## 6. Handing the directions to M4
+
+`probe.py` leaves the directions in personal scratch. `export_directions.py` copies the three M4 needs
+per model (FoREST `intended` and `implied_all` at the answer token; synthetic `intended`) into
+`results/m3_directions/` (~1 MB each, `index.json` documents the layout):
+
+```bash
+source scripts/m3/slurm/env.sh && python scripts/m3/export_directions.py
+git add -f results/m3_directions        # *.npz is gitignored; these files are small and meant to be shared
+```
+
+Layer numbering matches M4's `forest_train.npz`: row `i` is the output of decoder block `i` (the index
+their steering hook uses); M3's probing files count the embeddings as layer 0, so `m3_layer = i + 1`.
