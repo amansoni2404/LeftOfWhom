@@ -20,6 +20,9 @@ Controls (selectivity = real accuracy - control accuracy):
                 probe can score only by memorising type -> label from the representation.
 - shuffled:     the real labels permuted across items; nothing consistent to learn (chance floor).
 
+Schemes (synthetic): scene_cv (5 folds grouped by scene) and leave-one-value-out generalisation
+tests, see HELDOUT_SCHEMES: unseen cue phrasing, unseen question perspective, unseen orientation.
+
 Symbolic baseline: logistic regression on one-hot (model's answer, relation, orientation, question
 perspective), no hidden states. The implied frame is a deterministic but non-linear function of
 these, so a hidden-state probe at the answer position must beat this baseline to show more than
@@ -151,6 +154,7 @@ class Task:
     groups_train: np.ndarray
     types_train: np.ndarray
     types_test: np.ndarray
+    held_out: str = ""     # value held out in this fold (heldout_* schemes), e.g. "relatum"
 
     def control_labels(self, kind: str, seed: int) -> tuple[np.ndarray, np.ndarray]:
         """Control labels for train and test, drawn jointly so a type keeps one label across both."""
@@ -166,11 +170,26 @@ def _prep(rows: list[dict], target: str):
             surface_types(rows)[idx])
 
 
+# Leave-one-value-out schemes on the synthetic set: (scheme, row column, targets it applies to).
+# - heldout_phrasing:    unseen cue wording (the intended frame is the only target that has a cue).
+# - heldout_perspective: train on camera-perspective questions, test on relatum-perspective ones and
+#   vice versa. Echoing the context's word is the relative answer for camera questions but the
+#   intrinsic answer for relatum questions, so a probe that learned "echo vs not" scores BELOW 0.5 on
+#   the held-out perspective, while one that learned the frame stays high.
+# - heldout_orientation: the answer word -> frame mapping changes with the relatum's orientation, so
+#   a probe that only reads the answer word does not transfer to an unseen orientation.
+HELDOUT_SCHEMES = (
+    ("heldout_phrasing", "cue_phrasing", ("intended",)),
+    ("heldout_perspective", "perspective", TARGETS),
+    ("heldout_orientation", "obj2_dir", TARGETS),
+)
+
+
 def build_tasks(sources: dict[str, list[dict]], dataset: str, seed: int, k: int = 5) -> list[Task]:
     """All probe fits for one model.
 
-    dataset == "synthetic": 5-fold CV grouped by scene for every target, plus leave-one-cue-phrasing-out
-        for the intended frame.
+    dataset == "synthetic": 5-fold CV grouped by scene for every target, plus the leave-one-value-out
+        schemes in HELDOUT_SCHEMES.
     dataset == "forest": train on forest_train, test on forest_test; plus synthetic -> forest_test
         transfer when the synthetic extraction is available.
     """
@@ -183,12 +202,14 @@ def build_tasks(sources: dict[str, list[dict]], dataset: str, seed: int, k: int 
             for f, (tr, te) in enumerate(group_kfold(g, k, seed)):
                 tasks.append(Task(target, "scene_cv", f, "synthetic", "synthetic",
                                   idx[tr], idx[te], y[tr], y[te], g[tr], t[tr], t[te]))
-            if target == "intended":
-                phr = np.array([int(rows[i]["cue_phrasing"]) for i in idx])
-                for kk in sorted(set(phr.tolist())):
-                    tr, te = phr != kk, phr == kk
-                    tasks.append(Task(target, "heldout_phrasing", kk, "synthetic", "synthetic",
-                                      idx[tr], idx[te], y[tr], y[te], g[tr], t[tr], t[te]))
+            for scheme, col, targets in HELDOUT_SCHEMES:
+                if target not in targets:
+                    continue
+                vals = np.array([str(rows[i][col]) for i in idx])
+                for f, v in enumerate(sorted(set(vals.tolist()))):
+                    tr, te = vals != v, vals == v
+                    tasks.append(Task(target, scheme, f, "synthetic", "synthetic",
+                                      idx[tr], idx[te], y[tr], y[te], g[tr], t[tr], t[te], held_out=v))
             tasks.append(Task(target, "full", 0, "synthetic", None, idx, empty, y, y[:0], g, t, t[:0]))
         elif dataset == "forest":
             a = _prep(sources["forest_train"], target)

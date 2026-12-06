@@ -10,7 +10,8 @@ plus synthetic for the synthetic -> FoREST transfer). Writes:
       real accuracy over folds, control accuracies, selectivity, symbolic baseline (+ .meta.json)
   results/m3_probe_items_<dataset>_<model>.csv    held-out probe predictions per item at the best layer
       of each (target, scheme, position), shared results format
-  $M3_DATA/probes/<model>/<dataset>_folds.csv     every fold and control seed
+  $M3_DATA/probes/<model>/<dataset>_folds.csv     every fold and control seed; `held_out` names the
+      value a heldout_* fold tested on (summary rows average over those folds)
   $M3_DATA/probes/<model>/<dataset>_directions_<target>_<position>.npz
       W [layers, hidden], b [layers]: probe fitted on all training items, in raw hidden-state space;
       diff_means [layers, hidden]: mean(intrinsic) - mean(relative). For the comparison with M4.
@@ -80,7 +81,8 @@ def run_unit(position: str, layer: int, tasks: list[PR.Task], Cs: dict, paths, c
         scores, p = PR.evaluate(t, Xtr, X[t.src_test][t.test], C, control_seeds)
         probs[ti] = p.astype(np.float32)
         for control, seed, acc in scores:
-            results.append(dict(target=t.target, scheme=t.scheme, fold=t.fold, src_train=t.src_train,
+            results.append(dict(target=t.target, scheme=t.scheme, fold=t.fold, held_out=t.held_out,
+                                src_train=t.src_train,
                                 src_test=t.src_test, position=position, layer=layer, control=control,
                                 seed=seed, C=C, n_train=len(t.y_train), n_test=len(t.y_test),
                                 test_share_intrinsic=round(float(np.mean(t.y_test)), 4),
@@ -193,7 +195,8 @@ def main() -> None:
                 item_rows.append(dict(
                     model=args.model, item_id=r["item_id"], frame=r["frame"], object_type=r["object_type"],
                     prediction=PR.FRAMES[int(pi >= 0.5)], gold=PR.FRAMES[int(y)],
-                    target=t.target, scheme=t.scheme, fold=t.fold, position=b.position, layer=int(b.layer),
+                    target=t.target, scheme=t.scheme, fold=t.fold, held_out=t.held_out,
+                    position=b.position, layer=int(b.layer),
                     p_intrinsic=round(float(pi), 4), source=t.src_test,
                     model_answer=r["prediction"], implied_frame=r["implied_frame"]))
     items_path = write_results(item_rows, results_path("m3", f"probe_items_{args.dataset}", short))

@@ -72,8 +72,33 @@ def test_tasks(rows):
             assert not set(np.array([rows[i]["scene_id"] for i in t.train])) & \
                 set(np.array([rows[i]["scene_id"] for i in t.test]))
         if t.scheme == "heldout_phrasing":
-            assert {rows[i]["cue_phrasing"] for i in t.test} == {str(t.fold)}
+            assert {rows[i]["cue_phrasing"] for i in t.test} == {str(t.fold)} == {t.held_out}
             assert str(t.fold) not in {rows[i]["cue_phrasing"] for i in t.train}
+        for scheme, col in (("heldout_perspective", "perspective"), ("heldout_orientation", "obj2_dir")):
+            if t.scheme == scheme:
+                assert {rows[i][col] for i in t.test} == {t.held_out}
+                assert t.held_out not in {rows[i][col] for i in t.train}
+    count = lambda target, scheme: sum(t.target == target and t.scheme == scheme for t in tasks)  # noqa: E731
+    for target in PR.TARGETS:
+        assert count(target, "heldout_perspective") == 2 and count(target, "heldout_orientation") == 4
+    assert count("intended", "heldout_phrasing") == 4 and count("implied_all", "heldout_phrasing") == 0
+
+
+def test_heldout_perspective_separates_echo_from_frame(rows):
+    """A probe that reads 'did the model repeat the context's word' flips below chance on the unseen
+    perspective; a probe that reads the implied frame itself transfers."""
+    rng = np.random.default_rng(1)
+    implied = PR.labels(rows, "implied_all")
+    echo = np.array([r["prediction"] == r["relation"] for r in rows])
+    X_echo = rng.normal(size=(len(rows), 8)).astype(np.float32)
+    X_echo[:, 0] += 3.0 * echo
+    X_frame = rng.normal(size=(len(rows), 8)).astype(np.float32)
+    X_frame[:, 0] += 3.0 * (implied == 1)
+    task = next(t for t in PR.build_tasks({"synthetic": rows}, "synthetic", 595)
+                if t.target == "implied_all" and t.scheme == "heldout_perspective" and t.held_out == "relatum")
+    acc_echo = PR.score(PR.fit(X_echo[task.train], task.y_train, 1.0), X_echo[task.test], task.y_test)
+    acc_frame = PR.score(PR.fit(X_frame[task.train], task.y_train, 1.0), X_frame[task.test], task.y_test)
+    assert acc_echo < 0.2 and acc_frame > 0.9
 
 
 def test_planted_signal(rows):

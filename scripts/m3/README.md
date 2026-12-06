@@ -128,7 +128,7 @@ training items at the middle layer; balanced accuracy; Hewitt & Liang and shuffl
 
 | `--dataset` | What is fitted |
 |---|---|
-| `synthetic` | 5-fold CV grouped by scene, for `intended`, `implied_nocue`, `implied_all`; plus leave-one-cue-phrasing-out for `intended` |
+| `synthetic` | 5-fold CV grouped by scene, for `intended`, `implied_nocue`, `implied_all`; plus leave-one-value-out tests: unseen cue phrasing (`intended`), unseen question perspective and unseen orientation (all targets). A probe that only tracks "did the model echo the context's word" scores below 0.5 on the held-out perspective; one that tracks the frame stays high |
 | `forest` | train on `forest_train`, test on `forest_test`; plus synthetic -> `forest_test` transfer if the synthetic extraction exists |
 
 Quick check on three layers first, then all layers (needs the extraction finished for that model):
