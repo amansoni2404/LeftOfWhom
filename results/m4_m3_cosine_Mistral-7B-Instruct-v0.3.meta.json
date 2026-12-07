@@ -1,0 +1,26 @@
+{
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "m4_directions": "/home/kohlishr/leftofwhom_m4/directions/Mistral-7B-Instruct-v0.3/forest_train.npz",
+  "git_ref": "origin/m3",
+  "summary": {
+    "forest_intended": {
+      "mean_cos_m3_W_vs_m4_dm": 0.4808,
+      "max_cos_m3_W_vs_m4_dm": 0.6781,
+      "layer_at_max": 12,
+      "mean_cos_m3_W_vs_m3_dm": 0.4808
+    },
+    "forest_implied_all": {
+      "mean_cos_m3_W_vs_m4_dm": 0.0163,
+      "max_cos_m3_W_vs_m4_dm": 0.046,
+      "layer_at_max": 0,
+      "mean_cos_m3_W_vs_m3_dm": 0.1363
+    },
+    "synthetic_intended": {
+      "mean_cos_m3_W_vs_m4_dm": 0.3988,
+      "max_cos_m3_W_vs_m4_dm": 0.5776,
+      "layer_at_max": 15,
+      "mean_cos_m3_W_vs_m3_dm": 0.6146
+    }
+  },
+  "repo_commit": "5635bf58fe291a01ae3a4fcfddc000b48c981ae3"
+}

@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "m4_directions": "/home/kohlishr/leftofwhom_m4/directions/Qwen2.5-7B-Instruct/forest_train.npz",
+  "git_ref": "origin/m3",
+  "summary": {
+    "forest_intended": {
+      "mean_cos_m3_W_vs_m4_dm": 0.5891,
+      "max_cos_m3_W_vs_m4_dm": 0.7357,
+      "layer_at_max": 16,
+      "mean_cos_m3_W_vs_m3_dm": 0.5891
+    },
+    "forest_implied_all": {
+      "mean_cos_m3_W_vs_m4_dm": 0.0144,
+      "max_cos_m3_W_vs_m4_dm": 0.0241,
+      "layer_at_max": 24,
+      "mean_cos_m3_W_vs_m3_dm": 0.0658
+    },
+    "synthetic_intended": {
+      "mean_cos_m3_W_vs_m4_dm": 0.3582,
+      "max_cos_m3_W_vs_m4_dm": 0.59,
+      "layer_at_max": 16,
+      "mean_cos_m3_W_vs_m3_dm": 0.7461
+    }
+  },
+  "repo_commit": "5635bf58fe291a01ae3a4fcfddc000b48c981ae3"
+}

@@ -1,0 +1,26 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "m4_directions": "/home/kohlishr/leftofwhom_m4/directions/Llama-3.1-8B-Instruct/forest_train.npz",
+  "git_ref": "origin/m3",
+  "summary": {
+    "forest_intended": {
+      "mean_cos_m3_W_vs_m4_dm": 0.4898,
+      "max_cos_m3_W_vs_m4_dm": 0.6927,
+      "layer_at_max": 10,
+      "mean_cos_m3_W_vs_m3_dm": 0.4898
+    },
+    "forest_implied_all": {
+      "mean_cos_m3_W_vs_m4_dm": 0.0043,
+      "max_cos_m3_W_vs_m4_dm": 0.0064,
+      "layer_at_max": 0,
+      "mean_cos_m3_W_vs_m3_dm": 0.0912
+    },
+    "synthetic_intended": {
+      "mean_cos_m3_W_vs_m4_dm": 0.3788,
+      "max_cos_m3_W_vs_m4_dm": 0.5201,
+      "layer_at_max": 13,
+      "mean_cos_m3_W_vs_m3_dm": 0.6621
+    }
+  },
+  "repo_commit": "5635bf58fe291a01ae3a4fcfddc000b48c981ae3"
+}

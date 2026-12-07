@@ -1,0 +1,3 @@
+model,condition,m3_source,layer,alpha,steering_mode,n_items,accuracy,echo_rate,acc_clear,acc_ambiguous,acc_relative,acc_intrinsic,acc_transform,acc_no_transform,acc_with_front,acc_without_front,n_side_effect,acc_side_effect,acc_spatial_nofront,acc_general_qa,delta_accuracy,delta_side_effect
+meta-llama/Llama-3.1-8B-Instruct,baseline,none,-1,0.0,uniform,5182,0.4278,0.3836,0.3681,0.555,0.3647,0.3716,0.2443,0.4377,0.4105,0.7638,400,0.84,0.76,0.92,0.0,0.0
+meta-llama/Llama-3.1-8B-Instruct,m3_steered,synthetic_intended,13,-5.0,uniform,5182,0.4597,0.4272,0.3917,0.6045,0.3856,0.3978,0.2364,0.479,0.4428,0.7874,400,0.86,0.795,0.925,0.0319,0.02

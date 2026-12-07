@@ -1,0 +1,96 @@
+{
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "requested_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "resolved_commit": null,
+  "dtype": "float16",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "has_chat_template": true,
+  "seed": 595,
+  "subset_dev": 512,
+  "layers": [
+    15,
+    19
+  ],
+  "alphas": [
+    -5.0,
+    -3.0,
+    -1.0,
+    1.0,
+    3.0,
+    5.0
+  ],
+  "modes": [
+    "uniform",
+    "targeted"
+  ],
+  "sources": [
+    "forest_intended",
+    "forest_implied_all",
+    "synthetic_intended"
+  ],
+  "best_dev": [
+    "forest",
+    "intended",
+    15,
+    -5.0,
+    "uniform",
+    0.5813581347465515
+  ],
+  "best_dev_accuracy": 0.6211,
+  "test_summary": [
+    {
+      "model": "mistralai/Mistral-7B-Instruct-v0.3",
+      "condition": "baseline",
+      "m3_source": "none",
+      "layer": -1,
+      "alpha": 0.0,
+      "steering_mode": "uniform",
+      "n_items": 5182,
+      "accuracy": 0.6015,
+      "echo_rate": 0.6833,
+      "acc_clear": 0.5099,
+      "acc_ambiguous": 0.7965,
+      "acc_relative": 0.518,
+      "acc_intrinsic": 0.5017,
+      "acc_transform": 0.1395,
+      "acc_no_transform": 0.7182,
+      "acc_with_front": 0.5824,
+      "acc_without_front": 0.9724,
+      "n_side_effect": 400,
+      "acc_side_effect": 0.94,
+      "acc_spatial_nofront": 0.985,
+      "acc_general_qa": 0.895,
+      "delta_accuracy": 0.0,
+      "delta_side_effect": 0.0
+    },
+    {
+      "model": "mistralai/Mistral-7B-Instruct-v0.3",
+      "condition": "m3_steered",
+      "m3_source": "forest_intended",
+      "layer": 15,
+      "alpha": -5.0,
+      "steering_mode": "uniform",
+      "n_items": 5182,
+      "accuracy": 0.6223,
+      "echo_rate": 0.7046,
+      "acc_clear": 0.5284,
+      "acc_ambiguous": 0.8225,
+      "acc_relative": 0.5395,
+      "acc_intrinsic": 0.5171,
+      "acc_transform": 0.1489,
+      "acc_no_transform": 0.7417,
+      "acc_with_front": 0.6039,
+      "acc_without_front": 0.9803,
+      "n_side_effect": 400,
+      "acc_side_effect": 0.9425,
+      "acc_spatial_nofront": 0.99,
+      "acc_general_qa": 0.895,
+      "delta_accuracy": 0.0208,
+      "delta_side_effect": 0.0025
+    }
+  ],
+  "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
+  "repo_commit": "5635bf58fe291a01ae3a4fcfddc000b48c981ae3",
+  "seconds": 1284.1
+}
