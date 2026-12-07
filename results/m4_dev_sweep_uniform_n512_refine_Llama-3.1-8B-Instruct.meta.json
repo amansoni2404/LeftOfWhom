@@ -1,0 +1,38 @@
+{
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "requested_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "resolved_commit": null,
+  "dtype": "float16",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "has_chat_template": true,
+  "split": "dev",
+  "subset": 512,
+  "seed": 595,
+  "directions": "/home/kohlishr/leftofwhom_m4/directions/Llama-3.1-8B-Instruct/forest_train.npz",
+  "layers": [
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "alphas": [
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0
+  ],
+  "steering_mode": "uniform",
+  "position_mode": "answer",
+  "normalize": false,
+  "baseline_accuracy": 0.3789,
+  "baseline_side_effect": 0.8675,
+  "best_layer": 15,
+  "best_alpha": 6.0,
+  "best_accuracy": 0.5996,
+  "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
+  "repo_commit": "05b8f3fc5fd4a680974e4edb4ac9ef9b388abbfb",
+  "seconds": 506.6
+}
