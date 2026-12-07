@@ -102,10 +102,10 @@ def fig_test_comparison() -> None:
     x = np.arange(len(MODELS))
     methods = [
         ("baseline", "Baseline (standard)", "#95a5a6", ""),
-        ("m1_cot", "M1 Chain-of-thought", "#f47230", "////"),
-        ("m1_vf", "M1 Viewpoint-first", "#e17055", "\\\\\\\\"),
-        ("m3_steered", "M3 Probe W", "#6c5ce7", ".."),
-        ("m4_steered", "M4 diff_means", "#257de0", ""),
+        ("m1_cot", "Chain-of-thought", "#f47230", "////"),
+        ("m1_vf", "Viewpoint-first", "#e17055", "\\\\\\\\"),
+        ("m3_steered", "Probe-weight steering", "#6c5ce7", ".."),
+        ("m4_steered", "Diff-of-means steering", "#257de0", ""),
     ]
     width = 0.155
     for idx, (key, title, color, hatch) in enumerate(methods):
@@ -145,9 +145,9 @@ def fig_test_comparison() -> None:
 
     se_bars = [
         ("baseline", "general_qa", "ARC-Easy (base)", "#b2bec3", ""),
-        ("m4_steered", "general_qa", "ARC-Easy (M4)", "#00b894", ""),
+        ("m4_steered", "general_qa", "ARC-Easy (steered)", "#00b894", ""),
         ("baseline", "spatial_nofront", "No-front (base)", "#dfe6e9", "////"),
-        ("m4_steered", "spatial_nofront", "No-front (M4)", "#257de0", "////"),
+        ("m4_steered", "spatial_nofront", "No-front (steered)", "#257de0", "////"),
     ]
     w2 = 0.18
     for idx, (cond, slc, title, color, hatch) in enumerate(se_bars):
@@ -192,9 +192,9 @@ def fig_mechanism() -> None:
     w = 0.18
     series = [
         ("baseline", "no_transform", "No-transform (base)", "#b2bec3", ""),
-        ("m4_steered", "no_transform", "No-transform (M4)", "#257de0", ""),
+        ("m4_steered", "no_transform", "No-transform (steered)", "#257de0", ""),
         ("baseline", "transform", "Transform (base)", "#fab1a0", "////"),
-        ("m4_steered", "transform", "Transform (M4)", "#d63031", "////"),
+        ("m4_steered", "transform", "Transform (steered)", "#d63031", "////"),
     ]
     for idx, (cond, slc, title, color, hatch) in enumerate(series):
         vals = []
@@ -243,9 +243,9 @@ def fig_m3_cosine() -> None:
     """Plot layer-wise cosine similarity between M4 diff_means and M3 probe weights."""
     fig, axes = plt.subplots(1, 3, figsize=(10.5, 2.9), sharey=True)
     styles = [
-        ("forest", "intended", "FoREST intended W", "#257de0", "-"),
-        ("synthetic", "intended", "Synthetic intended W", "#00b894", "--"),
-        ("forest", "implied_all", "FoREST implied_all W", "#f47230", ":"),
+        ("forest", "intended", "FoREST intended probe (W)", "#257de0", "-"),
+        ("synthetic", "intended", "Synthetic intended probe (W)", "#00b894", "--"),
+        ("forest", "implied_all", "FoREST implied probe (W)", "#f47230", ":"),
     ]
     for ax, (short, label, layer, _) in zip(axes, MODELS):
         df = pd.read_csv(RESULTS / f"m4_m3_cosine_{short}.csv")
@@ -259,7 +259,7 @@ def fig_m3_cosine() -> None:
         ax.set_xlabel("Decoder layer")
         ax.set_ylim(-0.2, 0.88)
         ax.grid(axis="y", color=GRID, lw=0.6)
-    axes[0].set_ylabel("Cosine similarity with M4 diff_means")
+    axes[0].set_ylabel("Cosine similarity with diff-of-means")
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 1.07))
     fig.tight_layout()
