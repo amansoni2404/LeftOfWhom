@@ -11,7 +11,7 @@ source scripts/m3/slurm/env.sh
 # One BLAS thread per worker; parallelism comes from fitting layers in separate processes.
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 
-echo "job ${SLURM_JOB_ID} on $(hostname) at $(date): MODEL=$MODEL DATASET=$DATASET LAYERS=${LAYERS:-all} CPUS=${SLURM_CPUS_PER_TASK}"
+echo "job ${SLURM_JOB_ID} on $(hostname) at $(date): MODEL=$MODEL DATASET=$DATASET LAYERS=${LAYERS:-all} CSWEEP=${CSWEEP:-no} POSITIONS=${POSITIONS:-default} CPUS=${SLURM_CPUS_PER_TASK}"
 python scripts/m3/probe.py --model "$MODEL" --dataset "$DATASET" --jobs "${SLURM_CPUS_PER_TASK}" \
-  ${LAYERS:+--layers "$LAYERS"}
+  ${LAYERS:+--layers "$LAYERS"} ${CSWEEP:+--c-sweep} ${POSITIONS:+--positions "$POSITIONS"}
 echo "done at $(date)"

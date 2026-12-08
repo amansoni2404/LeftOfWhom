@@ -69,7 +69,7 @@ def layer_figure(d, name, target, series, ylim, title, baseline):
             line(ax, s, col, color, marker, ls, label)
         if baseline:
             s = sel(d, m, target, *baseline)
-            ax.axhline(s.acc_symbolic_baseline.iloc[0], color=GREY, lw=1.5, ls="--", label="symbolic baseline (answer + setup, no hidden states)")
+            ax.axhline(s.acc_symbolic_baseline.iloc[0], color=GREY, lw=1.5, ls="--", label="linear symbolic baseline (answer + setup, no hidden states)")
         ax.axhline(0.5, color=MUTED, lw=1, ls=":", label="chance")
         ax.set_title(TITLES[m], loc="left", fontsize=14, fontweight="bold")
         style_axes(ax, ylim)
@@ -111,7 +111,7 @@ def bars_figure(d, name):
         ax.tick_params(length=0)
     from matplotlib.patches import Patch
     fig.legend([Patch(color=BLUE), Patch(color=GREY)], ["probe on hidden states (best layer)",
-              "symbolic baseline (model's answer + setup)"], loc="lower center", ncol=2, frameon=False,
+              "linear symbolic baseline (model's answer + setup)"], loc="lower center", ncol=2, frameon=False,
               fontsize=11, bbox_to_anchor=(0.5, -0.03))
     fig.suptitle("Implied frame: gains over the answer-only baseline are inconsistent, and the probe fails across perspective and dataset",
                  x=0.01, ha="left", fontsize=15, fontweight="bold")

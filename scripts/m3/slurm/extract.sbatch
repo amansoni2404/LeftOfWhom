@@ -19,5 +19,6 @@ python scripts/m3/extract.py \
   --model "$MODEL" \
   --dataset "${DATASET:-synthetic}" \
   ${SUBSET:+--subset "$SUBSET"} \
-  ${OVERWRITE:+--overwrite}
+  ${OVERWRITE:+--overwrite} \
+  ${ADD_POSITION:+--add-position "$ADD_POSITION"}
 echo "done at $(date)"

@@ -160,3 +160,33 @@ git add -f results/m3_directions        # *.npz is gitignored; these files are s
 
 Layer numbering matches M4's `forest_train.npz`: row `i` is the output of decoder block `i` (the index
 their steering hook uses); M3's probing files count the embeddings as layer 0, so `m3_layer = i + 1`.
+
+## 7. Follow-up tests: question-end position and a C sweep
+
+**Question-end position.** `answer` is determined by the answer token itself and `context_end` cannot see
+the question. `question_end` is the last token of the question text: the perspective has been read, the
+model has not started answering. If a probe there predicts the implied frame better than the prompt
+alone (`acc_lookup_setup`, a table over cue frame, perspective, relation and orientation), the frame
+choice is represented before the answer. The extraction adds only this position to the finished runs
+(`rows.csv` and `results/` are not touched; the log reports how often the new pass reproduces the model's
+earlier answers, which should be about 1):
+
+```bash
+bash scripts/m3/slurm/submit_extract.sh --add-position question_end --subset 64 --time 00:20:00 Qwen/Qwen2.5-7B-Instruct   # smoke test on synthetic_n64
+bash scripts/m3/slurm/submit_extract.sh --add-position question_end                       # synthetic, all models
+bash scripts/m3/slurm/submit_extract.sh --add-position question_end --dataset forest_test
+bash scripts/m3/slurm/submit_extract.sh --add-position question_end --dataset forest_train
+```
+
+Then re-run the probes (all positions every source has; the other two positions reproduce the earlier
+numbers): `submit_probe.sh --dataset synthetic`, and `--dataset forest` after the FoREST additions.
+New summary columns: `acc_lookup_answer_setup`, `acc_lookup_setup`, `acc_lookup_setup_no_question`
+(tables from the features, no hidden states).
+
+**C sweep.** The probes use one C per task chosen at the middle layer. `--c-sweep` fits every C in the
+grid at 8 evenly spaced layers (one control seed) and writes `results/m3_csweep_<dataset>_<model>.csv`:
+
+```bash
+bash scripts/m3/slurm/submit_probe.sh --dataset synthetic --c-sweep --time 02:00:00
+bash scripts/m3/slurm/submit_probe.sh --dataset forest --c-sweep --time 02:00:00
+```

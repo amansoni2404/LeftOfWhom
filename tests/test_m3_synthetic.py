@@ -5,7 +5,7 @@ from collections import Counter
 import pytest
 
 from leftofwhom.m3_probing import synthetic as S
-from leftofwhom.m3_probing.extract import context_end_char, last_token_before
+from leftofwhom.m3_probing.extract import context_end_char, last_token_before, question_end_char
 
 SEED = 595
 
@@ -127,3 +127,18 @@ def test_context_end_position():
     assert last_token_before(offsets, end) == 2
     with pytest.raises(ValueError):
         context_end_char(prompt + "Context: " + ctx, ctx)
+
+
+def test_question_end_position():
+    from leftofwhom.m1_prompting import prompts as P
+    from leftofwhom.m3_probing import extract as X
+
+    it = S.generate(595, 2)[0]
+    msg = X.user_message(it.context, it.question, it.relatum)
+    prompt = "<|im_start|>user\n" + msg + "<|im_end|>\n<|im_start|>assistant\n" + P.ANSWER_PREFIX
+    end = question_end_char(prompt, it.question)
+    assert prompt[:end].endswith(it.question)
+    assert prompt[end:].lstrip().startswith("The answer must be one of")   # the instruction comes after
+    assert prompt.index(it.context) + len(it.context) < end                    # the question follows the context
+    with pytest.raises(ValueError):
+        question_end_char(prompt + "Question: " + it.question, it.question)

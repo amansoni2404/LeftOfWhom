@@ -1,13 +1,15 @@
-"""M3: extract hidden states (every layer, two positions) and the model's own answers.
+"""M3: extract hidden states (every layer, three positions) and the model's own answers.
 
     python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct --subset 64             # smoke test
     python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct                         # synthetic set
     python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct --dataset forest_test   # FoREST test split
+    python scripts/m3/extract.py --model Qwen/Qwen2.5-7B-Instruct --add-position question_end  # one more position
 
 Datasets: synthetic | forest_train | forest_test (FoREST dev is reserved for M4's steering tuning).
 
 Writes under $M3_DATA/hidden/<model>/<dataset>[_n<subset>]/ (personal scratch):
-  answer.npy, context_end.npy  float16 [n_items, n_layers + 1, hidden]; row i <-> rows.csv row i.
+  answer.npy, context_end.npy, question_end.npy
+                               float16 [n_items, n_layers + 1, hidden]; row i <-> rows.csv row i.
                                Layer index 0 = embeddings (transformers `output_hidden_states`).
   rows.csv                     item labels + the model's answer
   meta.json                    written last: its presence marks a complete run
@@ -15,6 +17,10 @@ and results/m3_<dataset>[_n<subset>]_<model>.csv (+ .meta.json) in the shared re
 
 For forest_test, the model's answers are also compared item by item with M1's `standard` run
 (results/m1_forest_standard_test_<model>.csv): same prompt and scoring, so they should agree.
+
+--add-position NAME adds one more position to an extraction that is already complete (it re-runs the
+forward passes but writes only NAME.npy and updates meta.json; rows.csv and results/ are untouched).
+The model's answers from the new pass are compared with rows.csv as a determinism check.
 """
 
 from __future__ import annotations
@@ -98,6 +104,8 @@ def main() -> None:
     ap.add_argument("--subset", type=int, default=None, help="random subset size for smoke tests")
     ap.add_argument("--batch-size", type=int, default=None)
     ap.add_argument("--overwrite", action="store_true")
+    ap.add_argument("--add-position", default=None, choices=X.POSITIONS,
+                    help="add this position to a complete extraction (writes only NAME.npy)")
     args = ap.parse_args()
 
     cfg = load_config(CONFIG)
@@ -118,10 +126,18 @@ def main() -> None:
     short = args.model.split("/")[-1]
     tag = args.dataset + (f"_n{args.subset}" if args.subset else "")
     out_dir = Path(os.environ["M3_DATA"]) / "hidden" / short / tag
-    if (out_dir / "meta.json").exists() and not args.overwrite:
-        raise SystemExit(f"{out_dir} already complete; pass --overwrite to redo it")
-    out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "meta.json").unlink(missing_ok=True)
+    if args.add_position:
+        if not (out_dir / "meta.json").exists():
+            raise SystemExit(f"{out_dir} has no complete extraction to add a position to")
+        if (out_dir / f"{args.add_position}.npy").exists() and not args.overwrite:
+            raise SystemExit(f"{args.add_position}.npy already exists; pass --overwrite to redo it")
+        positions = (args.add_position,)
+    else:
+        if (out_dir / "meta.json").exists() and not args.overwrite:
+            raise SystemExit(f"{out_dir} already complete; pass --overwrite to redo it")
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "meta.json").unlink(missing_ok=True)
+        positions = X.POSITIONS
     print(f"{len(items)} items -> {out_dir}  (model {args.model} @ {revision or 'latest'}, batch {bs})")
 
     llm = TextLLM(args.model, revision=revision, dtype=cfg.get("dtype", "float16"))
@@ -139,14 +155,14 @@ def main() -> None:
     for start in tqdm(range(0, len(order), bs), desc="extract", mininterval=30):
         idx = order[start : start + bs]
         tb = time.time()
-        ans, ctx, sc, nf = X.run_batch(llm, [encs[i] for i in idx])
+        states, sc, nf = X.run_batch(llm, [encs[i] for i in idx], positions)
         t_forward += time.time() - tb
         if not arrays:  # shapes known after the first batch
-            for name, a in zip(X.POSITIONS, (ans, ctx)):
+            for name, a in states.items():
                 arrays[name] = np.empty((len(items), *a.shape[1:]), dtype=np.float16)
-            print(f"holding {2 * arrays['answer'].nbytes / 1e9:.1f} GB of states in RAM", flush=True)
-        arrays["answer"][idx] = ans
-        arrays["context_end"][idx] = ctx
+            print(f"holding {sum(a.nbytes for a in arrays.values()) / 1e9:.1f} GB of states in RAM", flush=True)
+        for name, a in states.items():
+            arrays[name][idx] = a
         for i, s in zip(idx, sc):
             scores[i] = s
         n_fallback += nf
@@ -158,6 +174,19 @@ def main() -> None:
         tmp.replace(out_dir / f"{name}.npy")
     t_write = time.time() - tw
     print(f"forward passes {t_forward:.0f} s, all extraction {seconds:.0f} s, writing {t_write:.0f} s", flush=True)
+
+    if args.add_position:
+        old = read_results(out_dir / "rows.csv")
+        preds = [P.OPTIONS[max(range(len(sc)), key=sc.__getitem__)] for sc in scores]
+        agree = sum(p == r["prediction"] for p, r in zip(preds, old)) / len(old)
+        meta_path = out_dir / "meta.json"
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        meta["positions"] = sorted(set(meta["positions"]) | {args.add_position}, key=X.POSITIONS.index)
+        meta.setdefault("added_positions", {})[args.add_position] = dict(
+            repo_commit=git_commit(), seconds=round(seconds, 1), answer_agreement_with_rows_csv=round(agree, 4))
+        meta_path.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+        print(f"added {args.add_position} to {out_dir}; answers agree with rows.csv on {agree:.4f} of {len(old)} items")
+        return
 
     split = {"forest_train": "train", "forest_test": "test"}.get(args.dataset)
     rows = []
@@ -181,7 +210,7 @@ def main() -> None:
     meta = dict(
         llm.metadata(), dataset=args.dataset, n_items=len(items), subset=args.subset, seed=seed,
         prompt_variant=X.PROMPT_VARIANT, prompt_version=P.PROMPT_VERSION,
-        positions=list(X.POSITIONS), n_layers_plus_embeddings=int(n_layers_p1), hidden_size=int(hidden),
+        positions=list(positions), n_layers_plus_embeddings=int(n_layers_p1), hidden_size=int(hidden),
         stored_dtype="float16", batch_size=bs, n_option_scoring_fallback=n_fallback,
         hidden_dir=str(out_dir), repo_commit=git_commit(), seconds=round(seconds, 1),
         seconds_forward=round(t_forward, 1), seconds_write=round(t_write, 1),
@@ -194,7 +223,7 @@ def main() -> None:
         from leftofwhom.m1_prompting.forest import FOREST_COMMIT
         meta.update(forest_commit=FOREST_COMMIT)
 
-    size_gb = sum((out_dir / f"{n}.npy").stat().st_size for n in X.POSITIONS) / 1e9
+    size_gb = sum((out_dir / f"{n}.npy").stat().st_size for n in positions) / 1e9
     print(f"\nwrote {len(rows)} rows to {res}")
     print(f"hidden states: {size_gb:.2f} GB in {out_dir}; {n_layers_p1} layers x {hidden} dims; "
           f"{seconds:.0f} s; option-scoring fallbacks: {n_fallback}")

@@ -23,10 +23,17 @@ Controls (selectivity = real accuracy - control accuracy):
 Schemes (synthetic): scene_cv (5 folds grouped by scene) and leave-one-value-out generalisation
 tests, see HELDOUT_SCHEMES: unseen cue phrasing, unseen question perspective, unseen orientation.
 
-Symbolic baseline: logistic regression on one-hot (model's answer, relation, orientation, question
-perspective), no hidden states. The implied frame is a deterministic but non-linear function of
-these, so a hidden-state probe at the answer position must beat this baseline to show more than
-"the model's answer plus the setup are encoded".
+Baselines without hidden states (all balanced accuracy on the same test items):
+- symbolic (linear): logistic regression on one-hot (model's answer, relation, orientation, question
+  perspective). The implied frame is a deterministic but NON-linear function of these, so this is a
+  linear baseline matched to the linear probe, not a ceiling.
+- lookup baselines: the best a table can do from a set of features (majority training label per joint
+  value of the features; unseen combinations get the overall majority). `answer_setup` (the four
+  symbolic features) is close to 1 on the synthetic set because it contains the label's definition.
+  `setup` (cue frame, question perspective, relation, orientation: everything except the model's
+  answer) is what is knowable BEFORE the model answers; a probe at question_end that beats it carries
+  information about the model's frame choice beyond the prompt. `setup_no_question` drops the
+  perspective, the part of the setup that context_end cannot see.
 """
 
 from __future__ import annotations
@@ -40,6 +47,11 @@ FRAMES = ("relative", "intrinsic")  # label 0, 1
 TARGETS = ("intended", "implied_nocue", "implied_all")
 C_GRID = (1e-4, 1e-3, 1e-2, 1e-1, 1.0)
 SYMBOLIC_FEATURES = ("prediction", "relation", "obj2_dir", "perspective")
+LOOKUP_FEATURES = {
+    "answer_setup": SYMBOLIC_FEATURES,
+    "setup": ("frame", "perspective", "relation", "obj2_dir"),            # `frame` = the cue's frame
+    "setup_no_question": ("frame", "relation", "obj2_dir"),
+}
 CONTROLS = ("hewitt_liang", "shuffled")
 
 
@@ -255,3 +267,23 @@ def symbolic_baseline(task: Task, rows_train: list[dict], rows_test: list[dict])
         warnings.simplefilter("ignore")
         m = LogisticRegression(C=1.0, max_iter=1000).fit(enc.transform(feats(rows_train, task.train)), task.y_train)
     return score(m, enc.transform(feats(rows_test, task.test)), task.y_test)
+
+
+def lookup_baseline(task: Task, rows_train: list[dict], rows_test: list[dict], features: tuple[str, ...]) -> float:
+    """Balanced accuracy of a lookup table over the joint value of `features` (no hidden states)."""
+    from collections import defaultdict
+
+    from sklearn.metrics import balanced_accuracy_score
+
+    def key(r):
+        return tuple(str(r[c]) for c in features)
+
+    cells = defaultdict(list)
+    for i, y in zip(task.train, task.y_train):
+        cells[key(rows_train[i])].append(y)
+    prior = int(np.mean(task.y_train) >= 0.5)
+    table = {k: int(np.mean(v) >= 0.5) for k, v in cells.items()}
+    pred = [table.get(key(rows_test[i]), prior) for i in task.test]
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        return float(balanced_accuracy_score(task.y_test, pred))

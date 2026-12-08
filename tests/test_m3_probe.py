@@ -133,3 +133,17 @@ def test_symbolic_baseline_reads_answer(rows):
                 if t.target == "implied_all" and t.scheme == "scene_cv")
     acc = PR.symbolic_baseline(task, rows, rows)
     assert 0.5 < acc <= 1.0
+
+
+def test_lookup_baselines(rows):
+    """The implied frame is a function of (answer, relation, orientation, perspective), so a lookup table
+    on those recovers it almost perfectly; the setup alone cannot (the fake model answers at random)."""
+    task = next(t for t in PR.build_tasks({"synthetic": rows}, "synthetic", 595)
+                if t.target == "implied_all" and t.scheme == "scene_cv")
+    full = PR.lookup_baseline(task, rows, rows, PR.LOOKUP_FEATURES["answer_setup"])
+    setup = PR.lookup_baseline(task, rows, rows, PR.LOOKUP_FEATURES["setup"])
+    assert full > 0.99 and setup < 0.6
+    # an unseen combination falls back to the majority label, i.e. chance on balanced accuracy
+    held = next(t for t in PR.build_tasks({"synthetic": rows}, "synthetic", 595)
+                if t.target == "implied_all" and t.scheme == "heldout_perspective")
+    assert abs(PR.lookup_baseline(held, rows, rows, PR.LOOKUP_FEATURES["setup"]) - 0.5) < 1e-9
