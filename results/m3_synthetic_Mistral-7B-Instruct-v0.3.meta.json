@@ -1,0 +1,32 @@
+{
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "requested_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "resolved_commit": null,
+  "dtype": "float16",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "has_chat_template": true,
+  "dataset": "synthetic",
+  "n_items": 8112,
+  "subset": null,
+  "seed": 595,
+  "prompt_variant": "standard",
+  "prompt_version": "v2",
+  "positions": [
+    "answer",
+    "context_end"
+  ],
+  "n_layers_plus_embeddings": 33,
+  "hidden_size": 4096,
+  "stored_dtype": "float16",
+  "batch_size": 32,
+  "n_option_scoring_fallback": 0,
+  "hidden_dir": "/scratch/engin_root/engin1/srikrish/leftofwhom_m3/hidden/Mistral-7B-Instruct-v0.3/synthetic",
+  "repo_commit": "52211fdd8eb8a786151d567a92e2493c817fc515",
+  "seconds": 111.1,
+  "seconds_forward": 103.0,
+  "seconds_write": 1.7,
+  "accuracy": 0.6181,
+  "generator_version": "v1",
+  "phrasings_per_scene": 2
+}

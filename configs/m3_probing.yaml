@@ -2,15 +2,31 @@
 
 # Same model ids as M1 so probing results line up with M1's behavioral results.
 # revision = exact HF commit. Qwen is pinned to the commit M1's runs used (results/m1_*.meta.json).
-# M1 did not record commits for Llama/Mistral (resolved_commit: null); scripts/m3/download_models.py
-# prints the commit it downloads, so pin it here afterwards.
+# M1 did not record commits for Llama/Mistral (resolved_commit: null), so those two are pinned to what
+# scripts/m3/download_models.py downloaded; they may differ from the exact weights M1 ran.
 models:
   - id: Qwen/Qwen2.5-7B-Instruct
     revision: a09a35458c702b33eeacc393d103063234e8bc28
   - id: meta-llama/Llama-3.1-8B-Instruct      # gated: accept the license on huggingface.co first
-    revision: null
+    revision: 0e9e39f249a16976918f6564b8830bc894c89659   # downloaded Dec 3
   - id: mistralai/Mistral-7B-Instruct-v0.3    # gated: accept the terms on huggingface.co first
-    revision: null
+    revision: c170c708c41dac9275d15a8fff4eca08d52bab71   # downloaded Dec 3
+
+# Synthetic set (src/leftofwhom/m3_probing/synthetic.py). Binary frames (relative vs intrinsic);
+# absolute frame deferred (stretch goal, Dec 3). Seed comes from configs/shared.yaml.
+synthetic:
+  phrasings_per_scene: 2   # cue phrasings (of 4) per frame per scene -> 8,112 items
+
+# Hidden-state extraction (src/leftofwhom/m3_probing/extract.py): M1's `standard` prompt, imported.
+extraction:
+  positions: [answer, context_end]   # fixed in extract.POSITIONS; listed here for the record
+  batch_size: 32                     # A40 48 GB, 7-8B fp16
+
+# Layer-wise probes (src/leftofwhom/m3_probing/probe.py, scripts/m3/probe.py).
+probing:
+  folds: 5                 # synthetic: CV folds grouped by scene (FoREST uses its train/test split)
+  control_seeds: 3         # random draws per control task
+  C_grid: [0.0001, 0.001, 0.01, 0.1, 1.0]   # chosen by grouped inner CV on training items, middle layer
 
 # Control baselines for selectivity (real accuracy minus control accuracy), decided Dec 3:
 #   hewitt_liang: Hewitt & Liang (2019) control task, a random label fixed per surface type,

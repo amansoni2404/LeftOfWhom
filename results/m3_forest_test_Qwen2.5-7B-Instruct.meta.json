@@ -1,0 +1,38 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "requested_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "resolved_commit": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dtype": "float16",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "has_chat_template": true,
+  "dataset": "forest_test",
+  "n_items": 5182,
+  "subset": null,
+  "seed": 595,
+  "prompt_variant": "standard",
+  "prompt_version": "v2",
+  "positions": [
+    "answer",
+    "context_end"
+  ],
+  "n_layers_plus_embeddings": 29,
+  "hidden_size": 3584,
+  "stored_dtype": "float16",
+  "batch_size": 32,
+  "n_option_scoring_fallback": 0,
+  "hidden_dir": "/scratch/engin_root/engin1/srikrish/leftofwhom_m3/hidden/Qwen2.5-7B-Instruct/forest_test",
+  "repo_commit": "52211fdd8eb8a786151d567a92e2493c817fc515",
+  "seconds": 82.5,
+  "seconds_forward": 75.7,
+  "seconds_write": 1.4,
+  "accuracy": 0.6874,
+  "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
+  "m1_comparison": {
+    "m1_file": "m1_forest_standard_test_Qwen2.5-7B-Instruct.csv",
+    "n_common": 5182,
+    "agreement": 0.999,
+    "m3_accuracy": 0.6874,
+    "m1_accuracy": 0.6878
+  }
+}

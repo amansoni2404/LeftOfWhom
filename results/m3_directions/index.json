@@ -1,0 +1,127 @@
+{
+  "layer_convention": "row i = output of decoder block i (hidden_states[i+1]); m3_layer = i + 1",
+  "sign": "positive = intrinsic, negative = relative",
+  "trained_on": {
+    "forest": "forest_train (clear items, relatum with an intrinsic front)",
+    "synthetic": "synthetic set (all cued items with a front)"
+  },
+  "files": [
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "dataset": "forest",
+      "target": "intended",
+      "position": "answer",
+      "file": "Qwen2.5-7B-Instruct_forest_intended_answer.npz",
+      "layers": 28,
+      "hidden": 3584,
+      "n_train": 10032,
+      "mean_cos_W_diff_means": 0.589,
+      "size_mb": 0.73
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "dataset": "forest",
+      "target": "implied_all",
+      "position": "answer",
+      "file": "Qwen2.5-7B-Instruct_forest_implied_all_answer.npz",
+      "layers": 28,
+      "hidden": 3584,
+      "n_train": 9359,
+      "mean_cos_W_diff_means": 0.066,
+      "size_mb": 0.73
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "dataset": "synthetic",
+      "target": "intended",
+      "position": "answer",
+      "file": "Qwen2.5-7B-Instruct_synthetic_intended_answer.npz",
+      "layers": 28,
+      "hidden": 3584,
+      "n_train": 6144,
+      "mean_cos_W_diff_means": 0.746,
+      "size_mb": 0.72
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "dataset": "forest",
+      "target": "intended",
+      "position": "answer",
+      "file": "Llama-3.1-8B-Instruct_forest_intended_answer.npz",
+      "layers": 32,
+      "hidden": 4096,
+      "n_train": 10032,
+      "mean_cos_W_diff_means": 0.49,
+      "size_mb": 0.95
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "dataset": "forest",
+      "target": "implied_all",
+      "position": "answer",
+      "file": "Llama-3.1-8B-Instruct_forest_implied_all_answer.npz",
+      "layers": 32,
+      "hidden": 4096,
+      "n_train": 6193,
+      "mean_cos_W_diff_means": 0.091,
+      "size_mb": 0.94
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "dataset": "synthetic",
+      "target": "intended",
+      "position": "answer",
+      "file": "Llama-3.1-8B-Instruct_synthetic_intended_answer.npz",
+      "layers": 32,
+      "hidden": 4096,
+      "n_train": 6144,
+      "mean_cos_W_diff_means": 0.662,
+      "size_mb": 0.95
+    },
+    {
+      "model": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "dataset": "forest",
+      "target": "intended",
+      "position": "answer",
+      "file": "Mistral-7B-Instruct-v0.3_forest_intended_answer.npz",
+      "layers": 32,
+      "hidden": 4096,
+      "n_train": 10032,
+      "mean_cos_W_diff_means": 0.481,
+      "size_mb": 0.96
+    },
+    {
+      "model": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "dataset": "forest",
+      "target": "implied_all",
+      "position": "answer",
+      "file": "Mistral-7B-Instruct-v0.3_forest_implied_all_answer.npz",
+      "layers": 32,
+      "hidden": 4096,
+      "n_train": 7987,
+      "mean_cos_W_diff_means": 0.136,
+      "size_mb": 0.95
+    },
+    {
+      "model": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "dataset": "synthetic",
+      "target": "intended",
+      "position": "answer",
+      "file": "Mistral-7B-Instruct-v0.3_synthetic_intended_answer.npz",
+      "layers": 32,
+      "hidden": 4096,
+      "n_train": 6144,
+      "mean_cos_W_diff_means": 0.615,
+      "size_mb": 0.96
+    }
+  ]
+}
