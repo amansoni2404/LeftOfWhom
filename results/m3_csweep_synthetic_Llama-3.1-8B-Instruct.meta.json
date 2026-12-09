@@ -1,0 +1,62 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "dataset": "synthetic",
+  "layers": [
+    2,
+    6,
+    11,
+    15,
+    19,
+    23,
+    28,
+    32
+  ],
+  "positions": [
+    "answer",
+    "context_end"
+  ],
+  "C_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "control_seeds": 1,
+  "sources": {
+    "synthetic": {
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "requested_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "resolved_commit": null,
+      "dtype": "float16",
+      "torch": "2.15.0+cu132",
+      "transformers": "5.24.1",
+      "has_chat_template": true,
+      "dataset": "synthetic",
+      "n_items": 8112,
+      "subset": null,
+      "seed": 595,
+      "prompt_variant": "standard",
+      "prompt_version": "v2",
+      "positions": [
+        "answer",
+        "context_end"
+      ],
+      "n_layers_plus_embeddings": 33,
+      "hidden_size": 4096,
+      "stored_dtype": "float16",
+      "batch_size": 32,
+      "n_option_scoring_fallback": 0,
+      "hidden_dir": "/scratch/engin_root/engin1/srikrish/leftofwhom_m3/hidden/Llama-3.1-8B-Instruct/synthetic",
+      "repo_commit": "52211fdd8eb8a786151d567a92e2493c817fc515",
+      "seconds": 149.0,
+      "seconds_forward": 137.7,
+      "seconds_write": 1.7,
+      "accuracy": 0.5269,
+      "generator_version": "v1",
+      "phrasings_per_scene": 2
+    }
+  },
+  "repo_commit": "6134fbbb493165181b81f09a6200b59841793508",
+  "seconds": 4865.6
+}

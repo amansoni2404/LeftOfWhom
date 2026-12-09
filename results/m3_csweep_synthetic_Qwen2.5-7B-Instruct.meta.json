@@ -1,0 +1,62 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "dataset": "synthetic",
+  "layers": [
+    2,
+    6,
+    9,
+    13,
+    17,
+    21,
+    24,
+    28
+  ],
+  "positions": [
+    "answer",
+    "context_end"
+  ],
+  "C_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "control_seeds": 1,
+  "sources": {
+    "synthetic": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "requested_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "resolved_commit": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "dtype": "float16",
+      "torch": "2.15.0+cu132",
+      "transformers": "5.24.1",
+      "has_chat_template": true,
+      "dataset": "synthetic",
+      "n_items": 8112,
+      "subset": null,
+      "seed": 595,
+      "prompt_variant": "standard",
+      "prompt_version": "v2",
+      "positions": [
+        "answer",
+        "context_end"
+      ],
+      "n_layers_plus_embeddings": 29,
+      "hidden_size": 3584,
+      "stored_dtype": "float16",
+      "batch_size": 32,
+      "n_option_scoring_fallback": 0,
+      "hidden_dir": "/scratch/engin_root/engin1/srikrish/leftofwhom_m3/hidden/Qwen2.5-7B-Instruct/synthetic",
+      "repo_commit": "52211fdd8eb8a786151d567a92e2493c817fc515",
+      "seconds": 127.1,
+      "seconds_forward": 116.6,
+      "seconds_write": 7.8,
+      "accuracy": 0.6688,
+      "generator_version": "v1",
+      "phrasings_per_scene": 2
+    }
+  },
+  "repo_commit": "6134fbbb493165181b81f09a6200b59841793508",
+  "seconds": 2414.3
+}
