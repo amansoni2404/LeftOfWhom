@@ -18,7 +18,8 @@
       "prompt_version": "v2",
       "positions": [
         "answer",
-        "context_end"
+        "context_end",
+        "question_end"
       ],
       "n_layers_plus_embeddings": 29,
       "hidden_size": 3584,
@@ -31,7 +32,14 @@
       "seconds_forward": 220.9,
       "seconds_write": 3.7,
       "accuracy": 0.6791,
-      "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad"
+      "forest_commit": "05d9e78cbaad4540426dfa5281188b6822e15bad",
+      "added_positions": {
+        "question_end": {
+          "repo_commit": "6134fbbb493165181b81f09a6200b59841793508",
+          "seconds": 237.1,
+          "answer_agreement_with_rows_csv": 1.0
+        }
+      }
     },
     "forest_test": {
       "model_id": "Qwen/Qwen2.5-7B-Instruct",
@@ -49,7 +57,8 @@
       "prompt_version": "v2",
       "positions": [
         "answer",
-        "context_end"
+        "context_end",
+        "question_end"
       ],
       "n_layers_plus_embeddings": 29,
       "hidden_size": 3584,
@@ -69,6 +78,13 @@
         "agreement": 0.999,
         "m3_accuracy": 0.6874,
         "m1_accuracy": 0.6878
+      },
+      "added_positions": {
+        "question_end": {
+          "repo_commit": "6134fbbb493165181b81f09a6200b59841793508",
+          "seconds": 80.8,
+          "answer_agreement_with_rows_csv": 1.0
+        }
       }
     },
     "synthetic": {
@@ -87,7 +103,8 @@
       "prompt_version": "v2",
       "positions": [
         "answer",
-        "context_end"
+        "context_end",
+        "question_end"
       ],
       "n_layers_plus_embeddings": 29,
       "hidden_size": 3584,
@@ -101,7 +118,14 @@
       "seconds_write": 7.8,
       "accuracy": 0.6688,
       "generator_version": "v1",
-      "phrasings_per_scene": 2
+      "phrasings_per_scene": 2,
+      "added_positions": {
+        "question_end": {
+          "repo_commit": "6134fbbb493165181b81f09a6200b59841793508",
+          "seconds": 125.6,
+          "answer_agreement_with_rows_csv": 1.0
+        }
+      }
     }
   },
   "layers": [
@@ -135,6 +159,11 @@
     27,
     28
   ],
+  "positions": [
+    "answer",
+    "context_end",
+    "question_end"
+  ],
   "reference_layer_for_C": 14,
   "C_grid": [
     0.0001,
@@ -147,7 +176,7 @@
   "control_seeds": 3,
   "seed": 595,
   "sklearn": "1.9.1",
-  "repo_commit": "6b85e3f90a4ac70ef4f9afa905191f2c4ff61c1e",
-  "seconds": 1061.6,
+  "repo_commit": "b3fd1d5ed389470daa95c914b06d31d2eb1a164f",
+  "seconds": 1821.1,
   "probes_dir": "/scratch/engin_root/engin1/srikrish/leftofwhom_m3/probes/Qwen2.5-7B-Instruct"
 }

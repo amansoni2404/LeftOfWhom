@@ -18,7 +18,8 @@
       "prompt_version": "v2",
       "positions": [
         "answer",
-        "context_end"
+        "context_end",
+        "question_end"
       ],
       "n_layers_plus_embeddings": 33,
       "hidden_size": 4096,
@@ -32,7 +33,14 @@
       "seconds_write": 1.7,
       "accuracy": 0.5269,
       "generator_version": "v1",
-      "phrasings_per_scene": 2
+      "phrasings_per_scene": 2,
+      "added_positions": {
+        "question_end": {
+          "repo_commit": "6134fbbb493165181b81f09a6200b59841793508",
+          "seconds": 146.0,
+          "answer_agreement_with_rows_csv": 1.0
+        }
+      }
     }
   },
   "layers": [
@@ -70,6 +78,11 @@
     31,
     32
   ],
+  "positions": [
+    "answer",
+    "context_end",
+    "question_end"
+  ],
   "reference_layer_for_C": 16,
   "C_grid": [
     0.0001,
@@ -82,7 +95,7 @@
   "control_seeds": 3,
   "seed": 595,
   "sklearn": "1.9.1",
-  "repo_commit": "6b85e3f90a4ac70ef4f9afa905191f2c4ff61c1e",
-  "seconds": 2160.9,
+  "repo_commit": "b3fd1d5ed389470daa95c914b06d31d2eb1a164f",
+  "seconds": 3293.6,
   "probes_dir": "/scratch/engin_root/engin1/srikrish/leftofwhom_m3/probes/Llama-3.1-8B-Instruct"
 }
